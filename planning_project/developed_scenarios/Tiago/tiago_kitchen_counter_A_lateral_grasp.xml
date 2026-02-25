@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<Problem name="tiago_kitchen_counter_A_lateral_grasp">
+	<Robot robot="./robots/robot_instances/tiago_robot/tiago.urdf.xacro" scale="1.0">
+		<KauthamName name="tiago" />
+		<Limits name="X" min="-3.0" max="3.0" />
+		<Limits name="Y" min="-3.0" max="3.0" />
+		<Limits name="Z" min="0.001" max="0.010" />
+		<ViewLink name="gripper_left_finger_link" />
+		<Home X="-3.3" Y="0.5" Z="0.006" TH="1.57" WX="0.0" WY="0.0" WZ="1.0" />
+	</Robot>
+	<Obstacle obstacle="./obstacles/3D-environments/kitchen/table_project1.urdf" scale="1">
+		<KauthamName name="table_project1" />
+		<Home X="1.2" Y="-0.8" Z="0.0" TH="0.0" />
+	</Obstacle>
+	<Controls robot="./controls/tiago_torso_arm_gripper_pick_mug1.cntr" />
+	<Planner>
+		<Parameters>
+			<Name>omplRRTConnect</Name>
+			<Parameter name="Range">0.02</Parameter>
+			<Parameter name="_Cspace Drawn">0</Parameter>
+			<Parameter name="_Incremental (0/1)">0</Parameter>
+			<Parameter name="_Max Planning Time">30</Parameter>
+			<Parameter name="_Path Drawn (0/1)">1</Parameter>
+			<Parameter name="_Simplify Solution">2</Parameter>
+			<Parameter name="_Speed Factor">10</Parameter>
+		</Parameters>
+		<Queries>
+			<Query>
+				<RobotControl name="torso_lift_joint" init="0.100" goal="0.700" />
+				<RobotControl name="arm_1_joint" init="0.020" goal="0.510" />
+				<RobotControl name="arm_2_joint" init="0.590" goal="0.600" />
+				<RobotControl name="arm_3_joint" init="0.690" goal="0.380" />
+				<RobotControl name="arm_4_joint" init="0.750" goal="0.740" />
+				<RobotControl name="arm_5_joint" init="0.150" goal="0.590" />
+				<RobotControl name="arm_6_joint" init="0.960" goal="0.500" />
+				<RobotControl name="arm_7_joint" init="0.500" goal="0.420" />
+				<RobotControl name="gripper_finger_joint" init="1.000" goal="1.000" />
+			</Query>
+		</Queries>
+	</Planner>
+</Problem>

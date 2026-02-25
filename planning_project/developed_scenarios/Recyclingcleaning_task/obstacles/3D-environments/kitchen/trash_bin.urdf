@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<robot name="trash_bin">
+  <link name="base">
+      <!-- VISUAL: how the object looks -->
+    <visual>
+      <!-- adjust xyz so it sits on the floor (e.g., raise slightly if the mesh origin is under the legs) -->
+      <origin xyz="-2 -4 0.48" rpy="0 0 3.17"/>
+      <geometry>
+        <!-- glTF/GLB meshes load fine in Kautham as long as Assimp is compiled with support -->
+        <mesh filename="./trash-bin.glb" scale="0.1 0.1 0.1"/>
+      </geometry>
+      <!-- Optional tint -->
+      <!-- <material><color rgba="0.7 0.5 0.3 1"/></material> -->
+    </visual>
+    <collision>
+      <origin xyz="-2 -4 0.48" rpy="0 0 3.17"/>
+      <geometry>
+        <mesh filename="./trash-bin.glb" scale="0.1 0.1 0.1"/>
+      </geometry>
+    </collision>
+  </link>
+</robot>

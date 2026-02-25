@@ -1,0 +1,564 @@
+<?xml version="1.0"?>
+<Config>
+    <Problemfiles>
+        <kautham name="tiago_RRTConnect.xml" />
+        <pddldomain name="PDDL_FILES_POURING_TASK/manipulation_coffee2.pddl"/>
+        <pddlproblem name="PDDL_FILES_POURING_TASK/manipulation_problem_servecoffee_mug22"/>
+        <graspit name="" />
+    </Problemfiles>
+
+    <States>
+        <Initial>
+
+            <!--Object name="MUG2" kthname="mug2">
+                -2.50 -0.20 0.68 0 0 0 1
+            </Object-->
+            <Object name="MUG22" kthname="mug22">
+                -2.50 -0.65 0.68 0 0 0 1
+            </Object>
+
+            <Object name="MUG_33" kthname="mug_33">
+                -3.5 1.8 0.68 0 0 1.57 1
+            </Object>
+
+            <Robot name="TIAGO" controlfile="controls/tiago_only_mobile.cntr">
+                0.1735 0.605 1
+            </Robot>
+
+            <Object name="CLEAN_BUCKET" kthname="clean_bucket">
+                -4.15 -1.3 0 -1.57 0 -1.57 1
+            </Object>
+            <Object name="MUG1" kthname="mug1">
+                4.25 2.7 0.75 0 0 0 1
+            </Object>
+
+            <Object name="TRASH_BIN" kthname="trash_bin">
+                0 0 0 0 0 0 1
+            </Object>
+
+            <Object name="COFFEE_POT" kthname="coffee_pot">
+                -2.58 0.5 0.68 0 0 0 1
+            </Object>
+          <Object name="GAS" kthname="gas">
+                -3.4 2.45 0.001 0 0 -1.58 1
+            </Object>
+
+            <!--Object name="PLANT" kthname="plant">
+                -4.15 2.3 0 0.001 0 0 0 1
+            </Object-->
+        </Initial>
+    </States>
+
+    <Actions>
+
+    <Pick robot="TIAGO" object="MUG2" region="COUNTERA">
+            <Rob> tiago </Rob>
+            <Obj> mug2 </Obj>
+            <Link> gripper_link </Link>
+
+            <Cont>controls/tiago_torso_arm_gripper_counterA.cntr</Cont>
+
+            <HomeControls>
+                1 0.08 1 0.452 0.57 0.825 0.11 0.5 1
+            </HomeControls>
+
+            <GraspControls grasp="topgrasp">
+                0.232 0.464 0.93 0.62 0.57 0.825 0.11 0.5 1
+            </GraspControls>
+
+    </Pick>
+
+    <Move robot="TIAGO" region_from="COUNTERA" region_to="COUNTERB">
+        <Rob> tiago </Rob>
+        <Cont>controls/tiago_only_mobile.cntr</Cont>
+        <InitControls> 0.172 0.484 1</InitControls>
+        <GoalControls> 0.932 0.4 0.75</GoalControls>
+    </Move>
+
+    <Move robot="TIAGO" region_from="COUNTERA" region_to="COUNTERD">
+        <Rob> tiago </Rob>
+        <Cont>controls/tiago_only_mobile.cntr</Cont>
+        <InitControls> 0.172 0.484 1</InitControls>
+        <GoalControls> 0.257 0.192 0.75</GoalControls>
+    </Move>
+
+    <Place robot="TIAGO" object="MUG2" region="COUNTERB">
+            <Rob> tiago </Rob>
+            <Obj> mug2 </Obj>
+            <Cont>controls/tiago_torso_arm_gripper_counterB.cntr</Cont>
+            <HomeControls> 1 0.08 1 0.452 0.57 0.825 0.11 0.5 1</HomeControls>
+            <GraspControls grasp="topgrasp">0.43 0.464 0.93 0.62 0.57 0.825 0.11 0.5 1</GraspControls>
+    </Place>
+
+
+        <Place robot="TIAGO" object="MUG1" region="COUNTERB">
+            <Rob> tiago </Rob>
+            <Obj> mug2 </Obj>
+            <Cont>controls/tiago_torso_arm_gripper_counterB.cntr</Cont>
+            <HomeControls> 1 0.08 1 0.452 0.57 0.825 0.11 0.5 1</HomeControls>
+            <GraspControls grasp="topgrasp">0.43 0.464 0.93 0.62 0.57 0.825 0.11 0.5 1</GraspControls>
+    </Place>
+       
+
+    <Move robot="TIAGO" region_from="COUNTERB" region_to="COUNTERC">
+            <Rob> tiago </Rob>
+            <Cont>controls/tiago_only_mobile.cntr</Cont>
+
+            <InitControls> 0.932 0.4 0.25 </InitControls>
+
+            <GoalControls> 0.921 0.692 0.25 </GoalControls>
+    </Move>
+
+    <Move robot="TIAGO" region_from="COUNTERC" region_to="COUNTERB">
+            <Rob> tiago </Rob>
+            <Cont>controls/tiago_only_mobile.cntr</Cont>
+
+            <InitControls> 0.921 0.692 0.25  </InitControls>
+
+            <GoalControls> 0.932 0.4 0.25 </GoalControls>
+    </Move>
+
+    <Pick robot="TIAGO" object="MUG1" region="COUNTERC">
+        <Rob> tiago </Rob>
+        <Obj> mug1 </Obj>
+        <Link> gripper_link </Link>
+
+        <Cont>controls/tiago_torso_arm_gripper_counterC.cntr</Cont>
+
+        <HomeControls>
+            1 0.08 1 0.452 0.57 0.825 0.11 0.5 1
+        </HomeControls>
+
+        <GraspControls grasp="topgrasp">
+            0.43 0.464 0.93 0.62 0.57 0.825 0.11 0.5 1
+        </GraspControls>
+    </Pick>
+
+    <Move robot="TIAGO" region_from="COUNTERC" region_to="COUNTERD">
+            <Rob> tiago </Rob>
+            <Cont>controls/tiago_only_mobile.cntr</Cont>
+
+            <InitControls> 0.921 0.692 0.25 </InitControls>
+
+            <GoalControls> 0.257 0.192 0.75 </GoalControls>
+    </Move>
+
+
+
+    <Place robot="TIAGO" object="MUG1" region="COUNTERD">
+        <Rob> tiago </Rob>
+        <Obj> mug1 </Obj>
+        <Cont>controls/tiago_torso_arm_gripper_counterD.cntr</Cont>
+
+        <HomeControls>
+        1 0.08 1 0.452 0.57 0.825 0.11 0.5 1
+        </HomeControls>
+
+        <GraspControls grasp="topgrasp">
+        0.19 0.324 0.648 0.404 0.492 0.54 0.504 0.5 1
+        </GraspControls>
+    </Place>
+
+
+        <Place robot="TIAGO" object="MUG2" region="COUNTERD">
+        <Rob> tiago </Rob>
+        <Obj> mug1 </Obj>
+        <Cont>controls/tiago_torso_arm_gripper_counterD.cntr</Cont>
+
+        <HomeControls>
+        1 0.08 1 0.452 0.57 0.825 0.11 0.5 1
+        </HomeControls>
+
+        <GraspControls grasp="topgrasp">
+        0.19 0.324 0.648 0.404 0.492 0.54 0.504 0.5 1
+        </GraspControls>
+    </Place>
+
+
+
+
+
+
+    <Pick robot="TIAGO" object="COFFEE_POT" region="COFFEEPOT_POSITION">
+            <Rob> tiago </Rob>
+            <Obj> coffee_pot </Obj>
+            <Link> gripper_link </Link>
+
+            <Cont>controls/tiago_torso_arm_gripper_coffee.cntr</Cont>
+
+            <HomeControls>
+                0.436 0 0.6 0.256 0.74 0.59 0.232 0.42 0.25
+            </HomeControls>
+            <GraspControls grasp="topgrasp">
+                0.236 0 0.6 0.38 0.74 0.59 0.5 0.42 1
+            </GraspControls>
+    </Pick>
+
+
+ 
+    <Move robot="TIAGO" region_from="COFFEEPOT_POSITION" region_to="STEP1">
+        <Rob> tiago </Rob>
+        <Cont>controls/tiago_only_mobile_coffeepot.cntr</Cont>
+
+        <InitControls> 0.1735 0.605 1</InitControls>
+
+        <GoalControls> 0.185 0.54 1 </GoalControls>
+    </Move>
+
+    <POUR robot="TIAGO"
+      pot="COFFEE_POT"
+      mug="MUG2"
+      region="STEP1">
+
+        <Rob> tiago </Rob>
+        <Cont>controls/tiago_torso_arm_gripper_coffee_POUR.cntr</Cont>
+
+        <CarryControls>
+
+        0.436 0 0.6 0.256 0.792 0.436 0.292 0.568 0.368
+
+        </CarryControls>
+
+        <PourControls>
+        0.436 0 0.6 0.256 0.792 0.436 0.292 0.82 0.368
+
+        </PourControls>
+
+        <PourTime>5</PourTime>
+
+    </POUR>
+
+
+    <Place robot="TIAGO" object="COFFEE_POT" region="STEP1">
+        <Rob> tiago </Rob>
+        <Obj> coffee_pot </Obj>
+        <Cont>controls/tiago_torso_arm_gripper_coffee_POUR.cntr</Cont>
+
+        <HomeControls>
+          0.436 0 0.6 0.256 0.792 0.436 0.292 0.568 0.368
+        </HomeControls>
+
+        <GraspControls grasp="topgrasp">
+        0.268 0.236 0.808 0.444 0.908 0.692 0.760 0.42 0.75
+        </GraspControls>
+    </Place>
+
+
+
+
+    <Move robot="TIAGO" region_from="STEP1" region_to="STEP2">
+        <Rob> tiago </Rob>
+        <Cont>controls/tiago_only_mobile_coffeepot.cntr</Cont>
+
+        <!-- starting after pick -->
+        <InitControls> 0.185 0.54 1</InitControls>
+
+        <!-- destination pose -->
+        <GoalControls> 0.185 0.492 1 </GoalControls>
+    </Move>
+
+    <Move robot="TIAGO" region_from="STEP2" region_to="STEP1">
+        <Rob> tiago </Rob>
+        <Cont>controls/tiago_only_mobile_coffeepot.cntr</Cont>
+
+        <!-- starting after pick -->
+        <InitControls> 0.185 0.492 1</InitControls>
+
+        <!-- destination pose -->
+        <GoalControls> 0.185 0.54 1 </GoalControls>
+    </Move>
+
+
+
+
+    <Move robot="TIAGO" region_from="COFFEEPOT_POSITION" region_to="STEP2">
+        <Rob> tiago </Rob>
+        <Cont>controls/tiago_only_mobile_coffeepot.cntr</Cont>
+
+        <!-- starting after pick -->
+        <InitControls> 0.1735 0.605 1</InitControls>
+
+        <!-- destination pose -->
+        <GoalControls> 0.185 0.492 1 </GoalControls>
+    </Move>
+
+
+
+
+    <POUR robot="TIAGO"
+        pot="COFFEE_POT"
+        mug="MUG22"
+        region="STEP2">
+
+        <Rob> tiago </Rob>
+        <Cont>controls/tiago_torso_arm_gripper_coffee_POUR_step2.cntr</Cont>
+
+        <CarryControls>
+
+        0.436 0 0.6 0.256 0.792 0.436 0.292 0.568 0.368
+
+        </CarryControls>
+
+        <PourControls>
+        0.436 0 0.6 0.256 0.792 0.436 0.292 0.82 0.368
+
+        </PourControls>
+
+        <PourTime>5</PourTime>
+
+    </POUR>
+
+
+
+    <Place robot="TIAGO" object="COFFEE_POT" region="STEP2">
+        <Rob> tiago </Rob>
+        <Obj> coffee_pot </Obj>
+        <Cont>controls/tiago_torso_arm_gripper_coffee_POUR_step2.cntr</Cont>
+
+        <HomeControls>
+          0.436 0 0.6 0.256 0.792 0.436 0.292 0.568 0.368
+        </HomeControls>
+
+        <GraspControls grasp="topgrasp">
+        0.268 0.236 0.808 0.444 0.908 0.692 0.760 0.42 0.75
+        </GraspControls>
+    </Place>
+
+
+
+
+
+
+        <!-- OBSTACLE BLOCKING -->
+
+
+
+    <Move robot="TIAGO" region_from="COUNTERW" region_to="GOAL">
+        <Rob> tiago </Rob>
+        <Cont>controls/tiago_only_mobile_coffeepot.cntr</Cont>
+
+        <InitControls> 0.368 0.296 0.25</InitControls>
+
+        <GoalControls> 0.108 0.613 0.25 </GoalControls>
+    </Move>
+
+
+    <Move robot="TIAGO" region_from="COUNTERW" region_to="OBSTACLE">
+        <Rob> tiago </Rob>
+        <Cont>controls/tiago_only_mobile_coffeepot.cntr</Cont>
+
+        <InitControls> 0.368 0.296 0.25</InitControls>
+
+        <GoalControls> 0.068 0.296 0.25 </GoalControls>
+    </Move>
+
+
+
+
+    <Move robot="TIAGO" region_from="OBSTACLE" region_to="SAFE_ZONE">
+        <Rob> tiago </Rob>
+        <Cont>controls/tiago_only_mobile_coffeepot.cntr</Cont>
+
+        <InitControls> 0.068 0.296 0.25</InitControls>
+
+        <GoalControls> 0.048 0.076 0 </GoalControls>
+    </Move>
+
+
+    <Move robot="TIAGO" region_from="SAFE_ZONE" region_to="GOAL">
+        <Rob> tiago </Rob>
+        <Cont>controls/tiago_only_mobile_coffeepot.cntr</Cont>
+
+        <InitControls> 0.048 0.076 0.25</InitControls>
+
+        <GoalControls> 0.108 0.613 0.25 </GoalControls>
+    </Move>
+
+
+
+    <Move robot="TIAGO" region_from="OBSTACLE" region_to="GOAL">
+        <Rob> tiago </Rob>
+        <Cont>controls/tiago_only_mobile_coffeepot.cntr</Cont>
+
+        <InitControls> 0.068 0.296 0.25</InitControls>
+
+        <GoalControls> 0.108 0.613 0.25 </GoalControls>
+    </Move>
+
+
+
+    <Pick robot="TIAGO" object="CLEAN_BUCKET" region="OBSTACLE">
+            <Rob> tiago </Rob>
+            <Obj> clean_bucket </Obj>
+            <Link> gripper_link </Link>
+
+            <Cont>controls/tiago_torso_arm_gripper_OBSTACLE.cntr</Cont>
+
+            <HomeControls>
+             0 0 0.544 0.256 0.792 0.436 0.292 0.568 0.5
+            </HomeControls>
+            <GraspControls grasp="topgrasp">
+            0 0 0.544 0.256 0.792 0.436 0.292 0.568 0.5
+            </GraspControls>
+    </Pick>
+
+
+
+
+
+    <Place robot="TIAGO" object="CLEAN_BUCKET" region="SAFE_ZONE">
+        <Rob> tiago </Rob>
+        <Obj> clean_bucket </Obj>
+        <Cont>controls/tiago_torso_arm_gripper_OBSTACLE2.cntr</Cont>
+
+        <HomeControls>
+        0 0 0.544 0.256 0.792 0.436 0.292 0.568 0.5
+        </HomeControls>
+
+        <GraspControls grasp="topgrasp">
+        0 0 0.544 0.256 0.792 0.436 0.292 0.568 0.5
+        </GraspControls>
+    </Place>
+
+
+
+
+        <Pick robot="TIAGO" object="MUG_33" region="GOAL">
+            <Rob> tiago </Rob>
+            <Obj> mug_33 </Obj>
+            <Link> gripper_link </Link>
+
+            <Cont>controls/tiago_torso_arm_gripper_GOAL.cntr</Cont>
+
+            <HomeControls>
+            0.740 0 0.652 0.376 0.712 0.656 0.400 0.432 1
+            </HomeControls>
+            <GraspControls grasp="topgrasp">
+            0 0 0.652 0.372 0.712 0.584 0.400 0.432 1
+            </GraspControls>
+    </Pick>
+
+
+
+
+
+
+
+
+
+
+
+    <Move robot="TIAGO" region_from="GOAL" region_to="STEP1">
+        <Rob> tiago </Rob>
+        <Cont>controls/tiago_only_mobile_coffeepot.cntr</Cont>
+
+        <InitControls> 0.108 0.613 0.25</InitControls>
+
+        <GoalControls>  0.185 0.54 1 </GoalControls>
+    </Move>
+
+    <Move robot="TIAGO" region_from="STEP3" region_to="COUNTERW">
+        <Rob> tiago </Rob>
+        <Cont>controls/tiago_only_mobile_coffeepot.cntr</Cont>
+
+        <InitControls> 0.185 0.477 1 </InitControls>
+
+        <GoalControls> 0.368 0.296 0.25 </GoalControls>
+    </Move>
+
+
+        <Move robot="TIAGO" region_from="COUNTERW" region_to="COUNTERB">
+        <Rob> tiago </Rob>
+        <Cont>controls/tiago_only_mobile_coffeepot.cntr</Cont>
+
+        <InitControls>0.368 0.296 0.25 </InitControls>
+
+        <GoalControls> 0.964 0.4 0.75  </GoalControls>
+    </Move>
+
+    <Move robot="TIAGO" region_from="STEP1" region_to="STEP3">
+        <Rob> tiago </Rob>
+        <Cont>controls/tiago_only_mobile_coffeepot.cntr</Cont>
+
+        <InitControls> 0.185 0.54 1 </InitControls>
+
+        <GoalControls>  0.185 0.477 1  </GoalControls>
+    </Move>
+
+    <Move robot="TIAGO" region_from="STEP2" region_to="STEP3">
+        <Rob> tiago </Rob>
+        <Cont>controls/tiago_only_mobile_coffeepot.cntr</Cont>
+
+        <!-- starting after pick -->
+        <InitControls> 0.185 0.492 1</InitControls>
+
+        <!-- destination pose -->
+        <GoalControls> 0.185 0.477 1 </GoalControls>
+    </Move>
+
+
+
+
+    <Place robot="TIAGO" object="MUG_33" region="STEP1">
+            <Rob> tiago </Rob>
+            <Obj> mug_33 </Obj>
+            <Cont>controls/tiago_torso_arm_gripper_coffee_POUR.cntr</Cont>
+            <HomeControls> 0.740 0 0.652 0.376 0.712 0.656 0.400 0.432 1</HomeControls>
+            <GraspControls grasp="topgrasp">0 0 0.652 0.372 0.712 0.584 0.400 0.432 1</GraspControls>
+    </Place>
+
+
+ <POUR robot="TIAGO"
+      pot="COFFEE_POT"
+      mug="MUG_33"
+      region="STEP1">
+
+        <Rob> tiago </Rob>
+        <Cont>controls/tiago_torso_arm_gripper_coffee_POUR.cntr</Cont>
+
+        <CarryControls>
+
+        0.436 0 0.6 0.256 0.792 0.436 0.292 0.568 0.368
+
+        </CarryControls>
+
+        <PourControls>
+        0.436 0 0.6 0.256 0.792 0.436 0.292 0.82 0.368
+
+        </PourControls>
+
+        <PourTime>5</PourTime>
+
+    </POUR>
+
+
+    <Pick robot="TIAGO" object="MUG22" region="STEP3">
+            <Rob> tiago </Rob>
+            <Obj> mug22 </Obj>
+            <Link> gripper_link </Link>
+
+            <Cont>controls/tiago_torso_arm_gripper_coffee_POUR_step3.cntr</Cont>
+
+            <HomeControls>
+                0.740 0 0.652 0.376 0.712 0.656 0.400 0.432 1
+            </HomeControls>
+
+            <GraspControls grasp="topgrasp">
+                0 0 0.652 0.372 0.712 0.584 0.400 0.432 1
+            </GraspControls>
+
+    </Pick>
+
+
+        <Place robot="TIAGO" object="MUG22" region="COUNTERB">
+            <Rob> tiago </Rob>
+            <Obj> mug22 </Obj>
+            <Cont>controls/tiago_torso_arm_gripper_counterB.cntr</Cont>
+            <HomeControls> 0.740 0 0.652 0.376 0.712 0.656 0.400 0.432 1</HomeControls>
+            <GraspControls grasp="topgrasp">0.312 0 0.652 0.372 0.712 0.584 0.400 0.432 1</GraspControls>
+    </Place>
+
+
+
+    </Actions>
+</Config>

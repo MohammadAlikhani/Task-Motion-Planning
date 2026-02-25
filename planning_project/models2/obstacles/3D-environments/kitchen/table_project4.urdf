@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<robot name="table_project4">
+  <link name="base">
+      <!-- VISUAL: how the object looks -->
+    <visual>
+      <!-- adjust xyz so it sits on the floor (e.g., raise slightly if the mesh origin is under the legs) -->
+      <origin xyz="2.3 -2.55 0" rpy="0 0 1.19"/>
+
+      <geometry>
+        <!-- glTF/GLB meshes load fine in Kautham as long as Assimp is compiled with support -->
+        <mesh filename="./restaurant_chair_and_table_set.glb" scale="11 11 11"/>
+      </geometry>
+      <!-- Optional tint -->
+      <!-- <material><color rgba="0.7 0.5 0.3 1"/></material> -->
+    </visual>
+    <collision>
+      <origin xyz="2.3 -2.55 0" rpy="0 0 1.19"/>
+      <geometry>
+        <mesh filename="./restaurant_chair_and_table_set.glb" scale="11 11 11"/>
+      </geometry>
+    </collision>
+  </link>
+</robot>

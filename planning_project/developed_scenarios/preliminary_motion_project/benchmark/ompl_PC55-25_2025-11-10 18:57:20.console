@@ -1,0 +1,124 @@
+Info:    Beginning benchmark
+Info:    Preparing for run 0 of geometric_RRTConnect_01
+Info:    Executing pre-run event for run 0 of planner geometric_RRTConnect_01 ...
+Info:    Completed execution of pre-run event
+Info:    RRTConnect_01: Starting planning with 1 states already in datastructure
+Info:    RRTConnect_01: Created 107 states (19 start + 88 goal)
+Info:    SimpleSetup: Path simplification took 1.789542 seconds and changed from 39 to 11 states
+Info:    Executing post-run event for run 0 of planner geometric_RRTConnect_01 ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 1 of geometric_RRTConnect_01
+Info:    Executing pre-run event for run 1 of planner geometric_RRTConnect_01 ...
+Info:    Completed execution of pre-run event
+Info:    RRTConnect_01: Starting planning with 1 states already in datastructure
+Info:    RRTConnect_01: Created 155 states (17 start + 138 goal)
+Info:    SimpleSetup: Path simplification took 1.674035 seconds and changed from 37 to 9 states
+Info:    Executing post-run event for run 1 of planner geometric_RRTConnect_01 ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 2 of geometric_RRTConnect_01
+Info:    Executing pre-run event for run 2 of planner geometric_RRTConnect_01 ...
+Info:    Completed execution of pre-run event
+Info:    RRTConnect_01: Starting planning with 1 states already in datastructure
+Info:    RRTConnect_01: Created 226 states (31 start + 195 goal)
+Info:    SimpleSetup: Path simplification took 2.364201 seconds and changed from 43 to 8 states
+Info:    Executing post-run event for run 2 of planner geometric_RRTConnect_01 ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 3 of geometric_RRTConnect_01
+Info:    Executing pre-run event for run 3 of planner geometric_RRTConnect_01 ...
+Info:    Completed execution of pre-run event
+Info:    RRTConnect_01: Starting planning with 1 states already in datastructure
+Info:    RRTConnect_01: Created 64 states (18 start + 46 goal)
+Info:    SimpleSetup: Path simplification took 1.677030 seconds and changed from 36 to 10 states
+Info:    Executing post-run event for run 3 of planner geometric_RRTConnect_01 ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 4 of geometric_RRTConnect_01
+Info:    Executing pre-run event for run 4 of planner geometric_RRTConnect_01 ...
+Info:    Completed execution of pre-run event
+Info:    RRTConnect_01: Starting planning with 1 states already in datastructure
+Info:    RRTConnect_01: Created 75 states (29 start + 46 goal)
+Info:    SimpleSetup: Path simplification took 3.575810 seconds and changed from 41 to 12 states
+Info:    Executing post-run event for run 4 of planner geometric_RRTConnect_01 ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 0 of geometric_RRTConnect_05
+Info:    Executing pre-run event for run 0 of planner geometric_RRTConnect_05 ...
+Info:    Completed execution of pre-run event
+Info:    RRTConnect_05: Starting planning with 1 states already in datastructure
+Info:    RRTConnect_05: Created 148 states (26 start + 122 goal)
+Info:    SimpleSetup: Path simplification took 2.235978 seconds and changed from 42 to 14 states
+Info:    Executing post-run event for run 0 of planner geometric_RRTConnect_05 ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 1 of geometric_RRTConnect_05
+Info:    Executing pre-run event for run 1 of planner geometric_RRTConnect_05 ...
+Info:    Completed execution of pre-run event
+Info:    RRTConnect_05: Starting planning with 1 states already in datastructure
+Info:    RRTConnect_05: Created 200 states (27 start + 173 goal)
+Info:    SimpleSetup: Path simplification took 2.391993 seconds and changed from 45 to 9 states
+Info:    Executing post-run event for run 1 of planner geometric_RRTConnect_05 ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 2 of geometric_RRTConnect_05
+Info:    Executing pre-run event for run 2 of planner geometric_RRTConnect_05 ...
+Info:    Completed execution of pre-run event
+Info:    RRTConnect_05: Starting planning with 1 states already in datastructure
+Info:    RRTConnect_05: Created 105 states (26 start + 79 goal)
+Info:    SimpleSetup: Path simplification took 2.527325 seconds and changed from 35 to 8 states
+Info:    Executing post-run event for run 2 of planner geometric_RRTConnect_05 ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 3 of geometric_RRTConnect_05
+Info:    Executing pre-run event for run 3 of planner geometric_RRTConnect_05 ...
+Info:    Completed execution of pre-run event
+Info:    RRTConnect_05: Starting planning with 1 states already in datastructure
+Info:    RRTConnect_05: Created 82 states (16 start + 66 goal)
+Info:    SimpleSetup: Path simplification took 1.744659 seconds and changed from 34 to 11 states
+Info:    Executing post-run event for run 3 of planner geometric_RRTConnect_05 ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 4 of geometric_RRTConnect_05
+Info:    Executing pre-run event for run 4 of planner geometric_RRTConnect_05 ...
+Info:    Completed execution of pre-run event
+Info:    RRTConnect_05: Starting planning with 1 states already in datastructure
+Info:    RRTConnect_05: Created 186 states (26 start + 160 goal)
+Info:    SimpleSetup: Path simplification took 1.784318 seconds and changed from 40 to 10 states
+Info:    Executing post-run event for run 4 of planner geometric_RRTConnect_05 ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 0 of geometric_RRTConnect_10
+Info:    Executing pre-run event for run 0 of planner geometric_RRTConnect_10 ...
+Info:    Completed execution of pre-run event
+Info:    RRTConnect_10: Starting planning with 1 states already in datastructure
+Info:    RRTConnect_10: Created 525 states (31 start + 494 goal)
+Info:    SimpleSetup: Path simplification took 3.183541 seconds and changed from 46 to 9 states
+Info:    Executing post-run event for run 0 of planner geometric_RRTConnect_10 ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 1 of geometric_RRTConnect_10
+Info:    Executing pre-run event for run 1 of planner geometric_RRTConnect_10 ...
+Info:    Completed execution of pre-run event
+Info:    RRTConnect_10: Starting planning with 1 states already in datastructure
+Info:    RRTConnect_10: Created 286 states (35 start + 251 goal)
+Info:    SimpleSetup: Path simplification took 3.192968 seconds and changed from 48 to 9 states
+Info:    Executing post-run event for run 1 of planner geometric_RRTConnect_10 ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 2 of geometric_RRTConnect_10
+Info:    Executing pre-run event for run 2 of planner geometric_RRTConnect_10 ...
+Info:    Completed execution of pre-run event
+Info:    RRTConnect_10: Starting planning with 1 states already in datastructure
+Info:    RRTConnect_10: Created 221 states (31 start + 190 goal)
+Info:    SimpleSetup: Path simplification took 3.253705 seconds and changed from 54 to 13 states
+Info:    Executing post-run event for run 2 of planner geometric_RRTConnect_10 ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 3 of geometric_RRTConnect_10
+Info:    Executing pre-run event for run 3 of planner geometric_RRTConnect_10 ...
+Info:    Completed execution of pre-run event
+Info:    RRTConnect_10: Starting planning with 1 states already in datastructure
+Info:    RRTConnect_10: Created 285 states (17 start + 268 goal)
+Info:    SimpleSetup: Path simplification took 2.297733 seconds and changed from 39 to 10 states
+Info:    Executing post-run event for run 3 of planner geometric_RRTConnect_10 ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 4 of geometric_RRTConnect_10
+Info:    Executing pre-run event for run 4 of planner geometric_RRTConnect_10 ...
+Info:    Completed execution of pre-run event
+Info:    RRTConnect_10: Starting planning with 1 states already in datastructure
+Info:    RRTConnect_10: Created 61 states (19 start + 42 goal)
+Warning: Solution path may slightly touch on an invalid region of the state space
+         at line 711 in ./src/ompl/geometric/src/PathSimplifier.cpp
+Info:    SimpleSetup: Path simplification took 2.386525 seconds and changed from 33 to 12 states
+Info:    Executing post-run event for run 4 of planner geometric_RRTConnect_10 ...
+Info:    Completed execution of post-run event
+Info:    Benchmark complete

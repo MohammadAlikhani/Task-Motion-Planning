@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<robot name="big_table">
+  <link name="base">
+    <visual>
+      <origin xyz="0 1.5 0" rpy="0 0 0"/>
+
+      <geometry>
+        <mesh filename="./restaurant_table_and_chairs.glb" scale="0.65 0.65 0.65"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="0 1.5 0" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="./restaurant_table_and_chairs.glb" scale="0.65 0.65 0.65"/>
+      </geometry>
+    </collision>
+  </link>
+</robot>

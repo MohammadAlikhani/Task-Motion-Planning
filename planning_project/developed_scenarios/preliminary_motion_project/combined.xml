@@ -1,0 +1,159 @@
+<?xml version="1.0"?>
+<Problem name="tiago_arm_reach_test_fullscene">
+	<Robot robot="./robots/robot_instances/tiago_robot/tiago.urdf.xacro" scale="1.0">
+		<KauthamName name="tiago" />
+		<Limits name="X" min="-5" max="5" />
+		<Limits name="Y" min="-5" max="5" />
+		<Limits name="Z" min="0.001" max="0.010" />
+	</Robot>
+	<Obstacle obstacle="./obstacles/3D-environments/kitchen/table_project1.urdf" scale="1">
+		<KauthamName name="table_project1" />
+		<Home X="1.2" Y="-0.8" Z="0.0" TH="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="./obstacles/3D-environments/kitchen/kitchenfloor.urdf" scale="1">
+		<KauthamName name="kitchenfloor" />
+		<Home X="0" Y="0" Z="0.0" TH="0.0"/>
+
+	</Obstacle>
+	<Obstacle obstacle="./obstacles/3D-environments/kitchen/table_project2.urdf" scale="1">
+		<KauthamName name="table_project2" />
+		<Home X="1.5" Y="0.0" Z="0.0" TH="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="./obstacles/3D-environments/kitchen/table_project3.urdf" scale="1">
+		<KauthamName name="table_project3" />
+		<Home X="1.2" Y="0.8" Z="0.0" TH="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="./obstacles/3D-environments/kitchen/bar_project.urdf" scale="1">
+		<KauthamName name="bar" />
+		<Home X="1.2" Y="-0.8" Z="0.0" TH="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="./obstacles/3D-environments/kitchen/table_project4.urdf" scale="1">
+		<KauthamName name="table_project4" />
+		<Home X="1.2" Y="0.8" Z="0.0" TH="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="./obstacles/3D-environments/kitchen/table_project5.urdf" scale="1">
+		<KauthamName name="table_project5" />
+		<Home X="1.2" Y="0.8" Z="0.0" TH="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="./obstacles/3D-environments/kitchen/table_project6.urdf" scale="1">
+		<KauthamName name="table_project6" />
+		<Home TH="0.0" WZ="0.0" WY="0.0" WX="0.0" Z="-0.001" Y="0.0" X="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="./obstacles/3D-environments/kitchen/big_table.urdf" scale="1">
+		<KauthamName name="big_table" />
+		<Home TH="0.0" WZ="0.0" WY="0.0" WX="0.0" Z="-0.001" Y="0.0" X="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="./obstacles/3D-environments/kitchen/coffee_cart.urdf" scale="1">
+		<KauthamName name="coffee_cart" />
+		<Home TH="0.0" WZ="0.0" WY="0.0" WX="0.0" Z="-0.001" Y="0.0" X="0.0" />
+	</Obstacle>
+
+	<Obstacle obstacle="./obstacles/3D-environments/kitchen/mug1.urdf" scale="1">
+		<KauthamName name="mug1" />
+		<Home TH="0.0" WZ="0.0" WY="0.0" WX="0.0" Z="-0.001" Y="0.0" X="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="./obstacles/3D-environments/kitchen/mug2.urdf" scale="1">
+		<KauthamName name="mug2" />
+		<Home TH="0.0" WZ="0.0" WY="0.0" WX="0.0" Z="-0.001" Y="0.0" X="0.0" />
+	</Obstacle>
+	<Controls robot="./controls/test_combined.cntr" />
+	<Planner>
+		<Parameters>
+			<Name>omplRRTConnect</Name>
+			<Parameter name="Range">0.2</Parameter>
+			<Parameter name="_Cspace Drawn">0</Parameter>
+			<Parameter name="_Incremental (0/1)">0</Parameter>
+			<Parameter name="_Max Planning Time">30</Parameter>
+			<Parameter name="_Path Drawn (0/1)">0</Parameter>
+			<Parameter name="_Simplify Solution">2</Parameter>
+			<Parameter name="_Speed Factor">10</Parameter>
+		</Parameters>
+		<Queries>
+		<Query id="move_to_bar_position">
+		<RobotControl name="tiago_x"  init="0.0" goal="0.170"/>
+		<RobotControl name="tiago_y"  init="0.0" goal="0.530"/>
+		<RobotControl name="tiago_rz" init="0.0" goal="0.75600"/>
+
+		<RobotControl name="torso_lift_joint" init="0.564" goal="0.564"/>
+		<RobotControl name="arm_1_joint" init="0.742" goal="0.742"/>
+		<RobotControl name="arm_2_joint" init="0.492" goal="0.492"/>
+		<RobotControl name="arm_3_joint" init="0.394" goal="0.394"/>
+		<RobotControl name="arm_4_joint" init="0.515" goal="0.515"/>
+		<RobotControl name="arm_5_joint" init="0.451" goal="0.451"/>
+		<RobotControl name="arm_6_joint" init="0.500" goal="0.500"/>
+		<RobotControl name="arm_7_joint" init="0.500" goal="0.500"/>
+		
+		<RobotControl name="gripper_finger_joint" init="1.000" goal="1.000"/>
+		</Query>
+
+		<Query id="reach_slider_goal">
+				<RobotControl name="tiago_x"  init="0.17" goal="0.17"/>
+				<RobotControl name="tiago_y"  init="0.53" goal="0.53"/>
+				<RobotControl name="tiago_rz" init="0.756" goal="0.756"/>
+				<RobotControl name="torso_lift_joint" init="0.814" goal="0.564"/>
+
+				<RobotControl name="arm_1_joint"     init="0.443" goal="0.625"/>
+				<RobotControl name="arm_2_joint"     init="0.873" goal="0.492"/>
+				<RobotControl name="arm_3_joint"     init="0.5" goal="0.405"/>
+				<RobotControl name="arm_4_joint"     init="0.5" goal="0.663"/>
+				<RobotControl name="arm_5_joint"     init="0.5" goal="0.451"/>
+				<RobotControl name="arm_6_joint"     init="0.5" goal="0.5"/>
+				<RobotControl name="arm_7_joint"     init="0.5" goal="0.5"/>
+
+				<RobotControl name="gripper_finger_joint" init="0.5" goal="1"/>
+	
+
+			</Query>
+
+			<Query id="approach">
+				<RobotControl name="tiago_x"  init="0.17" goal="0.17"/>
+				<RobotControl name="tiago_y"  init="0.53" goal="0.53"/>
+				<RobotControl name="tiago_rz" init="0.756" goal="0.756"/>
+				<RobotControl name="torso_lift_joint" init="0.564" goal="0.564"/>
+				<RobotControl name="arm_1_joint" init="0.625" goal="0.742"/>
+				<RobotControl name="arm_2_joint" init="0.492" goal="0.492"/>
+				<RobotControl name="arm_3_joint" init="0.405" goal="0.394"/>
+				<RobotControl name="arm_4_joint" init="0.663" goal="0.515"/>
+				<RobotControl name="arm_5_joint" init="0.451" goal="0.451"/>
+				<RobotControl name="arm_6_joint" init="0.5" goal="0.5"/>
+				<RobotControl name="arm_7_joint" init="0.5" goal="0.5"/>
+				<RobotControl name="gripper_finger_joint" init="1.0" goal="1"/>
+	
+
+			</Query>
+
+			<Query id="close_gripper">
+				<RobotControl name="tiago_x"  init="0.17" goal="0.17"/>
+				<RobotControl name="tiago_y"  init="0.53" goal="0.53"/>
+				<RobotControl name="tiago_rz" init="0.756" goal="0.756"/>
+				<RobotControl name="torso_lift_joint" init="0.564" goal="0.564"/>
+				<RobotControl name="arm_1_joint" init="0.742" goal="0.742"/>
+				<RobotControl name="arm_2_joint" init="0.492" goal="0.492"/>
+				<RobotControl name="arm_3_joint" init="0.394" goal="0.394"/>
+				<RobotControl name="arm_4_joint" init="0.515" goal="0.515"/>
+				<RobotControl name="arm_5_joint" init="0.451" goal="0.451"/>
+				<RobotControl name="arm_6_joint" init="0.5" goal="0.5"/>
+				<RobotControl name="arm_7_joint" init="0.5" goal="0.5"/>
+				<RobotControl name="gripper_finger_joint" init="1.0" goal="0.2"/>
+
+
+			</Query>
+			<Query id="move_with_mug">
+				<RobotControl name="tiago_x" init="0.170" goal="0.630" />
+				<RobotControl name="tiago_y" init="0.530" goal="0.270" />
+				<RobotControl name="tiago_rz" init="0.756" goal="0.756"/>
+				<RobotControl name="torso_lift_joint" init="0.564" goal="0.564"/>
+				<RobotControl name="arm_1_joint"      init="0.742" goal="0.742"/>
+				<RobotControl name="arm_2_joint"      init="0.492" goal="0.492"/>
+				<RobotControl name="arm_3_joint"      init="0.394" goal="0.394"/>
+				<RobotControl name="arm_4_joint"      init="0.515" goal="0.515"/>
+				<RobotControl name="arm_5_joint"      init="0.451" goal="0.451"/>
+				<RobotControl name="arm_6_joint"      init="0.500" goal="0.500"/>
+				<RobotControl name="arm_7_joint"      init="0.500" goal="0.500"/>
+
+				<RobotControl name="gripper_finger_joint" init="0.200" goal="0.200"/>
+
+			</Query>
+		</Queries>
+	</Planner>
+</Problem>

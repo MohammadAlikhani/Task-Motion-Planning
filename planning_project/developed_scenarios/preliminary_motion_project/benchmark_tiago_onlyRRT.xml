@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<Benchmark Name="Tiago_RRT_Family_Test">
+
+  <!--  RRT Family Planners  -->
+
+  <Problem File="tiago_RRTConnect.xml" PlannerAlias="RRTConnect"/>
+  <Problem File="tiago_LazyRRT.xml" PlannerAlias="LazyRRT"/>
+  <Problem File="tiago_RRTstar.xml" PlannerAlias="RRTStar"/>
+
+  <!--  Benchmark Settings  -->
+  <Parameter Name="maxTime" Value="35.0"/>
+  <Parameter Name="maxMem" Value="8192.0"/>
+  <Parameter Name="runCount" Value="10"/>
+  <Parameter Name="displayProgress" Value="true"/>
+  <Parameter Name="filename" Value="results_tiago_RRT.log"/>
+
+</Benchmark>

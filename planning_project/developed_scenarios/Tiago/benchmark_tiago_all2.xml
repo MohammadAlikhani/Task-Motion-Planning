@@ -1,0 +1,23 @@
+<?xml version="1.0"?>
+<Benchmark Name="Tiago_all_planners_test">
+
+  <!--RRT-BASED PLANNERS  -->
+  <Problem File="tiago_RRTConnect.xml" PlannerAlias="RRTConnect"/>
+  <Problem File="tiago_LazyRRT.xml" PlannerAlias="LazyRRT"/>
+
+
+  <!--  PRM-BASED PLANNERS  -->
+  <Problem File="tiago_PRMHalton.xml" PlannerAlias="PRMHalton"/>
+  <Problem File="tiago_PRMGaussian.xml" PlannerAlias="PRMGaussian"/>
+
+
+
+  <!--  GENERAL BENCHMARK SETTINGS  -->
+  <Parameter Name="maxTime" Value="35.0"/>
+  <Parameter Name="maxMem" Value="8192.0"/>
+  <Parameter Name="runCount" Value="5"/>
+  <Parameter Name="displayProgress" Value="true"/>
+  <Parameter Name="filename" Value="results_all_planners_tiago_test4.log"/>
+  <Parameter Name="timeBetweenUpdates" Value="0.2"/>
+
+</Benchmark>

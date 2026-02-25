@@ -1,0 +1,149 @@
+<?xml version="1.0"?>
+<Config>
+
+  <Problemfiles>
+    <kautham name="tiago_RRTConnect_WIPE.xml"/>
+    <pddldomain name="ff-domains/manipulation_clean.pddl"/>
+    <pddlproblem name="ff-domains/manipulation_problem_clean_1"/>
+    <graspit name=""/>
+  </Problemfiles>
+
+  <States>
+    <Initial>
+      <!-- napkin pose behind counter -->
+      <Object name="napkin" kthname="napkin">
+        -2.5 0.95 0.75  0 0 0 1
+      </Object>
+      <Robot name="TIAGO" controlfile="controls/tiago_only_mobile.cntr">
+        0.130 0.601 1 
+      </Robot>
+
+    </Initial>
+  </States>
+
+  <Actions>
+    <!-- ===================================================== -->
+    <!-- PICK NAPKIN at BEHINDCOUNTER                       -->
+    <!-- ===================================================== -->
+    <Move robot="TIAGO" region_from="COUNTERA" region_to="BEHINDCOUNTER">
+      <Rob> tiago </Rob>
+      <Cont>controls/tiago_only_mobile.cntr</Cont>
+      <!-- COUNTERB -->
+      <InitControls> 0.130 0.601 1 </InitControls>
+      <!-- BEHINDCOUNTER -->
+      <GoalControls> 0.170 0.60 1 </GoalControls>
+    </Move>
+
+    <Pick robot="TIAGO" object="napkin" region="BEHINDCOUNTER">
+      <Rob> tiago </Rob>
+      <Obj> napkin </Obj>
+      <Link> gripper_link </Link>
+      <Cont>controls/tiago_torso_arm_gripper_CounterA_WIPE.cntr</Cont>
+      <!-- Home posture ) -->
+      <HomeControls>
+        1 0.08 1 0.452 0.57 0.825 0.11 0.5 1
+      </HomeControls>
+      <!-- Grasp posture for napkin -->
+      <GraspControls grasp="topgrasp">
+        0.230 0.450 0.93 0.620 0.57 0.825 0.11 0.50 1
+      </GraspControls>
+    </Pick>
+
+    <!-- ===================================================== -->
+    <!-- MOVE from BEHINDCOUNTER to COUNTERB      -->
+    <!-- ===================================================== -->
+    
+    <Move robot="TIAGO" region_from="BEHINDCOUNTER" region_to="COUNTERB">
+      <Rob> tiago </Rob>
+      <Cont>controls/tiago_only_mobile.cntr</Cont>
+
+      <!-- BEHINDCOUNTER -->
+      <InitControls> 0.170 0.601 1 </InitControls>
+      <!-- COUNTERB -->
+      <GoalControls> 0.932 0.4 0.75 </GoalControls>
+    </Move>
+
+
+    <!-- ===================================================== -->
+    <!-- WIPE COUNTERB surface (Cycles)                        -->
+    <!-- ===================================================== -->
+    <Wipe robot="TIAGO" surface="COUNTERB_SURFACE" region="COUNTERB">
+      <Rob> tiago </Rob>
+      <Obj> napkin </Obj>
+      <Cont>controls/tiago_torso_arm_gripper_counterB.cntr</Cont>
+
+      <HomeControls>
+        0.43 0.5 0.93 0.62 0.57 0.825 0.11 0.5 1
+      </HomeControls>
+
+      <ApproachControls>
+        0.43 0.5 0.93 0.62 0.57 0.825 0.11 0.5 1
+      </ApproachControls>
+
+      <ContactA>
+        0.43 0.4 0.93 0.62 0.57 0.825 0.11 0.5 1
+      </ContactA>
+
+      <ContactB>
+        0.43 0.6 0.93 0.62 0.57 0.825 0.11 0.5 1
+      </ContactB>
+
+      <RetreatControls>
+        0.43 0.5 0.93 0.62 0.57 0.825 0.11 0.5 1
+      </RetreatControls>
+
+      <Cycles> 5 </Cycles>
+    </Wipe>
+
+
+    <!-- ===================================================== -->
+    <!-- MOVE back to BEHINDCOUNTER                          -->
+    <!-- ===================================================== -->
+    <Move robot="TIAGO" region_from="COUNTERB" region_to="BEHINDCOUNTER">
+      <Rob> tiago </Rob>
+      <Cont>controls/tiago_only_mobile.cntr</Cont>
+      <!-- COUNTERB -->
+      <InitControls> 0.932 0.4 0.75 </InitControls>
+      <!-- BEHINDCOUNTER -->
+      <GoalControls> 0.170 0.601 1  </GoalControls>
+    </Move>
+
+
+    <!-- ===================================================== -->
+    <!-- PLACE napkin back BEHINDCOUNTER                     -->
+    <!-- ===================================================== -->
+    <Place robot="TIAGO" object="napkin" region="BEHINDCOUNTER">
+      <Rob> tiago </Rob>
+      <Obj> napkin </Obj>
+      <Cont>controls/tiago_torso_arm_gripper_CounterA_WIPE.cntr</Cont>
+      <HomeControls>
+        1 0.08 1 0.452 0.57 0.825 0.11 0.5 1
+      </HomeControls>
+      <GraspControls grasp="topgrasp">
+        0.230 0.450 0.93 0.620 0.57 0.825 0.11 0.50 1
+      </GraspControls>
+    </Place>
+
+    <Move robot="TIAGO" region_from="COUNTERB" region_to="COUNTERA">
+      <Rob> tiago </Rob>
+      <Cont>controls/tiago_only_mobile.cntr</Cont>
+      <!-- COUNTERB -->
+      <InitControls> 0.932 0.4 0.75 </InitControls>
+      <!-- BEHINDCOUNTER -->
+      <GoalControls> 0.130 0.60 1 </GoalControls>
+    </Move>
+    <!-- ===================================================== -->
+    <!-- MOVE back to BEHINDCOUNTER                          -->
+    <!-- ===================================================== -->
+    <Move robot="TIAGO" region_from="BEHINDCOUNTER" region_to="COUNTERA">
+      <Rob> tiago </Rob>
+      <Cont>controls/tiago_only_mobile.cntr</Cont>
+      <!-- COUNTERB -->
+      <InitControls> 0.170 0.601 1 </InitControls>
+      <!-- BEHINDCOUNTER -->
+      <GoalControls> 0.130 0.60 1 </GoalControls>
+    </Move>
+
+
+  </Actions>
+</Config>

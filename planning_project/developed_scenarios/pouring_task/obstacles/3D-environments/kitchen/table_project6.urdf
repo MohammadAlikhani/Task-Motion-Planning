@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<robot name="table_project6">
+  <link name="base">
+    <visual>
+      <origin xyz="3.5 0.9 0" rpy="0 0 1.19"/>
+      <geometry>
+        <mesh filename="./restaurant_chair_and_table_set.glb" scale="11 11 11"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="3.5 0.9 0" rpy="0 0 1.19"/>
+      <geometry>
+        <mesh filename="./restaurant_chair_and_table_set.glb" scale="11 11 11"/>
+      </geometry>
+    </collision>
+  </link>
+</robot>

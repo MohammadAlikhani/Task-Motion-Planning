@@ -1,0 +1,91 @@
+<?xml version="1.0"?>
+<Problem name="tiago_CB_RRT_Kinodynamic">
+	<Robot robot="./robots/robot_instances/tiago_robot/tiago.urdf.xacro" scale="1.0">
+		<KauthamName name="tiago" />
+		<Limits name="X" min="-5" max="5" />
+		<Limits name="Y" min="-5" max="5" />
+		<Limits name="Z" min="0.001" max="0.010" />
+	</Robot>
+	<Obstacle obstacle="./obstacles/3D-environments/kitchen/table_project1.urdf" scale="1">
+		<KauthamName name="table_project1" />
+		<Home X="1.2" Y="-0.8" Z="0.0" TH="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="./obstacles/3D-environments/kitchen/kitchenfloor.urdf" scale="1">
+		<KauthamName name="kitchenfloor" />
+		<Home X="0" Y="0" Z="0.0" TH="0.0"/>
+
+		<Home TH="0.0" WZ="0.0" WY="0.0" WX="0.0" Z="-0.001" Y="0.0" X="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="./obstacles/3D-environments/kitchen/table_project2.urdf" scale="1">
+		<KauthamName name="table_project2" />
+		<Home X="1.5" Y="0.0" Z="0.0" TH="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="./obstacles/3D-environments/kitchen/table_project3.urdf" scale="1">
+		<KauthamName name="table_project3" />
+		<Home X="1.2" Y="0.8" Z="0.0" TH="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="./obstacles/3D-environments/kitchen/bar_project.urdf" scale="1">
+		<KauthamName name="bar" />
+		<Home X="1.2" Y="-0.8" Z="0.0" TH="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="./obstacles/3D-environments/kitchen/table_project4.urdf" scale="1">
+		<KauthamName name="table_project4" />
+		<Home X="1.2" Y="0.8" Z="0.0" TH="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="./obstacles/3D-environments/kitchen/table_project5.urdf" scale="1">
+		<KauthamName name="table_project5" />
+		<Home X="1.2" Y="0.8" Z="0.0" TH="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="./obstacles/3D-environments/kitchen/table_project6.urdf" scale="1">
+		<KauthamName name="table_project6" />
+		<Home TH="0.0" WZ="0.0" WY="0.0" WX="0.0" Z="-0.001" Y="0.0" X="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="./obstacles/3D-environments/kitchen/big_table.urdf" scale="1">
+		<KauthamName name="big_table" />
+		<Home TH="0.0" WZ="0.0" WY="0.0" WX="0.0" Z="-0.001" Y="0.0" X="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="./obstacles/3D-environments/kitchen/coffee_cart.urdf" scale="1">
+		<KauthamName name="coffee_cart" />
+		<Home TH="0.0" WZ="0.0" WY="0.0" WX="0.0" Z="-0.001" Y="0.0" X="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="./obstacles/3D-environments/kitchen/coffee_cart2.urdf" scale="1">
+		<KauthamName name="coffee_cart2" />
+		<Home TH="0.0" WZ="0.0" WY="0.0" WX="0.0" Z="-0.001" Y="0.0" X="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="./obstacles/3D-environments/kitchen/mug1.urdf" scale="1">
+		<KauthamName name="mug1" />
+		<Home TH="0.0" WZ="0.0" WY="0.0" WX="0.0" Z="-0.001" Y="0.0" X="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="./obstacles/3D-environments/kitchen/mug2.urdf" scale="1">
+		<KauthamName name="mug2" />
+		<Home TH="0.0" WZ="0.0" WY="0.0" WX="0.0" Z="-0.001" Y="0.0" X="0.0" />
+	</Obstacle>
+	<Controls robot="./controls/test_combined_2.cntr" />
+	<Planner>
+	<Parameters>
+        <!-- Control-based SST for differential drive robots -->
+        <Name>omplcSSTdualdrive</Name>
+        <!-- Planner behavior -->
+        <Parameter name="Goal Bias">0.05</Parameter>
+        <Parameter name="PropagationStepSize">0.005</Parameter>
+        <Parameter name="MinDuration">1</Parameter>
+        <Parameter name="MaxDuration">30</Parameter>
+        <Parameter name="ControlBound">0.5</Parameter>
+        <Parameter name="OnlyForward (0/1)">0</Parameter>
+        <Parameter name="SelectionRadius">0.4</Parameter>
+        <Parameter name="PruningRadius">0.1</Parameter>
+        <!-- Robot-specific parameters (wheel geometry) -->
+        <Parameter name="DualDriveRadius">0.098</Parameter>      <!-- wheel radius (m) -->
+        <Parameter name="DualDriveDistance">0.404</Parameter>     <!-- wheel separation (m) -->
+    </Parameters>
+	<Queries>
+		<Query>
+		<RobotControl name="tiago_x" init="0.17" goal="0.17"/>
+		<RobotControl name="tiago_y" init="0.53" goal="0.60"/>
+		<RobotControl name="tiago_rz" init="0.50" goal="0.50"/>
+		</Query>
+	</Queries>
+	</Planner>
+
+
+</Problem>

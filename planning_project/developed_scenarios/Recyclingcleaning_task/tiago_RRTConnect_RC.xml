@@ -1,0 +1,128 @@
+<?xml version="1.0"?>
+<Problem name="tiago_arm_reach_test_fullscene">
+	<Robot robot="/robots/robot_instances/tiago_robot/tiago.urdf.xacro" scale="1.0">
+		<KauthamName name="tiago" />
+		<Limits name="X" min="-5" max="5" />
+		<Limits name="Y" min="-5" max="5" />
+		<Limits name="Z" min="0.001" max="0.010" />
+	</Robot>
+	<Obstacle obstacle="/obstacles/3D-environments/kitchen/table_project1.urdf" scale="1">
+		<KauthamName name="table_project1" />
+		<Home X="1.2" Y="-0.8" Z="0.0" TH="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="/obstacles/3D-environments/kitchen/kitchenfloor.urdf" scale="1">
+		<KauthamName name="kitchenfloor" />
+		<Home TH="0.0" WZ="0.0" WY="0.0" WX="0.0" Z="-0.001" Y="0.0" X="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="/obstacles/3D-environments/kitchen/table_project2.urdf" scale="1">
+		<KauthamName name="table_project2" />
+		<Home X="1.5" Y="0.0" Z="0.0" TH="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="/obstacles/3D-environments/kitchen/table_project3.urdf" scale="1">
+		<KauthamName name="table_project3" />
+		<Home X="1.2" Y="0.8" Z="0.0" TH="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="/obstacles/3D-environments/kitchen/bar_project.urdf" scale="1">
+		<KauthamName name="bar" />
+		<Home X="1.2" Y="-0.8" Z="0.0" TH="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="/obstacles/3D-environments/kitchen/table_project4.urdf" scale="1">
+		<KauthamName name="table_project4" />
+		<Home X="1.2" Y="0.8" Z="0.0" TH="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="/obstacles/3D-environments/kitchen/table_project5.urdf" scale="1">
+		<KauthamName name="table_project5" />
+		<Home X="1.2" Y="0.8" Z="0.0" TH="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="/obstacles/3D-environments/kitchen/table_project6.urdf" scale="1">
+		<KauthamName name="table_project6" />
+		<Home TH="0.0" WZ="0.0" WY="0.0" WX="0.0" Z="-0.001" Y="0.0" X="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="/obstacles/3D-environments/kitchen/big_table.urdf" scale="1">
+		<KauthamName name="big_table" />
+		<Home TH="0.0" WZ="0.0" WY="0.0" WX="0.0" Z="-0.001" Y="0.0" X="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="/obstacles/3D-environments/kitchen/coffee_cart.urdf" scale="1">
+		<KauthamName name="coffee_cart" />
+		<Home TH="0.0" WZ="0.0" WY="0.0" WX="0.0" Z="-0.001" Y="0.0" X="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="/obstacles/3D-environments/kitchen/coffee_cart2.urdf" scale="1">
+		<KauthamName name="coffee_cart2" />
+		<Home TH="0.0" WZ="0.0" WY="0.0" WX="0.0" Z="-0.001" Y="0.0" X="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="/obstacles/3D-environments/kitchen/mug2.urdf" scale="1">
+		<KauthamName name="mug2" />
+		<Home TH="0.0" WZ="0.0" WY="0.0" WX="0.0" Z="-0.001" Y="0.0" X="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="/obstacles/3D-environments/kitchen/trash_bin.urdf" scale="1">
+		<KauthamName name="trash_bin" />
+		<Home TH="0.0" WZ="0.0" WY="0.0" WX="0.0" Z="-0.001" Y="0.0" X="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="/obstacles/3D-environments/kitchen/gas.urdf" scale="1">
+		<KauthamName name="gas" />
+		<Home TH="0.0" WZ="0.0" WY="0.0" WX="0.0" Z="-0.001" Y="0.0" X="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="/obstacles/3D-environments/kitchen/coffee_pot.urdf" scale="1">
+		<KauthamName name="coffee_pot" />
+		<Home TH="0.0" WZ="0.0" WY="0.0" WX="0.0" Z="-0.001" Y="0.0" X="0.0" />
+	</Obstacle>
+
+	<Obstacle obstacle="/obstacles/3D-environments/kitchen/napkin.urdf" scale="1">
+		<KauthamName name="napkin" />
+		<Home TH="0.0" WZ="0.0" WY="0.0" WX="0.0" Z="-0.001" Y="0.0" X="0.0" />
+	</Obstacle>
+	
+	<Obstacle obstacle="/obstacles/3D-environments/kitchen/Plastic_bottle.urdf" scale="1">
+		<KauthamName name="Plastic_bottle" />
+		<Home TH="0.0" WZ="0.0" WY="0.0" WX="0.0" Z="-0.001" Y="0.0" X="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="/obstacles/3D-environments/kitchen/glass_bottle.urdf" scale="1">
+		<KauthamName name="glass_bottle" />
+		<Home TH="0.0" WZ="0.0" WY="0.0" WX="0.0" Z="-0.001" Y="0.0" X="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="/obstacles/3D-environments/kitchen/mug3_top.urdf" scale="1">
+		<KauthamName name="mug3_top" />
+		<Home TH="0.0" WZ="0.0" WY="0.0" WX="0.0" Z="-0.001" Y="0.0" X="0.0" />
+	</Obstacle>
+
+	<Obstacle obstacle="/obstacles/3D-environments/kitchen/milk.urdf" scale="1">
+		<KauthamName name="milk" />
+		<Home TH="0.0" WZ="0.0" WY="0.0" WX="0.0" Z="-0.001" Y="0.0" X="0.0" />
+	</Obstacle>
+
+	<Controls robot="/controls/tiago.cntr" />
+
+
+	<Planner>
+		<Parameters>
+			<Name>omplRRTConnect</Name>
+			<Parameter name="Range">0.3</Parameter>
+			<Parameter name="_Cspace Drawn">0</Parameter>
+			<Parameter name="_Incremental (0/1)">0</Parameter>
+			<Parameter name="_Max Planning Time">60</Parameter>
+			<Parameter name="_Path Drawn (0/1)">1</Parameter>
+			<Parameter name="_Simplify Solution">2</Parameter>
+			<Parameter name="_Speed Factor">10</Parameter>
+		</Parameters>
+		<Queries>
+			<Query>
+				<RobotControl name="tiago_x" init="0.173" goal="0.932" />
+				<RobotControl name="tiago_y" init="0.484" goal="0.400" />
+				<RobotControl name="tiago_rz" init="1.000" goal="0.750" />
+				<RobotControl name="wheel_right_joint" init="0.500" goal="0.500" />
+				<RobotControl name="wheel_left_joint" init="0.500" goal="0.500" />
+				<RobotControl name="torso_lift_joint" init="1.000" goal="0.430" />
+				<RobotControl name="arm_1_joint" init="0.080" goal="0.464" />
+				<RobotControl name="arm_2_joint" init="1.000" goal="0.930" />
+				<RobotControl name="arm_3_joint" init="0.452" goal="0.620" />
+				<RobotControl name="arm_4_joint" init="0.570" goal="0.570" />
+				<RobotControl name="arm_5_joint" init="0.825" goal="0.825" />
+				<RobotControl name="arm_6_joint" init="0.110" goal="0.110" />
+				<RobotControl name="arm_7_joint" init="0.500" goal="0.500" />
+				<RobotControl name="gripper_finger_joint" init="1.000" goal="1.000" />
+				<RobotControl name="head_1_joint" init="0.500" goal="0.500" />
+				<RobotControl name="head_2_joint" init="0.500" goal="0.500" />
+			</Query>
+		</Queries>
+	</Planner>
+</Problem>

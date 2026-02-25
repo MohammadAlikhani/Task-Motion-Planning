@@ -1,0 +1,20 @@
+<?xml version="1.0"?>
+<Benchmark Name="Tiago_PRM_neighbors">
+  <Problem File="tiago_PRM.xml" PlannerAlias="PRM_5">
+    <Parameter Name="MaxNearestNeighbors" Value="5"/>
+  </Problem>
+  <Problem File="tiago_PRM.xml" PlannerAlias="PRM_10">
+    <Parameter Name="MaxNearestNeighbors" Value="10"/>
+  </Problem>
+  <Problem File="tiago_PRM.xml" PlannerAlias="PRM_20">
+    <Parameter Name="MaxNearestNeighbors" Value="20"/>
+  </Problem>
+  <Problem File="tiago_PRM.xml" PlannerAlias="PRM_30">
+    <Parameter Name="MaxNearestNeighbors" Value="30"/>
+  </Problem>
+
+  <Parameter Name="maxTime" Value="40.0"/>
+  <Parameter Name="runCount" Value="5"/>
+  <Parameter Name="displayProgress" Value="true"/>
+  <Parameter Name="filename" Value="results_tiago_PRM_neighbors2.log"/>
+</Benchmark>

@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<robot name="napkin">
+  <link name="base">
+    <visual>
+      <origin xyz="-2.5 0.95 0.75" rpy="0 0 1.5708"/>
+      <geometry>
+        <mesh filename="./nintendogs_sponge.glb" scale="0.08 0.08 0.08"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-2.5 0.95 0.75" rpy="0 0 1.5708"/>
+      <geometry>
+        <mesh filename="./nintendogs_sponge.glb" scale="0.08 0.08 0.08"/>
+      </geometry>
+    </collision>
+  </link>
+</robot>

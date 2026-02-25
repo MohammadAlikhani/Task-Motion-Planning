@@ -1,0 +1,102 @@
+(define (problem full_bar_task)
+  (:domain merged_tamp)
+
+  (:objects
+    TIAGO - robot
+
+    CLEAN_BUCKET
+    COFFEE_POT
+    MUG_33
+    MUG22 - object
+
+    COUNTERW
+    COUNTERB
+    STEP1
+    STEP2
+    STEP3
+    GOAL
+    OBSTACLE
+    SAFE_ZONE
+    COFFEEPOT_POSITION - region
+  )
+
+  (:init
+    ;; robot
+    (at TIAGO COUNTERW)
+    (handempty TIAGO)
+
+    ;; objects
+    (object-at CLEAN_BUCKET OBSTACLE)
+    (object-at MUG_33 GOAL)
+    (object-at COFFEE_POT COFFEEPOT_POSITION)
+    (object-at MUG22 STEP3)
+
+    ;; object state
+    (clear CLEAN_BUCKET)
+    (clear COFFEE_POT)
+    (clear MUG22)
+
+    ;; blocking relation
+    (iscritical CLEAN_BUCKET MUG_33)
+
+    ;; -------------------------
+    ;; CONNECTIVITY (REAL TOPOLOGY)
+    ;; -------------------------
+
+    (connected COUNTERW OBSTACLE)
+    (connected OBSTACLE SAFE_ZONE)
+
+    (connected SAFE_ZONE GOAL)
+    (connected GOAL STEP1)
+
+    (connected COFFEEPOT_POSITION STEP2)
+    (connected COFFEEPOT_POSITION STEP1)
+
+    (connected STEP1 COFFEEPOT_POSITION)
+    (connected STEP2 COFFEEPOT_POSITION)
+
+    (connected STEP1 STEP2)
+    (connected STEP2 STEP1)
+    (connected STEP1 STEP3)
+    (connected STEP2 STEP3)
+
+    (connected STEP1 GOAL)
+    (connected GOAL STEP1)
+
+    (connected STEP3 COUNTERW)
+    (connected COUNTERW COUNTERB)
+
+ 
+    ;; INITIAL BLOCKS
+
+    ;; GOAL blocked
+    (blocked STEP1 GOAL)
+    (blocked GOAL STEP1)
+
+    ;; coffee area blocked
+    (blocked SAFE_ZONE COFFEEPOT_POSITION)
+    (blocked COFFEEPOT_POSITION SAFE_ZONE)
+
+    ;; placement permissions
+    (allowed-place CLEAN_BUCKET SAFE_ZONE)
+    (allowed-place MUG_33 STEP1)
+    (allowed-place COFFEE_POT STEP1)
+    (allowed-place MUG22 COUNTERB)
+
+    ;; pouring setup
+    (aligned_for_pour MUG_33 STEP1)
+    (aligned_for_pour MUG22 STEP2)
+    (has_coffee COFFEE_POT)
+  )
+
+  (:goal
+    (and
+      (object-at MUG_33 STEP1)
+      (filled MUG_33)
+      (filled MUG22)
+      (object-at MUG22 COUNTERB)
+      (object-at COFFEE_POT STEP1)
+      (handempty TIAGO)
+    )
+  )
+)

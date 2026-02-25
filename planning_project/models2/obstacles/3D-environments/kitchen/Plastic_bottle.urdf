@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<robot name="Plastic_bottle">
+  <link name="base">
+    <visual>
+      <origin xyz="4.25 0.15 0.80" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="./Plastic_bottle.glb" scale="1 1 1"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="4.25 0.15 0.80" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="./Plastic_bottle.glb" scale="1 1 1"/>
+      </geometry>
+    </collision>
+  </link>
+</robot>

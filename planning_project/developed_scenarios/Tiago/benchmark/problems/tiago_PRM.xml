@@ -1,0 +1,79 @@
+<?xml version="1.0"?>
+<Problem name="tiago_arm_reach_test_fullscene">
+	<Robot robot="./robots/robot_instances/tiago_robot/tiago.urdf.xacro" scale="1.0">
+		<KauthamName name="tiago" />
+		<Limits name="X" min="-5" max="5" />
+		<Limits name="Y" min="-5" max="5" />
+		<Limits name="Z" min="0.001" max="0.010" />
+	</Robot>
+	<Obstacle obstacle="./obstacles/3D-environments/kitchen/table_project1.urdf" scale="1">
+		<KauthamName name="table_project1" />
+		<Home X="1.2" Y="-0.8" Z="0.0" TH="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="./obstacles/3D-environments/kitchen/kitchenfloor.urdf" scale="1">
+		<KauthamName name="kitchenfloor" />
+		<Home X="0" Y="0" Z="0.0" TH="0.0"/>
+
+		<Home TH="0.0" WZ="0.0" WY="0.0" WX="0.0" Z="-0.001" Y="0.0" X="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="./obstacles/3D-environments/kitchen/table_project2.urdf" scale="1">
+		<KauthamName name="table_project2" />
+		<Home X="1.5" Y="0.0" Z="0.0" TH="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="./obstacles/3D-environments/kitchen/table_project3.urdf" scale="1">
+		<KauthamName name="table_project3" />
+		<Home X="1.2" Y="0.8" Z="0.0" TH="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="./obstacles/3D-environments/kitchen/bar_project.urdf" scale="1">
+		<KauthamName name="bar" />
+		<Home X="1.2" Y="-0.8" Z="0.0" TH="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="./obstacles/3D-environments/kitchen/table_project4.urdf" scale="1">
+		<KauthamName name="table_project4" />
+		<Home X="1.2" Y="0.8" Z="0.0" TH="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="./obstacles/3D-environments/kitchen/table_project5.urdf" scale="1">
+		<KauthamName name="table_project5" />
+		<Home X="1.2" Y="0.8" Z="0.0" TH="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="./obstacles/3D-environments/kitchen/table_project6.urdf" scale="1">
+		<KauthamName name="table_project6" />
+		<Home TH="0.0" WZ="0.0" WY="0.0" WX="0.0" Z="-0.001" Y="0.0" X="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="./obstacles/3D-environments/kitchen/big_table.urdf" scale="1">
+		<KauthamName name="big_table" />
+		<Home TH="0.0" WZ="0.0" WY="0.0" WX="0.0" Z="-0.001" Y="0.0" X="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="./obstacles/3D-environments/kitchen/coffee_cart.urdf" scale="1">
+		<KauthamName name="coffee_cart" />
+		<Home TH="0.0" WZ="0.0" WY="0.0" WX="0.0" Z="-0.001" Y="0.0" X="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="./obstacles/3D-environments/kitchen/coffee_cart2.urdf" scale="1">
+		<KauthamName name="coffee_cart2" />
+		<Home TH="0.0" WZ="0.0" WY="0.0" WX="0.0" Z="-0.001" Y="0.0" X="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="./obstacles/3D-environments/kitchen/mug1.urdf" scale="1">
+		<KauthamName name="mug1" />
+		<Home TH="0.0" WZ="0.0" WY="0.0" WX="0.0" Z="-0.001" Y="0.0" X="0.0" />
+	</Obstacle>
+	<Obstacle obstacle="./obstacles/3D-environments/kitchen/mug2.urdf" scale="1">
+		<KauthamName name="mug2" />
+		<Home TH="0.0" WZ="0.0" WY="0.0" WX="0.0" Z="-0.001" Y="0.0" X="0.0" />
+	</Obstacle>
+	<Controls robot="./controls/test_combined_2.cntr" />
+	<Planner>
+	<Parameters>
+		<Name>omplPRM</Name>
+		<Parameter name="_Max Planning Time">20</Parameter>
+		<Parameter name="_Speed Factor">10</Parameter>
+	</Parameters>
+	<Queries>
+		<Query>
+		<RobotControl name="tiago_x" init="0.17" goal="0.90"/>
+		<RobotControl name="tiago_y" init="0.53" goal="0.68"/>
+		<RobotControl name="tiago_rz" init="0.50" goal="0.70"/>
+		</Query>
+	</Queries>
+	</Planner>
+
+</Problem>

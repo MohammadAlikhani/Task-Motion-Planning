@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<robot name="mug3_top">
+  <link name="base">
+    <visual>
+      <origin xyz="-2.5 -0.2 0.8" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="./mug1.glb" scale="0.035 0.035 0.035"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-2.5 -0.2 0.8" rpy="0 0 0"/>
+      <geometry>
+        <mesh filename="./mug1.glb" scale="0.035 0.035 0.035"/>
+      </geometry>
+    </collision>
+  </link>
+</robot>

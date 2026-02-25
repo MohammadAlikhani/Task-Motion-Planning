@@ -1,0 +1,101 @@
+Panels:
+  - Class: rviz_common/Displays
+    Name: Displays
+    Help Height: 87
+    Property Tree Widget:
+      Expanded: ~
+      Splitter Ratio: 0.636
+    Tree Height: 639
+
+  - Class: rviz_common/Selection
+    Name: Selection
+
+  - Class: rviz_common/Tool Properties
+    Name: Tool Properties
+    Splitter Ratio: 0.58
+
+  - Class: rviz_common/Views
+    Name: Views
+    Splitter Ratio: 0.5
+
+  - Class: rviz_common/Time
+    Name: Time
+
+Visualization Manager:
+  Class: ""
+  Enabled: true
+
+  Global Options:
+    Background Color: 48; 48; 48
+    Fixed Frame: kthm_world
+    Frame Rate: 30
+
+  Displays:
+
+    - Class: rviz_default_plugins/Grid
+      Enabled: true
+      Name: Grid
+      Alpha: 0.5
+      Cell Size: 1
+      Plane: XY
+      Plane Cell Count: 10
+
+    - Class: rviz_default_plugins/TF
+      Enabled: true
+      Name: TF
+      Show Arrows: true
+      Show Axes: true
+      Show Names: true
+
+    - Class: rviz_default_plugins/RobotModel
+      Name: TIAGO
+      Enabled: true
+      Description Source: Topic
+      Description Topic:
+        Value: /kthm/tiago/robot_description
+      Visual Enabled: true
+
+    - Class: rviz_default_plugins/RobotModel
+      Name: KITCHEN
+      Enabled: true
+      Description Source: Topic
+      Description Topic:
+        Value: /kthm/kitchen/robot_description
+      Visual Enabled: true
+
+    - Class: rviz_default_plugins/RobotModel
+      Name: MUG2
+      Enabled: true
+      Description Source: Topic
+      Description Topic:
+        Value: /kthm/mug2/robot_description
+      Visual Enabled: true
+
+  Tools:
+    - Class: rviz_default_plugins/Interact
+    - Class: rviz_default_plugins/MoveCamera
+    - Class: rviz_default_plugins/Select
+    - Class: rviz_default_plugins/FocusCamera
+    - Class: rviz_default_plugins/Measure
+    - Class: rviz_default_plugins/SetInitialPose
+      Topic:
+        Value: /initialpose
+    - Class: rviz_default_plugins/SetGoal
+      Topic:
+        Value: /goal_pose
+    - Class: rviz_default_plugins/PublishPoint
+      Topic:
+        Value: /clicked_point
+
+Views:
+  Current:
+    Class: rviz_default_plugins/Orbit
+    Name: Current View
+    Target Frame: <Fixed Frame>
+    Distance: 5.0
+    Pitch: 0.3
+    Yaw: 5.0
+
+Window Geometry:
+  Width: 1280
+  Height: 900

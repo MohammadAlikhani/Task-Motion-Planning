@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<robot name="gas">
+  <link name="base">
+    <!-- VISUAL -->
+    <visual>
+      <!-- placed slightly above bar surface -->
+      <origin xyz="-3.4 2.45 0.001" rpy="0 0 -1.58"/>
+      <geometry>
+        <mesh filename="./gas.glb" scale="0.002 0.002 0.002"/>
+      </geometry>
+    </visual>
+
+    <!-- COLLISION -->
+    <collision>
+      <origin xyz="-3.4 2.45 0.001" rpy="0 0 -1.58"/>
+      <geometry>
+        <mesh filename="./gas.glb" scale="0.002 0.002 0.002"/>
+      </geometry>
+    </collision>
+  </link>
+</robot>

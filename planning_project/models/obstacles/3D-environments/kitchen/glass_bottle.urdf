@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<robot name="glass_bottle">
+  <link name="base">
+    <visual>
+      <origin xyz="-2.5 -0.55 0.82" rpy="0 0 1.5708"/>
+      <geometry>
+        <mesh filename="./nintendogs_sponge.glb" scale="0.08 0.08 0.08"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-2.5 -0.55 0.82" rpy="0 0 1.5708"/>
+      <geometry>
+        <mesh filename="./nintendogs_sponge.glb" scale="0.08 0.08 0.08"/>
+      </geometry>
+    </collision>
+  </link>
+</robot>

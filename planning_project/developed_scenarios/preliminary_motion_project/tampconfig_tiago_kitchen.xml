@@ -1,0 +1,61 @@
+<?xml version="1.0"?>
+<Config>
+    <Problemfiles>
+        <kautham name="tiago_RRTConnect.xml" />
+        <pddldomain name="ff-domains/manipulationdomain.pddl" />
+        <pddlproblem name="ff-domains/manipulation_problem_mug2" />
+        <graspit name="" />
+    </Problemfiles>
+
+    <States>
+        <Initial>
+
+            <!-- Mug object for Kautham -->
+            <Object name="MUG2" kthname="mug2">
+                -2.50 -0.20 0.68 0 0 0 1
+            </Object>
+
+            <!-- Tiago initial base pose (your sample) -->
+            <Robot name="TIAGO" controlfile="controls/tiago_only_mobile.cntr">
+                0.172 0.484 1
+            </Robot>
+
+        </Initial>
+    </States>
+
+    <Actions>
+
+        <Pick robot="TIAGO" object="MUG2" region="COUNTERA">
+            <Rob> tiago </Rob>
+            <Obj> mug2 </Obj>
+            <Link> gripper_link </Link>
+
+            <Cont>controls/tiago_torso_arm_gripper_counterA.cntr</Cont>
+
+            <!-- Arm posture before grasp -->
+            <HomeControls>
+                1 0.08 1 0.452 0.57 0.825 0.11 0.5 1
+            </HomeControls>
+
+            <!-- Your real grasp configuration -->
+            <GraspControls grasp="topgrasp">
+                0.232 0.464 0.93 0.62 0.57 0.825 0.11 0.5 1
+            </GraspControls>
+
+        </Pick>
+         <Place robot="TIAGO" object="MUG2" region="COUNTERB">
+            <Rob> tiago </Rob>
+            <Obj> mug2 </Obj>
+            <Cont>controls/tiago_torso_arm_gripper_counterB.cntr</Cont>
+            <HomeControls> 1 0.08 1 0.452 0.57 0.825 0.11 0.5 1</HomeControls>
+            <GraspControls grasp="topgrasp">0.43 0.464 0.93 0.62 0.57 0.825 0.11 0.5 1</GraspControls>
+        </Place>
+        <Move robot="TIAGO" region_from="COUNTERA" region_to="COUNTERB">
+        <Rob> tiago </Rob>
+        <Cont>controls/tiago_only_mobile.cntr</Cont>
+        <InitControls> 0.172 0.484 1</InitControls>
+        <GoalControls> 0.932 0.4 0.75</GoalControls>
+         </Move>
+
+    </Actions>
+</Config>

@@ -1,0 +1,49 @@
+(define (problem manipulation_problem_clean_all)
+  (:domain manipulation_clean)
+
+  (:objects
+    TIAGO - robot
+
+    ;; Locations (these should match your tampconfig regions)
+    COUNTERT COUNTERA COUNTERB COUNTERC COUNTERE BEHINDCOUNTER - location
+
+    ;; Objects
+    napkin - object
+
+    ;; Surfaces
+    COUNTERB_surface COUNTERC_surface COUNTERE_surface - surface
+  )
+
+  (:init
+    ;; Robot start
+    (at TIAGO COUNTERA)
+    (handEmpty TIAGO)
+
+    ;; Napkin location
+    (in napkin BEHINDCOUNTER)
+
+    ;; BEHINDCOUNTER as behindCounter
+    (behindCounter BEHINDCOUNTER)
+
+    ;; Surface location mapping
+    (surfaceAt COUNTERB_surface COUNTERB)
+    (surfaceAt COUNTERC_surface COUNTERC)
+    (surfaceAt COUNTERE_surface COUNTERE)
+
+    ;; Needs cleaning
+    (needsCleaning COUNTERB_surface)
+    (needsCleaning COUNTERC_surface)
+    (needsCleaning COUNTERE_surface)
+  )
+
+  (:goal
+    (and
+      (clean COUNTERE_surface)
+      (clean COUNTERB_surface)
+      (clean COUNTERC_surface)
+      (in napkin BEHINDCOUNTER)
+      (handEmpty TIAGO)
+      (at TIAGO COUNTERA)
+    )
+  )
+)

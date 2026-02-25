@@ -1,0 +1,34 @@
+(define (problem block-problem)
+  (:domain block-domain)
+
+  (:objects
+    TIAGO - robot
+    CLEAN_BUCKET MUG_33 - object
+    COUNTERW GOAL OBSTACLE SAFE_ZONE - region
+  )
+
+  (:init
+    ;; robot
+    (at TIAGO COUNTERW)
+    (handempty TIAGO)
+
+    ;; objects
+    (object-at CLEAN_BUCKET OBSTACLE)
+    (object-at MUG_33 GOAL)
+
+    ;; blocking
+    (clear CLEAN_BUCKET)
+    (clear MUG_33)
+    ;; placement
+    (allowed-place CLEAN_BUCKET SAFE_ZONE)
+    (allowed-place MUG_33 GOAL)
+
+    ;; NAVIGATION BLOCKS (KEY PART)
+    ;; Cannot reach GOAL while bucket is in OBSTACLE
+
+  )
+
+  (:goal
+    (holding TIAGO MUG_33)
+  )
+)

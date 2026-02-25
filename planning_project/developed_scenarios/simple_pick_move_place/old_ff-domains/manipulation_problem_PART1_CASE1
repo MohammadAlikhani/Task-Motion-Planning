@@ -1,0 +1,44 @@
+(define (problem pick_mug2_then_mug1)
+  (:domain manipulation)
+
+  (:objects
+    Tiago - robot
+    mug1 mug2 trash_bin - obstacle
+    counterA counterB counterC counterD - location
+  )
+
+  (:init
+    ;; robot start
+    (at Tiago counterA)
+    (handEmpty Tiago)
+
+    ;; object locations
+    (in mug2 counterA)
+    (in mug1 counterC)
+
+    ;; ordering constraint
+    (blocked mug1)
+    (unblocks mug2 mug1)
+    (unlock-location mug2 counterB)
+
+    ;; A <-> B
+    (connected counterA counterB)
+    (connected counterB counterA)
+
+    ;; B <-> C
+    (connected counterB counterC)
+    (connected counterC counterB)
+
+    ;; C <-> D
+    (connected counterC counterD)
+    (connected counterD counterC)
+  )
+
+  (:goal
+    (and
+      (in mug2 counterB)
+      (in mug1 counterD)
+      (at Tiago counterD)
+    )
+  )
+)

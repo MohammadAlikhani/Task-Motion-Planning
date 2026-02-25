@@ -1,0 +1,68 @@
+;; Problem definition for the recycling task.  The robot must pick up two
+;; mugs located on different counters and place them into the appropriate
+;; recycling bins based on their material (paper goes in the blue bin,
+;; plastic goes in the yellow bin).  After disposing of both mugs the
+;; robot should return to its original starting location with an empty
+;; hand.
+
+(define (problem manipulation_problem_recycling2)
+  (:domain manipulation_recycling)
+
+  ;; The objects that appear in the problem.  Locations correspond to
+  ;; work surfaces or bins; additional materials beyond paper and plastic
+  ;; are included so the domain remains extensible.  Only two mugs are
+  ;; considered in this instance.
+  (:objects
+    tiago - robot
+    counterA counterA_2 COUNTERB_R COUNTERE_R counterC counterD_Y counterD_B counterD_G counterD_R - location
+    mug1 mug2 mug3_top milk glass_bottle Plastic_bottle - object
+    paper plastic glass metal - material
+  )
+
+  (:init
+    ;; Initial robot pose and object locations
+    (in mug2 counterA)
+    (in mug1 counterC)
+    (in mug3_top counterA)
+    (in milk counterB_R)
+    (in Plastic_bottle counterE_R)
+    (in glass_bottle counterA_2)
+    (handEmpty tiago)
+    (at tiago counterA)
+
+    ;; Materials associated with each object.  Mug1 is plastic (yellow bin)
+    ;; and mug2 is paper (blue bin).  If more objects are added, they
+    ;; should receive their own material predicates here.
+    (material mug1 metal)
+    (material mug2 glass)
+    (material mug3_top paper)
+    (material milk paper)
+    (material Plastic_bottle plastic)
+    (material glass_bottle glass)
+
+    ;; Define which location serves as which recycling bin.  Only two bins
+    ;; are used in this scenario, but bins for glass and metal are
+    ;; declared for completeness.
+    (canRecycleAt counterD_Y plastic)
+    (canRecycleAt counterD_B paper)
+    (canRecycleAt counterD_G glass)
+    (canRecycleAt counterD_R metal)
+  )
+
+  ;; Goal: Both mugs must be in their correct recycling bins, the robot
+  ;; must be back at its starting counter, and the robot’s hand must be
+  ;; empty.  Additional goals can be added as needed.
+  (:goal
+    (and
+      ;(in mug1 counterD_R)
+      ;(in mug2 counterD_G)
+      ;(in mug3_top counterD_B)
+      
+      ;(in Plastic_bottle counterD_Y)
+      ;(in glass_bottle counterD_G)
+      (handEmpty tiago)
+      (at tiago counterA)
+      (in milk counterD_B)
+    )
+  )
+)

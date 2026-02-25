@@ -1,0 +1,700 @@
+Info:    Beginning benchmark
+Info:    Preparing for run 0 of geometric_PRM_Random
+Info:    Executing pre-run event for run 0 of planner geometric_PRM_Random ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Random: Starting planning with 2 states already in datastructure
+Info:    PRM_Random: Created 912 states
+Info:    SimpleSetup: Path simplification took 1.422771 seconds and changed from 56 to 11 states
+Info:    Executing post-run event for run 0 of planner geometric_PRM_Random ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 1 of geometric_PRM_Random
+Info:    Executing pre-run event for run 1 of planner geometric_PRM_Random ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Random: Starting planning with 2 states already in datastructure
+Info:    PRM_Random: Created 1355 states
+Info:    SimpleSetup: Path simplification took 0.989337 seconds and changed from 61 to 10 states
+Info:    Executing post-run event for run 1 of planner geometric_PRM_Random ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 2 of geometric_PRM_Random
+Info:    Executing pre-run event for run 2 of planner geometric_PRM_Random ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Random: Starting planning with 2 states already in datastructure
+Info:    PRM_Random: Created 1206 states
+Warning: Solution path may slightly touch on an invalid region of the state space
+         at line 711 in ./src/ompl/geometric/src/PathSimplifier.cpp
+Info:    SimpleSetup: Path simplification took 1.911006 seconds and changed from 45 to 13 states
+Info:    Executing post-run event for run 2 of planner geometric_PRM_Random ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 3 of geometric_PRM_Random
+Info:    Executing pre-run event for run 3 of planner geometric_PRM_Random ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Random: Starting planning with 2 states already in datastructure
+Info:    PRM_Random: Created 757 states
+Info:    SimpleSetup: Path simplification took 1.495050 seconds and changed from 56 to 10 states
+Info:    Executing post-run event for run 3 of planner geometric_PRM_Random ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 4 of geometric_PRM_Random
+Info:    Executing pre-run event for run 4 of planner geometric_PRM_Random ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Random: Starting planning with 2 states already in datastructure
+Info:    PRM_Random: Created 1094 states
+Info:    SimpleSetup: Path simplification took 2.313476 seconds and changed from 94 to 16 states
+Info:    Executing post-run event for run 4 of planner geometric_PRM_Random ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 5 of geometric_PRM_Random
+Info:    Executing pre-run event for run 5 of planner geometric_PRM_Random ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Random: Starting planning with 2 states already in datastructure
+Info:    PRM_Random: Created 1106 states
+Warning: Solution path may slightly touch on an invalid region of the state space
+         at line 711 in ./src/ompl/geometric/src/PathSimplifier.cpp
+Debug:   The solution path was slightly touching on an invalid region of the state space, but it was successfully fixed.
+Info:    SimpleSetup: Path simplification took 1.246687 seconds and changed from 43 to 11 states
+Info:    Executing post-run event for run 5 of planner geometric_PRM_Random ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 6 of geometric_PRM_Random
+Info:    Executing pre-run event for run 6 of planner geometric_PRM_Random ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Random: Starting planning with 2 states already in datastructure
+Info:    PRM_Random: Created 1107 states
+Info:    SimpleSetup: Path simplification took 1.240805 seconds and changed from 73 to 18 states
+Info:    Executing post-run event for run 6 of planner geometric_PRM_Random ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 7 of geometric_PRM_Random
+Info:    Executing pre-run event for run 7 of planner geometric_PRM_Random ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Random: Starting planning with 2 states already in datastructure
+Info:    PRM_Random: Created 959 states
+Debug:   The solution path was slightly touching on an invalid region of the state space, but it was successfully fixed.
+Info:    SimpleSetup: Path simplification took 1.723731 seconds and changed from 62 to 12 states
+Info:    Executing post-run event for run 7 of planner geometric_PRM_Random ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 8 of geometric_PRM_Random
+Info:    Executing pre-run event for run 8 of planner geometric_PRM_Random ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Random: Starting planning with 2 states already in datastructure
+Info:    PRM_Random: Created 1515 states
+Debug:   The solution path was slightly touching on an invalid region of the state space, but it was successfully fixed.
+Info:    SimpleSetup: Path simplification took 0.883107 seconds and changed from 58 to 11 states
+Info:    Executing post-run event for run 8 of planner geometric_PRM_Random ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 9 of geometric_PRM_Random
+Info:    Executing pre-run event for run 9 of planner geometric_PRM_Random ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Random: Starting planning with 2 states already in datastructure
+Info:    PRM_Random: Created 1253 states
+Warning: Solution path may slightly touch on an invalid region of the state space
+         at line 711 in ./src/ompl/geometric/src/PathSimplifier.cpp
+Info:    SimpleSetup: Path simplification took 1.510872 seconds and changed from 73 to 10 states
+Info:    Executing post-run event for run 9 of planner geometric_PRM_Random ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 10 of geometric_PRM_Random
+Info:    Executing pre-run event for run 10 of planner geometric_PRM_Random ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Random: Starting planning with 2 states already in datastructure
+Info:    PRM_Random: Created 1661 states
+Info:    SimpleSetup: Path simplification took 1.808770 seconds and changed from 76 to 12 states
+Info:    Executing post-run event for run 10 of planner geometric_PRM_Random ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 11 of geometric_PRM_Random
+Info:    Executing pre-run event for run 11 of planner geometric_PRM_Random ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Random: Starting planning with 2 states already in datastructure
+Info:    PRM_Random: Created 1027 states
+Info:    SimpleSetup: Path simplification took 2.394444 seconds and changed from 90 to 14 states
+Info:    Executing post-run event for run 11 of planner geometric_PRM_Random ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 12 of geometric_PRM_Random
+Info:    Executing pre-run event for run 12 of planner geometric_PRM_Random ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Random: Starting planning with 2 states already in datastructure
+Info:    PRM_Random: Created 1136 states
+Warning: Solution path may slightly touch on an invalid region of the state space
+         at line 711 in ./src/ompl/geometric/src/PathSimplifier.cpp
+Debug:   The solution path was slightly touching on an invalid region of the state space, but it was successfully fixed.
+Info:    SimpleSetup: Path simplification took 1.249740 seconds and changed from 48 to 12 states
+Info:    Executing post-run event for run 12 of planner geometric_PRM_Random ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 13 of geometric_PRM_Random
+Info:    Executing pre-run event for run 13 of planner geometric_PRM_Random ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Random: Starting planning with 2 states already in datastructure
+Info:    PRM_Random: Created 1270 states
+Info:    SimpleSetup: Path simplification took 1.945157 seconds and changed from 65 to 9 states
+Info:    Executing post-run event for run 13 of planner geometric_PRM_Random ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 14 of geometric_PRM_Random
+Info:    Executing pre-run event for run 14 of planner geometric_PRM_Random ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Random: Starting planning with 2 states already in datastructure
+Info:    PRM_Random: Created 1378 states
+Info:    SimpleSetup: Path simplification took 0.861842 seconds and changed from 41 to 14 states
+Info:    Executing post-run event for run 14 of planner geometric_PRM_Random ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 15 of geometric_PRM_Random
+Info:    Executing pre-run event for run 15 of planner geometric_PRM_Random ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Random: Starting planning with 2 states already in datastructure
+Info:    PRM_Random: Created 1279 states
+Info:    SimpleSetup: Path simplification took 1.500316 seconds and changed from 65 to 11 states
+Info:    Executing post-run event for run 15 of planner geometric_PRM_Random ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 16 of geometric_PRM_Random
+Info:    Executing pre-run event for run 16 of planner geometric_PRM_Random ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Random: Starting planning with 2 states already in datastructure
+Info:    PRM_Random: Created 1057 states
+Info:    SimpleSetup: Path simplification took 1.524492 seconds and changed from 44 to 10 states
+Info:    Executing post-run event for run 16 of planner geometric_PRM_Random ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 17 of geometric_PRM_Random
+Info:    Executing pre-run event for run 17 of planner geometric_PRM_Random ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Random: Starting planning with 2 states already in datastructure
+Info:    PRM_Random: Created 1781 states
+Warning: Solution path may slightly touch on an invalid region of the state space
+         at line 711 in ./src/ompl/geometric/src/PathSimplifier.cpp
+Info:    SimpleSetup: Path simplification took 1.255872 seconds and changed from 61 to 15 states
+Info:    Executing post-run event for run 17 of planner geometric_PRM_Random ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 18 of geometric_PRM_Random
+Info:    Executing pre-run event for run 18 of planner geometric_PRM_Random ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Random: Starting planning with 2 states already in datastructure
+Info:    PRM_Random: Created 824 states
+Warning: Solution path may slightly touch on an invalid region of the state space
+         at line 711 in ./src/ompl/geometric/src/PathSimplifier.cpp
+Info:    SimpleSetup: Path simplification took 1.476602 seconds and changed from 54 to 10 states
+Info:    Executing post-run event for run 18 of planner geometric_PRM_Random ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 19 of geometric_PRM_Random
+Info:    Executing pre-run event for run 19 of planner geometric_PRM_Random ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Random: Starting planning with 2 states already in datastructure
+Info:    PRM_Random: Created 1608 states
+Info:    SimpleSetup: Path simplification took 1.556208 seconds and changed from 75 to 16 states
+Info:    Executing post-run event for run 19 of planner geometric_PRM_Random ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 0 of geometric_PRM_Halton
+Info:    Executing pre-run event for run 0 of planner geometric_PRM_Halton ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Halton: Starting planning with 2 states already in datastructure
+Info:    PRM_Halton: Created 1918 states
+Info:    SimpleSetup: Path simplification took 1.526070 seconds and changed from 55 to 9 states
+Info:    Executing post-run event for run 0 of planner geometric_PRM_Halton ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 1 of geometric_PRM_Halton
+Info:    Executing pre-run event for run 1 of planner geometric_PRM_Halton ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Halton: Starting planning with 2 states already in datastructure
+Info:    PRM_Halton: Created 813 states
+Info:    SimpleSetup: Path simplification took 1.367175 seconds and changed from 57 to 11 states
+Info:    Executing post-run event for run 1 of planner geometric_PRM_Halton ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 2 of geometric_PRM_Halton
+Info:    Executing pre-run event for run 2 of planner geometric_PRM_Halton ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Halton: Starting planning with 2 states already in datastructure
+Info:    PRM_Halton: Created 746 states
+Info:    SimpleSetup: Path simplification took 1.659344 seconds and changed from 45 to 10 states
+Info:    Executing post-run event for run 2 of planner geometric_PRM_Halton ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 3 of geometric_PRM_Halton
+Info:    Executing pre-run event for run 3 of planner geometric_PRM_Halton ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Halton: Starting planning with 2 states already in datastructure
+Info:    PRM_Halton: Created 1071 states
+Info:    SimpleSetup: Path simplification took 1.219459 seconds and changed from 54 to 9 states
+Info:    Executing post-run event for run 3 of planner geometric_PRM_Halton ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 4 of geometric_PRM_Halton
+Info:    Executing pre-run event for run 4 of planner geometric_PRM_Halton ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Halton: Starting planning with 2 states already in datastructure
+Info:    PRM_Halton: Created 1206 states
+Info:    SimpleSetup: Path simplification took 1.399231 seconds and changed from 45 to 11 states
+Info:    Executing post-run event for run 4 of planner geometric_PRM_Halton ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 5 of geometric_PRM_Halton
+Info:    Executing pre-run event for run 5 of planner geometric_PRM_Halton ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Halton: Starting planning with 2 states already in datastructure
+Info:    PRM_Halton: Created 2342 states
+Warning: Solution path may slightly touch on an invalid region of the state space
+         at line 711 in ./src/ompl/geometric/src/PathSimplifier.cpp
+Info:    SimpleSetup: Path simplification took 1.870121 seconds and changed from 104 to 13 states
+Info:    Executing post-run event for run 5 of planner geometric_PRM_Halton ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 6 of geometric_PRM_Halton
+Info:    Executing pre-run event for run 6 of planner geometric_PRM_Halton ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Halton: Starting planning with 2 states already in datastructure
+Info:    PRM_Halton: Created 1266 states
+Info:    SimpleSetup: Path simplification took 0.949187 seconds and changed from 53 to 10 states
+Info:    Executing post-run event for run 6 of planner geometric_PRM_Halton ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 7 of geometric_PRM_Halton
+Info:    Executing pre-run event for run 7 of planner geometric_PRM_Halton ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Halton: Starting planning with 2 states already in datastructure
+Info:    PRM_Halton: Created 1571 states
+Info:    SimpleSetup: Path simplification took 1.105079 seconds and changed from 50 to 11 states
+Info:    Executing post-run event for run 7 of planner geometric_PRM_Halton ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 8 of geometric_PRM_Halton
+Info:    Executing pre-run event for run 8 of planner geometric_PRM_Halton ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Halton: Starting planning with 2 states already in datastructure
+Info:    PRM_Halton: Created 1246 states
+Info:    SimpleSetup: Path simplification took 0.861111 seconds and changed from 36 to 8 states
+Info:    Executing post-run event for run 8 of planner geometric_PRM_Halton ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 9 of geometric_PRM_Halton
+Info:    Executing pre-run event for run 9 of planner geometric_PRM_Halton ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Halton: Starting planning with 2 states already in datastructure
+Info:    PRM_Halton: Created 842 states
+Info:    SimpleSetup: Path simplification took 1.131745 seconds and changed from 42 to 10 states
+Info:    Executing post-run event for run 9 of planner geometric_PRM_Halton ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 10 of geometric_PRM_Halton
+Info:    Executing pre-run event for run 10 of planner geometric_PRM_Halton ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Halton: Starting planning with 2 states already in datastructure
+Info:    PRM_Halton: Created 1932 states
+Info:    SimpleSetup: Path simplification took 1.771174 seconds and changed from 85 to 13 states
+Info:    Executing post-run event for run 10 of planner geometric_PRM_Halton ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 11 of geometric_PRM_Halton
+Info:    Executing pre-run event for run 11 of planner geometric_PRM_Halton ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Halton: Starting planning with 2 states already in datastructure
+Info:    PRM_Halton: Created 875 states
+Warning: Solution path may slightly touch on an invalid region of the state space
+         at line 711 in ./src/ompl/geometric/src/PathSimplifier.cpp
+Debug:   The solution path was slightly touching on an invalid region of the state space, but it was successfully fixed.
+Info:    SimpleSetup: Path simplification took 1.746480 seconds and changed from 72 to 14 states
+Info:    Executing post-run event for run 11 of planner geometric_PRM_Halton ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 12 of geometric_PRM_Halton
+Info:    Executing pre-run event for run 12 of planner geometric_PRM_Halton ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Halton: Starting planning with 2 states already in datastructure
+Info:    PRM_Halton: Created 2080 states
+Info:    SimpleSetup: Path simplification took 0.969770 seconds and changed from 67 to 10 states
+Info:    Executing post-run event for run 12 of planner geometric_PRM_Halton ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 13 of geometric_PRM_Halton
+Info:    Executing pre-run event for run 13 of planner geometric_PRM_Halton ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Halton: Starting planning with 2 states already in datastructure
+Info:    PRM_Halton: Created 1746 states
+Warning: Solution path may slightly touch on an invalid region of the state space
+         at line 711 in ./src/ompl/geometric/src/PathSimplifier.cpp
+Warning: Solution path may slightly touch on an invalid region of the state space
+         at line 740 in ./src/ompl/geometric/src/PathSimplifier.cpp
+Info:    SimpleSetup: Path simplification took 1.369276 seconds and changed from 58 to 10 states
+Info:    Executing post-run event for run 13 of planner geometric_PRM_Halton ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 14 of geometric_PRM_Halton
+Info:    Executing pre-run event for run 14 of planner geometric_PRM_Halton ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Halton: Starting planning with 2 states already in datastructure
+Info:    PRM_Halton: Created 872 states
+Info:    SimpleSetup: Path simplification took 0.864956 seconds and changed from 46 to 10 states
+Info:    Executing post-run event for run 14 of planner geometric_PRM_Halton ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 15 of geometric_PRM_Halton
+Info:    Executing pre-run event for run 15 of planner geometric_PRM_Halton ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Halton: Starting planning with 2 states already in datastructure
+Info:    PRM_Halton: Created 1856 states
+Warning: Solution path may slightly touch on an invalid region of the state space
+         at line 711 in ./src/ompl/geometric/src/PathSimplifier.cpp
+Warning: Solution path may slightly touch on an invalid region of the state space
+         at line 740 in ./src/ompl/geometric/src/PathSimplifier.cpp
+Info:    SimpleSetup: Path simplification took 1.436976 seconds and changed from 62 to 15 states
+Info:    Executing post-run event for run 15 of planner geometric_PRM_Halton ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 16 of geometric_PRM_Halton
+Info:    Executing pre-run event for run 16 of planner geometric_PRM_Halton ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Halton: Starting planning with 2 states already in datastructure
+Info:    PRM_Halton: Created 824 states
+Info:    SimpleSetup: Path simplification took 1.118659 seconds and changed from 48 to 9 states
+Info:    Executing post-run event for run 16 of planner geometric_PRM_Halton ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 17 of geometric_PRM_Halton
+Info:    Executing pre-run event for run 17 of planner geometric_PRM_Halton ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Halton: Starting planning with 2 states already in datastructure
+Info:    PRM_Halton: Created 1069 states
+Info:    SimpleSetup: Path simplification took 1.230828 seconds and changed from 49 to 7 states
+Info:    Executing post-run event for run 17 of planner geometric_PRM_Halton ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 18 of geometric_PRM_Halton
+Info:    Executing pre-run event for run 18 of planner geometric_PRM_Halton ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Halton: Starting planning with 2 states already in datastructure
+Info:    PRM_Halton: Created 630 states
+Warning: Solution path may slightly touch on an invalid region of the state space
+         at line 711 in ./src/ompl/geometric/src/PathSimplifier.cpp
+Warning: Solution path may slightly touch on an invalid region of the state space
+         at line 740 in ./src/ompl/geometric/src/PathSimplifier.cpp
+Info:    SimpleSetup: Path simplification took 2.062449 seconds and changed from 67 to 9 states
+Info:    Executing post-run event for run 18 of planner geometric_PRM_Halton ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 19 of geometric_PRM_Halton
+Info:    Executing pre-run event for run 19 of planner geometric_PRM_Halton ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Halton: Starting planning with 2 states already in datastructure
+Info:    PRM_Halton: Created 1783 states
+Warning: Solution path may slightly touch on an invalid region of the state space
+         at line 711 in ./src/ompl/geometric/src/PathSimplifier.cpp
+Info:    SimpleSetup: Path simplification took 1.701089 seconds and changed from 84 to 13 states
+Info:    Executing post-run event for run 19 of planner geometric_PRM_Halton ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 0 of geometric_PRM_Gaussian
+Info:    Executing pre-run event for run 0 of planner geometric_PRM_Gaussian ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Gaussian: Starting planning with 2 states already in datastructure
+Info:    PRM_Gaussian: Created 1176 states
+Debug:   The solution path was slightly touching on an invalid region of the state space, but it was successfully fixed.
+Info:    SimpleSetup: Path simplification took 1.437975 seconds and changed from 44 to 10 states
+Info:    Executing post-run event for run 0 of planner geometric_PRM_Gaussian ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 1 of geometric_PRM_Gaussian
+Info:    Executing pre-run event for run 1 of planner geometric_PRM_Gaussian ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Gaussian: Starting planning with 2 states already in datastructure
+Info:    PRM_Gaussian: Created 1173 states
+Info:    SimpleSetup: Path simplification took 1.025728 seconds and changed from 57 to 8 states
+Info:    Executing post-run event for run 1 of planner geometric_PRM_Gaussian ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 2 of geometric_PRM_Gaussian
+Info:    Executing pre-run event for run 2 of planner geometric_PRM_Gaussian ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Gaussian: Starting planning with 2 states already in datastructure
+Info:    PRM_Gaussian: Created 1359 states
+Info:    SimpleSetup: Path simplification took 1.193153 seconds and changed from 46 to 8 states
+Info:    Executing post-run event for run 2 of planner geometric_PRM_Gaussian ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 3 of geometric_PRM_Gaussian
+Info:    Executing pre-run event for run 3 of planner geometric_PRM_Gaussian ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Gaussian: Starting planning with 2 states already in datastructure
+Info:    PRM_Gaussian: Created 1124 states
+Info:    SimpleSetup: Path simplification took 1.676984 seconds and changed from 90 to 15 states
+Info:    Executing post-run event for run 3 of planner geometric_PRM_Gaussian ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 4 of geometric_PRM_Gaussian
+Info:    Executing pre-run event for run 4 of planner geometric_PRM_Gaussian ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Gaussian: Starting planning with 2 states already in datastructure
+Info:    PRM_Gaussian: Created 1025 states
+Info:    SimpleSetup: Path simplification took 1.196586 seconds and changed from 52 to 9 states
+Info:    Executing post-run event for run 4 of planner geometric_PRM_Gaussian ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 5 of geometric_PRM_Gaussian
+Info:    Executing pre-run event for run 5 of planner geometric_PRM_Gaussian ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Gaussian: Starting planning with 2 states already in datastructure
+Info:    PRM_Gaussian: Created 942 states
+Debug:   The solution path was slightly touching on an invalid region of the state space, but it was successfully fixed.
+Info:    SimpleSetup: Path simplification took 0.804797 seconds and changed from 38 to 9 states
+Info:    Executing post-run event for run 5 of planner geometric_PRM_Gaussian ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 6 of geometric_PRM_Gaussian
+Info:    Executing pre-run event for run 6 of planner geometric_PRM_Gaussian ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Gaussian: Starting planning with 2 states already in datastructure
+Info:    PRM_Gaussian: Created 1196 states
+Info:    SimpleSetup: Path simplification took 1.738553 seconds and changed from 61 to 10 states
+Info:    Executing post-run event for run 6 of planner geometric_PRM_Gaussian ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 7 of geometric_PRM_Gaussian
+Info:    Executing pre-run event for run 7 of planner geometric_PRM_Gaussian ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Gaussian: Starting planning with 2 states already in datastructure
+Info:    PRM_Gaussian: Created 1564 states
+Info:    SimpleSetup: Path simplification took 1.174218 seconds and changed from 71 to 12 states
+Info:    Executing post-run event for run 7 of planner geometric_PRM_Gaussian ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 8 of geometric_PRM_Gaussian
+Info:    Executing pre-run event for run 8 of planner geometric_PRM_Gaussian ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Gaussian: Starting planning with 2 states already in datastructure
+Info:    PRM_Gaussian: Created 2113 states
+Info:    SimpleSetup: Path simplification took 1.203167 seconds and changed from 78 to 12 states
+Info:    Executing post-run event for run 8 of planner geometric_PRM_Gaussian ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 9 of geometric_PRM_Gaussian
+Info:    Executing pre-run event for run 9 of planner geometric_PRM_Gaussian ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Gaussian: Starting planning with 2 states already in datastructure
+Info:    PRM_Gaussian: Created 618 states
+Info:    SimpleSetup: Path simplification took 0.815356 seconds and changed from 53 to 11 states
+Info:    Executing post-run event for run 9 of planner geometric_PRM_Gaussian ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 10 of geometric_PRM_Gaussian
+Info:    Executing pre-run event for run 10 of planner geometric_PRM_Gaussian ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Gaussian: Starting planning with 2 states already in datastructure
+Info:    PRM_Gaussian: Created 1122 states
+Info:    SimpleSetup: Path simplification took 1.242741 seconds and changed from 49 to 10 states
+Info:    Executing post-run event for run 10 of planner geometric_PRM_Gaussian ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 11 of geometric_PRM_Gaussian
+Info:    Executing pre-run event for run 11 of planner geometric_PRM_Gaussian ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Gaussian: Starting planning with 2 states already in datastructure
+Info:    PRM_Gaussian: Created 1066 states
+Warning: Solution path may slightly touch on an invalid region of the state space
+         at line 711 in ./src/ompl/geometric/src/PathSimplifier.cpp
+Info:    SimpleSetup: Path simplification took 1.822936 seconds and changed from 85 to 9 states
+Info:    Executing post-run event for run 11 of planner geometric_PRM_Gaussian ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 12 of geometric_PRM_Gaussian
+Info:    Executing pre-run event for run 12 of planner geometric_PRM_Gaussian ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Gaussian: Starting planning with 2 states already in datastructure
+Info:    PRM_Gaussian: Created 849 states
+Info:    SimpleSetup: Path simplification took 1.170521 seconds and changed from 41 to 10 states
+Info:    Executing post-run event for run 12 of planner geometric_PRM_Gaussian ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 13 of geometric_PRM_Gaussian
+Info:    Executing pre-run event for run 13 of planner geometric_PRM_Gaussian ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Gaussian: Starting planning with 2 states already in datastructure
+Info:    PRM_Gaussian: Created 1138 states
+Info:    SimpleSetup: Path simplification took 1.443109 seconds and changed from 52 to 10 states
+Info:    Executing post-run event for run 13 of planner geometric_PRM_Gaussian ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 14 of geometric_PRM_Gaussian
+Info:    Executing pre-run event for run 14 of planner geometric_PRM_Gaussian ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Gaussian: Starting planning with 2 states already in datastructure
+Info:    PRM_Gaussian: Created 1548 states
+Info:    SimpleSetup: Path simplification took 1.249358 seconds and changed from 62 to 13 states
+Info:    Executing post-run event for run 14 of planner geometric_PRM_Gaussian ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 15 of geometric_PRM_Gaussian
+Info:    Executing pre-run event for run 15 of planner geometric_PRM_Gaussian ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Gaussian: Starting planning with 2 states already in datastructure
+Info:    PRM_Gaussian: Created 1241 states
+Debug:   The solution path was slightly touching on an invalid region of the state space, but it was successfully fixed.
+Info:    SimpleSetup: Path simplification took 1.715396 seconds and changed from 49 to 11 states
+Info:    Executing post-run event for run 15 of planner geometric_PRM_Gaussian ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 16 of geometric_PRM_Gaussian
+Info:    Executing pre-run event for run 16 of planner geometric_PRM_Gaussian ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Gaussian: Starting planning with 2 states already in datastructure
+Info:    PRM_Gaussian: Created 1620 states
+Info:    SimpleSetup: Path simplification took 1.266833 seconds and changed from 57 to 9 states
+Info:    Executing post-run event for run 16 of planner geometric_PRM_Gaussian ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 17 of geometric_PRM_Gaussian
+Info:    Executing pre-run event for run 17 of planner geometric_PRM_Gaussian ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Gaussian: Starting planning with 2 states already in datastructure
+Info:    PRM_Gaussian: Created 734 states
+Info:    SimpleSetup: Path simplification took 1.297397 seconds and changed from 52 to 11 states
+Info:    Executing post-run event for run 17 of planner geometric_PRM_Gaussian ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 18 of geometric_PRM_Gaussian
+Info:    Executing pre-run event for run 18 of planner geometric_PRM_Gaussian ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Gaussian: Starting planning with 2 states already in datastructure
+Info:    PRM_Gaussian: Created 1510 states
+Debug:   The solution path was slightly touching on an invalid region of the state space, but it was successfully fixed.
+Info:    SimpleSetup: Path simplification took 1.300257 seconds and changed from 64 to 7 states
+Info:    Executing post-run event for run 18 of planner geometric_PRM_Gaussian ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 19 of geometric_PRM_Gaussian
+Info:    Executing pre-run event for run 19 of planner geometric_PRM_Gaussian ...
+Info:    Completed execution of pre-run event
+Info:    PRM_Gaussian: Starting planning with 2 states already in datastructure
+Info:    PRM_Gaussian: Created 1511 states
+Info:    SimpleSetup: Path simplification took 1.469635 seconds and changed from 65 to 12 states
+Info:    Executing post-run event for run 19 of planner geometric_PRM_Gaussian ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 0 of geometric_PRM_SDK
+Info:    Executing pre-run event for run 0 of planner geometric_PRM_SDK ...
+Info:    Completed execution of pre-run event
+Info:    PRM_SDK: Starting planning with 2 states already in datastructure
+Info:    PRM_SDK: Created 1172 states
+Debug:   The solution path was slightly touching on an invalid region of the state space, but it was successfully fixed.
+Info:    SimpleSetup: Path simplification took 1.253009 seconds and changed from 45 to 13 states
+Info:    Executing post-run event for run 0 of planner geometric_PRM_SDK ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 1 of geometric_PRM_SDK
+Info:    Executing pre-run event for run 1 of planner geometric_PRM_SDK ...
+Info:    Completed execution of pre-run event
+Info:    PRM_SDK: Starting planning with 2 states already in datastructure
+Info:    PRM_SDK: Created 1090 states
+Info:    SimpleSetup: Path simplification took 1.256676 seconds and changed from 49 to 14 states
+Info:    Executing post-run event for run 1 of planner geometric_PRM_SDK ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 2 of geometric_PRM_SDK
+Info:    Executing pre-run event for run 2 of planner geometric_PRM_SDK ...
+Info:    Completed execution of pre-run event
+Info:    PRM_SDK: Starting planning with 2 states already in datastructure
+Info:    PRM_SDK: Created 1881 states
+Info:    SimpleSetup: Path simplification took 1.764245 seconds and changed from 55 to 10 states
+Info:    Executing post-run event for run 2 of planner geometric_PRM_SDK ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 3 of geometric_PRM_SDK
+Info:    Executing pre-run event for run 3 of planner geometric_PRM_SDK ...
+Info:    Completed execution of pre-run event
+Info:    PRM_SDK: Starting planning with 2 states already in datastructure
+Info:    PRM_SDK: Created 844 states
+Info:    SimpleSetup: Path simplification took 1.365547 seconds and changed from 80 to 12 states
+Info:    Executing post-run event for run 3 of planner geometric_PRM_SDK ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 4 of geometric_PRM_SDK
+Info:    Executing pre-run event for run 4 of planner geometric_PRM_SDK ...
+Info:    Completed execution of pre-run event
+Info:    PRM_SDK: Starting planning with 2 states already in datastructure
+Info:    PRM_SDK: Created 885 states
+Info:    SimpleSetup: Path simplification took 1.712993 seconds and changed from 77 to 12 states
+Info:    Executing post-run event for run 4 of planner geometric_PRM_SDK ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 5 of geometric_PRM_SDK
+Info:    Executing pre-run event for run 5 of planner geometric_PRM_SDK ...
+Info:    Completed execution of pre-run event
+Info:    PRM_SDK: Starting planning with 2 states already in datastructure
+Info:    PRM_SDK: Created 1620 states
+Info:    SimpleSetup: Path simplification took 1.135674 seconds and changed from 45 to 10 states
+Info:    Executing post-run event for run 5 of planner geometric_PRM_SDK ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 6 of geometric_PRM_SDK
+Info:    Executing pre-run event for run 6 of planner geometric_PRM_SDK ...
+Info:    Completed execution of pre-run event
+Info:    PRM_SDK: Starting planning with 2 states already in datastructure
+Info:    PRM_SDK: Created 1132 states
+Warning: Solution path may slightly touch on an invalid region of the state space
+         at line 711 in ./src/ompl/geometric/src/PathSimplifier.cpp
+Info:    SimpleSetup: Path simplification took 1.742598 seconds and changed from 58 to 12 states
+Info:    Executing post-run event for run 6 of planner geometric_PRM_SDK ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 7 of geometric_PRM_SDK
+Info:    Executing pre-run event for run 7 of planner geometric_PRM_SDK ...
+Info:    Completed execution of pre-run event
+Info:    PRM_SDK: Starting planning with 2 states already in datastructure
+Info:    PRM_SDK: Created 1121 states
+Warning: Solution path may slightly touch on an invalid region of the state space
+         at line 711 in ./src/ompl/geometric/src/PathSimplifier.cpp
+Warning: Solution path may slightly touch on an invalid region of the state space
+         at line 740 in ./src/ompl/geometric/src/PathSimplifier.cpp
+Info:    SimpleSetup: Path simplification took 1.967472 seconds and changed from 58 to 16 states
+Info:    Executing post-run event for run 7 of planner geometric_PRM_SDK ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 8 of geometric_PRM_SDK
+Info:    Executing pre-run event for run 8 of planner geometric_PRM_SDK ...
+Info:    Completed execution of pre-run event
+Info:    PRM_SDK: Starting planning with 2 states already in datastructure
+Info:    PRM_SDK: Created 797 states
+Info:    SimpleSetup: Path simplification took 1.634820 seconds and changed from 88 to 14 states
+Info:    Executing post-run event for run 8 of planner geometric_PRM_SDK ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 9 of geometric_PRM_SDK
+Info:    Executing pre-run event for run 9 of planner geometric_PRM_SDK ...
+Info:    Completed execution of pre-run event
+Info:    PRM_SDK: Starting planning with 2 states already in datastructure
+Info:    PRM_SDK: Created 1105 states
+Info:    SimpleSetup: Path simplification took 0.874143 seconds and changed from 64 to 8 states
+Info:    Executing post-run event for run 9 of planner geometric_PRM_SDK ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 10 of geometric_PRM_SDK
+Info:    Executing pre-run event for run 10 of planner geometric_PRM_SDK ...
+Info:    Completed execution of pre-run event
+Info:    PRM_SDK: Starting planning with 2 states already in datastructure
+Info:    PRM_SDK: Created 1592 states
+Warning: Solution path may slightly touch on an invalid region of the state space
+         at line 711 in ./src/ompl/geometric/src/PathSimplifier.cpp
+Warning: Solution path may slightly touch on an invalid region of the state space
+         at line 740 in ./src/ompl/geometric/src/PathSimplifier.cpp
+Info:    SimpleSetup: Path simplification took 2.028879 seconds and changed from 75 to 13 states
+Info:    Executing post-run event for run 10 of planner geometric_PRM_SDK ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 11 of geometric_PRM_SDK
+Info:    Executing pre-run event for run 11 of planner geometric_PRM_SDK ...
+Info:    Completed execution of pre-run event
+Info:    PRM_SDK: Starting planning with 2 states already in datastructure
+Info:    PRM_SDK: Created 1037 states
+Info:    SimpleSetup: Path simplification took 1.157559 seconds and changed from 49 to 13 states
+Info:    Executing post-run event for run 11 of planner geometric_PRM_SDK ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 12 of geometric_PRM_SDK
+Info:    Executing pre-run event for run 12 of planner geometric_PRM_SDK ...
+Info:    Completed execution of pre-run event
+Info:    PRM_SDK: Starting planning with 2 states already in datastructure
+Info:    PRM_SDK: Created 1645 states
+Debug:   The solution path was slightly touching on an invalid region of the state space, but it was successfully fixed.
+Info:    SimpleSetup: Path simplification took 1.521931 seconds and changed from 59 to 16 states
+Info:    Executing post-run event for run 12 of planner geometric_PRM_SDK ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 13 of geometric_PRM_SDK
+Info:    Executing pre-run event for run 13 of planner geometric_PRM_SDK ...
+Info:    Completed execution of pre-run event
+Info:    PRM_SDK: Starting planning with 2 states already in datastructure
+Info:    PRM_SDK: Created 999 states
+Info:    SimpleSetup: Path simplification took 1.150749 seconds and changed from 58 to 11 states
+Info:    Executing post-run event for run 13 of planner geometric_PRM_SDK ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 14 of geometric_PRM_SDK
+Info:    Executing pre-run event for run 14 of planner geometric_PRM_SDK ...
+Info:    Completed execution of pre-run event
+Info:    PRM_SDK: Starting planning with 2 states already in datastructure
+Info:    PRM_SDK: Created 882 states
+Info:    SimpleSetup: Path simplification took 1.512915 seconds and changed from 53 to 12 states
+Info:    Executing post-run event for run 14 of planner geometric_PRM_SDK ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 15 of geometric_PRM_SDK
+Info:    Executing pre-run event for run 15 of planner geometric_PRM_SDK ...
+Info:    Completed execution of pre-run event
+Info:    PRM_SDK: Starting planning with 2 states already in datastructure
+Info:    PRM_SDK: Created 1343 states
+Info:    SimpleSetup: Path simplification took 1.285108 seconds and changed from 47 to 9 states
+Info:    Executing post-run event for run 15 of planner geometric_PRM_SDK ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 16 of geometric_PRM_SDK
+Info:    Executing pre-run event for run 16 of planner geometric_PRM_SDK ...
+Info:    Completed execution of pre-run event
+Info:    PRM_SDK: Starting planning with 2 states already in datastructure
+Info:    PRM_SDK: Created 1981 states
+Debug:   The solution path was slightly touching on an invalid region of the state space, but it was successfully fixed.
+Info:    SimpleSetup: Path simplification took 1.677676 seconds and changed from 80 to 14 states
+Info:    Executing post-run event for run 16 of planner geometric_PRM_SDK ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 17 of geometric_PRM_SDK
+Info:    Executing pre-run event for run 17 of planner geometric_PRM_SDK ...
+Info:    Completed execution of pre-run event
+Info:    PRM_SDK: Starting planning with 2 states already in datastructure
+Info:    PRM_SDK: Created 1963 states
+Info:    SimpleSetup: Path simplification took 1.138426 seconds and changed from 63 to 10 states
+Info:    Executing post-run event for run 17 of planner geometric_PRM_SDK ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 18 of geometric_PRM_SDK
+Info:    Executing pre-run event for run 18 of planner geometric_PRM_SDK ...
+Info:    Completed execution of pre-run event
+Info:    PRM_SDK: Starting planning with 2 states already in datastructure
+Info:    PRM_SDK: Created 2261 states
+Info:    SimpleSetup: Path simplification took 1.470621 seconds and changed from 61 to 11 states
+Info:    Executing post-run event for run 18 of planner geometric_PRM_SDK ...
+Info:    Completed execution of post-run event
+Info:    Preparing for run 19 of geometric_PRM_SDK
+Info:    Executing pre-run event for run 19 of planner geometric_PRM_SDK ...
+Info:    Completed execution of pre-run event
+Info:    PRM_SDK: Starting planning with 2 states already in datastructure
+Info:    PRM_SDK: Created 1766 states
+Warning: Solution path may slightly touch on an invalid region of the state space
+         at line 711 in ./src/ompl/geometric/src/PathSimplifier.cpp
+Warning: Solution path may slightly touch on an invalid region of the state space
+         at line 740 in ./src/ompl/geometric/src/PathSimplifier.cpp
+Info:    SimpleSetup: Path simplification took 1.943929 seconds and changed from 72 to 19 states
+Info:    Executing post-run event for run 19 of planner geometric_PRM_SDK ...
+Info:    Completed execution of post-run event
+Info:    Benchmark complete

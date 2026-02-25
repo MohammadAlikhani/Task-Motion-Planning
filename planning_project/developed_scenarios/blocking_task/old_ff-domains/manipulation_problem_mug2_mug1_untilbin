@@ -1,0 +1,34 @@
+(define (problem pick_mug2_then_mug1)
+  (:domain manipulation)
+
+  (:objects
+     counterA counterB counterC counterD - location
+     mug1 mug2 - obstacle
+     Tiago - robot
+  )
+
+  (:init
+     (at Tiago counterA)
+     (in mug2 counterA)
+     (in mug1 counterC)
+     (handEmpty)
+
+     ;; --- ADD ORDERING CONSTRAINT ---
+     ;; mug1 cannot be picked until mug2 is placed at B
+     ;; encode via "blocker" predicate
+     (mustPlaceMug2)
+  )
+
+  (:goal
+     (and
+        ;; Mug2 must end up at counterB
+        (in mug2 counterB)
+
+        ;; Mug1 must end up held by Tiago
+        (holding Tiago mug1)
+
+        (at Tiago counterD)
+        
+     )
+  )
+)

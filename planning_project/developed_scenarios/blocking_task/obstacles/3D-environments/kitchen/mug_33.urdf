@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<robot name="mug_33">
+  <link name="base">
+    <!-- VISUAL -->
+    <visual>
+      <!-- placed slightly above bar surface -->
+      <origin xyz="-3.5 1.8 0.68" rpy="0 0 1.57"/>
+      <geometry>
+        <mesh filename="./mug2.glb" scale="0.8 0.8 0.8"/>
+      </geometry>
+    </visual>
+
+    <!-- COLLISION -->
+    <collision>
+      <origin xyz="-3.5 1.8 0.68" rpy="0 0 1.57"/>
+      <geometry>
+        <mesh filename="./mug2.glb" scale="0.8 0.8 0.8"/>
+      </geometry>
+    </collision>
+  </link>
+</robot>

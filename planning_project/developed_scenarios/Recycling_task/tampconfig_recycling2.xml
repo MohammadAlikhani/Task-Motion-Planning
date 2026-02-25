@@ -1,0 +1,112 @@
+<?xml version="1.0"?>
+<Config>
+    <!-- Problem files specify the geometric and symbolic models.  The domain
+         defines the available actions and predicates for recycling, and the
+         problem file encodes the initial and goal states for the two mugs. -->
+    <Problemfiles>
+        <kautham name="tiago_RRTConnect_Recycle.xml" />
+        <pddldomain name="ff-domains/manipulation_recycling.pddl" />
+        <pddlproblem name="ff-domains/manipulation_problem_recycling2" />
+        <graspit name="" />
+    </Problemfiles>
+
+    <States>
+        <Initial>
+            <!-- Place MUG2 on COUNTERA at its initial pose -->
+            <Object name="MUG2" kthname="mug2">
+                -2.50 -0.20 0.68  0 0 0 1
+            </Object>
+
+            <!-- Robot initial base pose (x y yaw).  This matches the start pose
+                 used in the original file. -->
+            <Robot name="TIAGO" controlfile="controls/tiago_only_mobile.cntr">
+                0.172 0.484 1
+            </Robot>
+
+            <!-- Place MUG1 on COUNTERC at its initial pose -->
+            <Object name="MUG1" kthname="mug1">
+                4.25 2.7 0.75  0 0 0 1
+            </Object>
+            <!-- Place milk on COUNTERB_R at its initial pose -->
+            <Object name="milk" kthname="milk">
+                4.25 -1.85 0.77  0 0 0 1
+            </Object>
+        </Initial>
+    </States>
+
+    <Actions>
+        <!--
+          Sequence of high‑level actions for the recycling task:
+            1) Pick MUG2 from COUNTERA
+            2) Move to the blue recycling bin and deposit MUG2
+            3) Move to COUNTERC and pick MUG1
+            4) Move to the yellow recycling bin and deposit MUG1
+            5) Return to the starting pose
+
+          Each Move action specifies the start and goal controls for the
+          mobile base; Place actions use dedicated control files for each bin.
+        -->
+        <!-- MOVE TIAGO from COUNTERA to COUNTERB_R -->
+        <Move robot="TIAGO" region_from="COUNTERA" region_to="COUNTERB_R">
+            <Rob> tiago </Rob>
+            <Cont>controls/tiago_only_mobile.cntr</Cont>
+            <!-- start pose at COUNTERA -->
+            <InitControls> 0.172 0.484 1 </InitControls>
+            <!-- goal pose at the blue bin (approximate base pose from control file) -->
+            <GoalControls> 0.929 0.392 0.75 </GoalControls>
+        </Move>
+
+
+
+        <!-- 1) PICK milk at COUNTERA -->
+        <Pick robot="TIAGO" object="milk" region="COUNTERB_R">
+            <Rob> tiago </Rob>
+            <Obj> milk </Obj>
+            <Link> gripper_link </Link>
+            <Cont>controls/tiago_torso_arm_gripper_counterB_R.cntr</Cont>
+            <!-- Home posture (safe retract) -->
+            <HomeControls>
+                1 0.08 1 0.452 0.57 0.825 0.11 0.5 1
+            </HomeControls>
+            <!-- Grasp posture for milk at counterB_R -->
+            <GraspControls grasp="topgrasp">
+                0.7 0.464 0.93 0.62 0.57 0.825 0.11 0.5 1
+            </GraspControls>
+        </Pick>
+
+        <!-- 2) MOVE TIAGO from COUNTERB_R to the blue recycling bin (COUNTERD_B) -->
+        <Move robot="TIAGO" region_from="COUNTERB_R" region_to="COUNTERD_B">
+            <Rob> tiago </Rob>
+            <Cont>controls/tiago_only_mobile.cntr</Cont>
+            <!-- start pose at COUNTERB_R -->
+            <InitControls> 0.929 0.392 0.75 </InitControls>
+            <!-- goal pose at the blue bin (approximate base pose from control file) -->
+            <GoalControls> 0.260 0.210 0.75 </GoalControls>
+        </Move>
+
+        <!-- 3) PLACE milk into the blue bin -->
+        <Place robot="TIAGO" object="milk" region="COUNTERD_B">
+            <Rob> tiago </Rob>
+            <Obj> milk </Obj>
+            <Cont>controls/tiago_torso_arm_gripper_counterD_B.cntr</Cont>
+            <!-- Home posture (arm retract) -->
+            <HomeControls>
+                1 0.08 1 0.452 0.57 0.825 0.11 0.5 1
+            </HomeControls>
+            <!-- Place uses the same approach posture for both bins -->
+            <GraspControls grasp="topgrasp">
+                0.19 0.324 0.648 0.404 0.492 0.54 0.504 0.5 1
+            </GraspControls>
+        </Place>
+
+        <!-- 4) MOVE TIAGO from COUNTERD_B back to COUNTERA -->
+        <Move robot="TIAGO" region_from="COUNTERD_B" region_to="COUNTERA">
+            <Rob> tiago </Rob>
+            <Cont>controls/tiago_only_mobile.cntr</Cont>
+            <!-- start pose at COUNTERA -->
+            <InitControls> 0.260 0.210 0.75 </InitControls>
+            <!-- goal pose at the blue bin (approximate base pose from control file) -->
+            <GoalControls> 0.172 0.484 1 </GoalControls>
+        </Move>
+    </Actions>
+</Config>

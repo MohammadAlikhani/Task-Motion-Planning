@@ -1,0 +1,79 @@
+;; Problem definition for the recycling task with stacking.  In this
+;; scenario, mug3_top is stacked on top of mug2 at counterA.  The robot
+;; must first remove the top mug and place it into a safe zone before
+;; recycling the remaining mugs.  The safe zone is represented by
+;; counterA_2, which accepts paper.  After disposing of the top mug, the
+;; robot continues to recycle mug1 and mug2 into their appropriate bins
+;; and returns to its starting position with an empty hand.
+
+(define (problem manipulation_problem_recycling_stack)
+  (:domain manipulation_recycling_stack)
+
+  ;; Objects include the robot, locations (counters and bins), the mugs and
+  ;; additional items, and the material types.  The safe zone counterA_2
+  ;; is explicitly included as a location.  Additional materials (glass,
+  ;; metal) are listed for extensibility.
+  (:objects
+    tiago - robot
+    counterA counterA_2 counterB_R counterE_R counterC counterD_Y counterD_B counterD_G counterD_R - location
+    mug1 mug2 mug3_top milk glass_bottle Plastic_bottle - object
+    paper plastic glass metal - material
+  )
+
+  (:init
+    ;; Initial robot pose and object locations.  Mug3_top is stacked on
+    ;; mug2 at counterA.  All other objects are clear because nothing is
+    ;; stacked on top of them.  The material of each object is declared
+    ;; as before.  The safe zone counterA_2 accepts paper so that mug3_top
+    ;; can be placed there during the unstacking phase.
+    (at tiago counterA)
+    (in mug2 counterA)
+    (in mug1 counterC)
+    (in mug3_top counterA)
+    (in milk counterB_R)
+    (in Plastic_bottle counterE_R)
+    (in glass_bottle counterA_2)
+    (handEmpty tiago)
+
+    ;; Stacking relation: mug3_top sits on mug2.  mug3_top is clear, but
+    ;; mug2 is not clear because it has something on top.  All other
+    ;; objects are clear.
+    (onTopOf mug3_top mug2)
+    (clear mug3_top)
+    (clear mug1)
+    (clear milk)
+    (clear Plastic_bottle)
+    (clear glass_bottle)
+
+    ;; Materials associated with each object.  Mug1 is metal, mug2 is glass,
+    ;; mug3_top is paper.  Other objects have their respective materials.
+    (material mug1 metal)
+    (material mug2 glass)
+    (material mug3_top paper)
+    (material milk paper)
+    (material Plastic_bottle plastic)
+    (material glass_bottle glass)
+
+    ;; Define which locations serve as recycling bins.  To allow mug3_top
+    ;; (paper) to be moved off of mug2, we also permit paper to be placed
+    ;; back at counterA.  Additional bins are declared for glass and metal.
+    (canRecycleAt counterD_Y plastic)
+    (canRecycleAt counterD_B paper)
+    (canRecycleAt counterD_G glass)
+    (canRecycleAt counterD_R metal)
+    (canRecycleAt counterA paper)
+  )
+
+  ;; Goal: Both mug1 and mug2 must be in their correct recycling bins,
+  ;; the robot must be back at counterA, and the robot’s hand must be
+  ;; empty.  The final location of mug3_top is not specified; it can
+  ;; remain at the safe zone or be recycled.
+  (:goal
+    (and
+      (in mug1 counterD_R)
+      (in mug2 counterD_G)
+      (handEmpty tiago)
+      (at tiago counterA)
+    )
+  )
+)

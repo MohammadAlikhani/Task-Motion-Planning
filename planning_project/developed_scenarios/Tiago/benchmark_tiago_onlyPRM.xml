@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<Benchmark Name="Tiago_PRM_Comparative">
+
+  <!--  PRM Variants  -->
+  <Problem File="tiago_PRM.xml"          PlannerAlias="PRM_Random"/>
+  <Problem File="tiago_PRMHalton.xml"    PlannerAlias="PRM_Halton"/>
+  <Problem File="tiago_PRMGaussian.xml"  PlannerAlias="PRM_Gaussian"/>
+  <Problem File="tiago_PRMsdk.xml"       PlannerAlias="PRM_SDK"/>
+
+  <!--  Benchmark Global Parameters  -->
+  <Parameter Name="maxTime" Value="40.0"/>
+  <Parameter Name="maxMem" Value="8192.0"/>
+  <Parameter Name="runCount" Value="5"/>
+  <Parameter Name="displayProgress" Value="true"/>
+  <Parameter Name="filename" Value="results_tiago_onlyPRM_count5.log"/>
+
+</Benchmark>

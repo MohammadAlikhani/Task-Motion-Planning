@@ -1,0 +1,43 @@
+<?xml version="1.0"?>
+<Benchmark Name="PRM_DistanceThreshold_Test">
+
+  <!--  PRM (different DistanceThreshold values)  -->
+  <Problem File="tiago_PRM.xml" PlannerAlias="PRM_005">
+    <Parameter Name="DistanceThreshold" Value="0.05"/>
+  </Problem>
+
+  <Problem File="tiago_PRM.xml" PlannerAlias="PRM_01">
+    <Parameter Name="DistanceThreshold" Value="0.1"/>
+  </Problem>
+
+  <Problem File="tiago_PRM.xml" PlannerAlias="PRM_02">
+    <Parameter Name="DistanceThreshold" Value="0.2"/>
+  </Problem>
+
+  <Problem File="tiago_PRM.xml" PlannerAlias="PRM_04">
+    <Parameter Name="DistanceThreshold" Value="0.4"/>
+  </Problem>
+
+  <Problem File="tiago_PRM.xml" PlannerAlias="PRM_06">
+    <Parameter Name="DistanceThreshold" Value="0.6"/>
+  </Problem>
+  <Problem File="tiago_PRM.xml" PlannerAlias="PRM_08">
+    <Parameter Name="DistanceThreshold" Value="0.8"/>
+  </Problem>
+
+  <Problem File="tiago_PRM.xml" PlannerAlias="PRM_10">
+    <Parameter Name="DistanceThreshold" Value="1"/>
+  </Problem>
+
+  <Problem File="tiago_PRM.xml" PlannerAlias="PRM_12">
+    <Parameter Name="DistanceThreshold" Value="1.2"/>
+  </Problem>
+
+  <!--  GLOBAL SETTINGS  -->
+  <Parameter Name="maxTime" Value="40.0"/>
+  <Parameter Name="maxMem" Value="8192.0"/>
+  <Parameter Name="runCount" Value="10"/>
+  <Parameter Name="displayProgress" Value="true"/>
+  <Parameter Name="filename" Value="results_PRM_distance_tiago.log"/>
+
+</Benchmark>

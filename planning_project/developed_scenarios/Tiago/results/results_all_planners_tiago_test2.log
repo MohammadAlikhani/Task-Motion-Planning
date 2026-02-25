@@ -1,0 +1,272 @@
+OMPL version 
+Experiment Tiago_all_planners_test
+0 experiment properties
+Running on PC13-72
+Starting at 2025-11-12 19:29:11
+<<<|
+Properties of the state space 'CompoundSpace5'
+  - signature: 12 0 40 0 40 5 6 1 3 3 3 1 34 
+  - dimension: 40
+  - extent: 36.146
+  - sanity checks for state space passed
+  - probability of valid states: 0.648
+  - average length of a valid motion: 2.27058
+  - average number of samples drawn per second: sampleUniform()=68936.6 sampleUniformNear()=13821.9 sampleGaussian()=6.68137e+07
+Settings for the state space 'CompoundSpace5'
+  - state validity check resolution: 0.165993%
+  - valid segment count factor: 1
+  - state space:
+Compound state space 'CompoundSpace5' of dimension 40 [
+Compound state space 'ssRobot0' of dimension 40 [
+Compound state space 'ssRobot0_SE3' of dimension 6 (locked) [
+Real vector state space 'RealVectorSpace1' of dimension 3 with bounds: 
+  - min: -5 -5 0.001 
+  - max: 5 5 0.01 
+ of weight 1
+SO(3) state space 'SO3Space2' (represented using quaternions)
+ of weight 1
+]
+Registered projections:
+  - <default>
+Projection of dimension 3
+Cell sizes (computed defaults): [0.5 0.5 0.00045]
+  - drawprojection
+Projection of dimension 3
+Cell sizes (computed defaults): [0.5 0.5 0.00045]
+ of weight 1
+Real vector state space 'ssRobot0_SE3ssRobot0_Rn' of dimension 34 with bounds: 
+  - min: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -6.28319 -6.28319 0 0 -1.309 -1.5708 -1.0472 -3.53429 -0.392699 -2.0944 -1.41372 -2.0944 0 0 0 0 0 
+  - max: 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 6.28319 6.28319 0.35 2.74889 1.309 1.09083 0.785398 1.5708 2.35619 2.0944 1.41372 2.0944 0.001 0.001 0.001 0.045 0.045 
+ of weight 1
+]
+Registered projections:
+  - <default>
+Projection of dimension 3
+Cell sizes (computed defaults): [0.5 0.5 0.00045]
+  - drawprojection
+Projection of dimension 3
+Cell sizes (computed defaults): [0.5 0.5 0.00045]
+ of weight 1
+]
+Registered projections:
+  - <default>
+Projection of dimension 3
+Cell sizes (computed defaults): [0.5 0.5 0.00045]
+  - drawprojection0
+Projection of dimension 3
+Cell sizes (computed defaults): [0.5 0.5 0.00045]
+
+Declared parameters:
+longest_valid_segment_fraction = 0.00165993
+projection.cellsize.0 = 0.5
+projection.cellsize.1 = 0.5
+projection.cellsize.2 = 0.00045
+projection.cellsize_factor = 0
+projection.drawprojection0.cellsize.0 = 0.5
+projection.drawprojection0.cellsize.1 = 0.5
+projection.drawprojection0.cellsize.2 = 0.00045
+projection.drawprojection0.cellsize_factor = 0
+valid_segment_count_factor = 1
+Valid state sampler named kautham sampler with parameters:
+nr_attempts = 100
+Planner PRMHalton specs:
+Multithreaded:                 Yes
+Reports approximate solutions: Yes
+Can optimize solutions:        Yes
+Aware of the following parameters: max_nearest_neighbors
+Declared parameters for planner PRMHalton:
+max_nearest_neighbors = 10
+Start states:
+Compound state [
+Compound state [
+Compound state [
+RealVectorState [-3.3 0.3 0.0055]
+SO3State [0 0 1 6.12323e-17]
+]
+RealVectorState [0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.07 2.03968 0 -0.261276 -0.1309 -1.52289 1.02298 -0.205251 0 0 0 0 0 0.045 0.045]
+]
+]
+1 goal states, threshold = 2.22045e-16, memory address = 0x641db436d920
+Compound state [
+Compound state [
+Compound state [
+RealVectorState [4 1.8 0.0055]
+SO3State [0 0 0.809017 -0.587785]
+]
+RealVectorState [0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.07 2.03968 0 -0.261276 -0.1309 -1.52289 1.02298 -0.205251 0 0 0 0 0 0.045 0.045]
+]
+]
+
+OptimizationObjective = nullptr
+There are 0 solutions
+
+Properties of benchmarked planners:
+Planner RRTConnect specs:
+Multithreaded:                 No
+Reports approximate solutions: No
+Can optimize solutions:        No
+Aware of the following parameters: intermediate_states range
+Planner PRMHalton specs:
+Multithreaded:                 Yes
+Reports approximate solutions: Yes
+Can optimize solutions:        Yes
+Aware of the following parameters: max_nearest_neighbors
+|>>>
+<<<|
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           39 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  12
+On-line CPU(s) list:                     0-11
+Vendor ID:                               GenuineIntel
+Model name:                              Intel(R) Core(TM) i5-10500 CPU @ 3.10GHz
+CPU family:                              6
+Model:                                   165
+Thread(s) per core:                      2
+Core(s) per socket:                      6
+Socket(s):                               1
+Stepping:                                3
+CPU(s) scaling MHz:                      89%
+CPU max MHz:                             4500.0000
+CPU min MHz:                             800.0000
+BogoMIPS:                                6199.99
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid mpx rdseed adx smap clflushopt intel_pt xsaveopt xsavec xgetbv1 xsaves dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp vnmi md_clear flush_l1d arch_capabilities
+Virtualization:                          VT-x
+L1d cache:                               192 KiB (6 instances)
+L1i cache:                               192 KiB (6 instances)
+L2 cache:                                1.5 MiB (6 instances)
+L3 cache:                                12 MiB (1 instance)
+NUMA node(s):                            1
+NUMA node0 CPU(s):                       0-11
+Vulnerability Gather data sampling:      Vulnerable
+Vulnerability Ghostwrite:                Not affected
+Vulnerability Indirect target selection: Mitigation; Aligned branch/return thunks
+Vulnerability Itlb multihit:             KVM: Mitigation: VMX disabled
+Vulnerability L1tf:                      Not affected
+Vulnerability Mds:                       Not affected
+Vulnerability Meltdown:                  Not affected
+Vulnerability Mmio stale data:           Mitigation; Clear CPU buffers; SMT vulnerable
+Vulnerability Reg file data sampling:    Not affected
+Vulnerability Retbleed:                  Mitigation; Enhanced IBRS
+Vulnerability Spec rstack overflow:      Not affected
+Vulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl
+Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; Enhanced / Automatic IBRS; IBPB conditional; PBRSB-eIBRS SW sequence; BHI SW loop, KVM SW loop
+Vulnerability Srbds:                     Mitigation; Microcode
+Vulnerability Tsx async abort:           Not affected
+|>>>
+10986344188505402 is the random seed
+35 seconds per run
+8192 MB per run
+5 runs per planner
+410.507 seconds spent to collect the data
+1 enum type
+status|Unknown status|Invalid start|Invalid goal|Unrecognized goal type|Timeout|Approximate solution|Exact solution|Crash|Unknown status
+2 planners
+geometric_RRTConnect
+12 common properties
+intermediate_states = 0
+longest_valid_segment_fraction = 0.00165993
+projection.cellsize.0 = 0.5
+projection.cellsize.1 = 0.5
+projection.cellsize.2 = 0.00045
+projection.cellsize_factor = 0
+projection.drawprojection0.cellsize.0 = 0.5
+projection.drawprojection0.cellsize.1 = 0.5
+projection.drawprojection0.cellsize.2 = 0.00045
+projection.drawprojection0.cellsize_factor = 0
+range = 0.3
+valid_segment_count_factor = 1
+24 properties for each run
+approx goal distance REAL
+approximate solution BOOLEAN
+collision checks INTEGER
+correct solution BOOLEAN
+correct solution strict BOOLEAN
+graph motions INTEGER
+graph states INTEGER
+memory REAL
+simplification time REAL
+simplified correct solution BOOLEAN
+simplified correct solution strict BOOLEAN
+simplified solution clearance REAL
+simplified solution length REAL
+simplified solution segments INTEGER
+simplified solution smoothness REAL
+solution clearance REAL
+solution difference REAL
+solution length REAL
+solution segments INTEGER
+solution smoothness REAL
+solved BOOLEAN
+status ENUM
+time REAL
+valid segment fraction REAL
+5 runs
+0; 0; 25156; 1; 1; 246; 247; 308.465; 3.29533; 1; 1; 0.00549997; 13.2347; 11; 4.96905; 0.00549997; 0; 19.7094; 66; 339.012; 1; 6; 3.12974; 0.349003; 
+0; 0; 23571; 1; 1; 188; 189; 340.355; 4.91334; 1; 1; 0.00549997; 13.0022; 12; 8.96611; 0.00540733; 0; 17.2545; 58; 466.062; 1; 6; 2.26141; 0.358238; 
+0; 0; 20871; 1; 1; 185; 186; 374.48; 3.00432; 1; 1; 0.00549997; 12.7996; 13; 8.18196; 0.00549997; 0; 20.4497; 69; 594.505; 1; 6; 2.0868; 0.333333; 
+0; 0; 27953; 1; 1; 212; 213; 408.105; 4.32587; 1; 1; 0.00549997; 13.8914; 9; 3.28078; 0.00549997; 0; 21.6124; 73; 618.809; 1; 6; 2.75209; 0.283221; 
+0; 0; 23904; 1; 1; 238; 239; 452.48; 2.99639; 1; 1; 0.00549997; 12.6834; 10; 4.81968; 0.00542244; 0; 18.5088; 62; 400.7; 1; 6; 3.08151; 0.242579; 
+.
+geometric_PRMHalton
+11 common properties
+longest_valid_segment_fraction = 0.00165993
+max_nearest_neighbors = 10
+projection.cellsize.0 = 0.5
+projection.cellsize.1 = 0.5
+projection.cellsize.2 = 0.00045
+projection.cellsize_factor = 0
+projection.drawprojection0.cellsize.0 = 0.5
+projection.drawprojection0.cellsize.1 = 0.5
+projection.drawprojection0.cellsize.2 = 0.00045
+projection.drawprojection0.cellsize_factor = 0
+valid_segment_count_factor = 1
+27 properties for each run
+approximate solution BOOLEAN
+best cost REAL
+collision checks INTEGER
+correct solution BOOLEAN
+correct solution strict BOOLEAN
+edge count INTEGER
+graph motions INTEGER
+graph states INTEGER
+iterations INTEGER
+memory REAL
+milestone count INTEGER
+simplification time REAL
+simplified correct solution BOOLEAN
+simplified correct solution strict BOOLEAN
+simplified solution clearance REAL
+simplified solution length REAL
+simplified solution segments INTEGER
+simplified solution smoothness REAL
+solution clearance REAL
+solution difference REAL
+solution length REAL
+solution segments INTEGER
+solution smoothness REAL
+solved BOOLEAN
+status ENUM
+time REAL
+valid segment fraction REAL
+5 runs
+0; nan; 116065; 1; 1; 1084; 2168; 1095; 1093; 590.957; 1095; 6.14001; 1; 1; 0.00549997; 14.7662; 9; 9.47674; 0.00549997; 0; 33.6255; 46; 153.046; 1; 6; 26.5889; 0.966994; 
+0; nan; 88478; 1; 1; 735; 1470; 755; 753; 718.707; 755; 4.76996; 1; 1; 0.00549997; 13.3198; 9; 6.5769; 0.00549997; 0; 36.9324; 49; 148.333; 1; 6; 19.2603; 0.967105; 
+0; nan; 139147; 1; 1; 1332; 2664; 1340; 1338; 895.207; 1340; 6.72179; 1; 1; 0.00549997; 22.1654; 11; 1.79889; 0.00543154; 0; 47.3033; 69; 226.756; 1; 6; 31.3091; 0.960346; 
+; nan; 113614; ; ; 1534; 3068; 1541; 1539; 1104.21; 1541; ; ; ; ; ; ; ; ; ; ; ; ; 0; 4; 35.0816; 0.967823; 
+0; nan; 125659; 1; 1; 993; 1986; 1002; 1000; 1214.58; 1002; 9.91934; 1; 1; 0.00549997; 18.4151; 8; 13.0628; 0.00549997; 0; 37.6685; 53; 166.703; 1; 6; 24.7726; 0.967836; 
+5 progress properties for each run
+best cost REAL
+edge count INTEGER
+iterations INTEGER
+milestone count INTEGER
+time REAL
+5 runs
+nan,5,41,43,0.200058,;nan,13,61,63,0.400154,;nan,19,68,70,0.600223,;nan,23,77,79,0.80029,;nan,28,83,85,1.00036,;nan,36,98,100,1.20043,;nan,43,106,108,1.40053,;nan,52,118,120,1.60064,;nan,56,123,125,1.80076,;nan,64,137,139,2.00084,;nan,69,147,149,2.20091,;nan,78,156,158,2.40098,;nan,84,160,162,2.60105,;nan,91,165,167,2.80115,;nan,99,172,174,3.00125,;nan,105,181,183,3.20135,;nan,113,191,193,3.40145,;nan,122,203,205,3.60152,;nan,128,209,211,3.80162,;nan,131,213,215,4.00169,;nan,139,218,220,4.20176,;nan,144,222,224,4.40187,;nan,153,231,233,4.60197,;nan,160,236,238,4.80204,;nan,167,245,247,5.00211,;nan,173,247,249,5.20222,;nan,179,253,255,5.40232,;nan,185,260,262,5.60239,;nan,192,266,268,5.80249,;nan,198,273,275,6.00256,;nan,206,283,285,6.20263,;nan,211,287,289,6.40273,;nan,218,292,294,6.6028,;nan,224,295,297,6.80287,;nan,232,302,304,7.00294,;nan,240,307,309,7.20304,;nan,247,312,314,7.40311,;nan,256,321,323,7.60321,;nan,266,331,333,7.80331,;nan,271,334,336,8.00341,;nan,277,340,342,8.20351,;nan,284,345,347,8.40361,;nan,289,349,351,8.60371,;nan,294,352,354,8.8038,;nan,300,358,360,9.00387,;nan,308,367,369,9.20397,;nan,320,378,380,9.40404,;nan,328,385,387,9.60411,;nan,341,396,398,9.80421,;nan,349,405,407,10.0043,;nan,357,412,414,10.2044,;nan,361,414,416,10.4045,;nan,373,425,427,10.6046,;nan,378,430,432,10.8047,;nan,390,441,443,11.0048,;nan,399,447,449,11.2049,;nan,407,454,456,11.405,;nan,415,460,462,11.6051,;nan,423,467,469,11.8052,;nan,434,477,479,12.0052,;nan,441,485,487,12.2053,;nan,450,494,496,12.4054,;nan,456,499,501,12.6055,;nan,466,507,509,12.8056,;nan,474,514,516,13.0057,;nan,483,523,525,13.2057,;nan,491,531,533,13.4058,;nan,500,540,542,13.6059,;nan,508,546,548,13.806,;nan,516,553,555,14.0061,;nan,526,563,565,14.2062,;nan,535,573,575,14.4063,;nan,546,582,584,14.6064,;nan,553,589,591,14.8065,;nan,559,594,596,15.0066,;nan,567,602,604,15.2067,;nan,573,608,610,15.4068,;nan,583,615,617,15.6069,;nan,590,622,624,15.807,;nan,599,631,633,16.007,;nan,610,640,642,16.2071,;nan,621,653,655,16.4072,;nan,629,660,662,16.6073,;nan,636,667,669,16.8074,;nan,643,674,676,17.0075,;nan,650,680,682,17.2076,;nan,655,684,686,17.4078,;nan,659,687,689,17.6079,;nan,667,695,697,17.808,;nan,681,709,711,18.0081,;nan,690,717,719,18.2082,;nan,699,726,728,18.4083,;nan,708,734,736,18.6084,;nan,717,743,745,18.8085,;nan,725,750,752,19.0085,;nan,731,756,758,19.2086,;nan,738,762,764,19.4087,;nan,745,769,771,19.6088,;nan,754,777,779,19.8089,;nan,762,784,786,20.009,;nan,772,794,796,20.2091,;nan,779,800,802,20.4091,;nan,789,809,811,20.6092,;nan,798,818,820,20.8093,;nan,809,829,831,21.0094,;nan,814,831,833,21.2095,;nan,822,839,841,21.4096,;nan,835,853,855,21.6097,;nan,845,863,865,21.8097,;nan,857,875,877,22.0098,;nan,869,886,888,22.2099,;nan,880,897,899,22.41,;nan,891,908,910,22.61,;nan,899,916,918,22.8101,;nan,910,927,929,23.0102,;nan,921,937,939,23.2102,;nan,929,945,947,23.4103,;nan,938,954,956,23.6104,;nan,953,969,971,23.8105,;nan,963,979,981,24.0106,;nan,974,990,992,24.2107,;nan,986,1002,1004,24.4108,;nan,996,1012,1014,24.6109,;nan,1004,1019,1021,24.811,;nan,1011,1025,1027,25.011,;nan,1021,1035,1037,25.2111,;nan,1031,1045,1047,25.4112,;nan,1037,1050,1052,25.6112,;nan,1046,1059,1061,25.8113,;nan,1056,1068,1070,26.0114,;nan,1066,1078,1080,26.2115,;nan,1075,1086,1088,26.4116,;
+nan,7,34,36,0.20006,;nan,13,59,61,0.400139,;nan,19,69,71,0.600239,;nan,27,95,97,0.800305,;nan,31,101,103,1.00041,;nan,40,111,113,1.20051,;nan,46,117,119,1.40063,;nan,52,124,126,1.60073,;nan,56,128,130,1.80082,;nan,62,138,140,2.00092,;nan,66,142,144,2.20102,;nan,73,150,152,2.40113,;nan,83,163,165,2.60123,;nan,89,170,172,2.80132,;nan,95,174,176,3.00143,;nan,102,182,184,3.20154,;nan,108,189,191,3.4016,;nan,115,196,198,3.60171,;nan,121,202,204,3.80177,;nan,127,206,208,4.00185,;nan,133,213,215,4.20195,;nan,140,219,221,4.40205,;nan,145,224,226,4.60216,;nan,153,233,235,4.80225,;nan,163,242,244,5.00232,;nan,168,245,247,5.20242,;nan,174,249,251,5.40249,;nan,182,260,262,5.60259,;nan,187,264,266,5.8027,;nan,196,272,274,6.00279,;nan,203,278,280,6.20289,;nan,209,281,283,6.40296,;nan,218,288,290,6.60306,;nan,229,297,298,6.80316,;nan,234,301,303,7.00326,;nan,245,311,313,7.20336,;nan,255,320,322,7.40346,;nan,260,324,326,7.60357,;nan,268,331,333,7.80367,;nan,273,334,336,8.00377,;nan,279,339,341,8.20387,;nan,286,345,347,8.40394,;nan,293,351,353,8.60401,;nan,299,357,359,8.80411,;nan,307,364,366,9.00421,;nan,316,371,373,9.20431,;nan,321,374,376,9.40438,;nan,330,380,382,9.60448,;nan,339,387,389,9.80459,;nan,348,395,397,10.0047,;nan,353,399,401,10.2048,;nan,365,407,409,10.4049,;nan,374,414,416,10.605,;nan,380,419,421,10.8051,;nan,386,426,428,11.0052,;nan,393,432,434,11.2053,;nan,400,437,439,11.4053,;nan,409,447,449,11.6054,;nan,422,461,463,11.8055,;nan,426,464,466,12.0056,;nan,431,469,471,12.2057,;nan,436,472,474,12.4057,;nan,447,482,484,12.6058,;nan,456,491,493,12.8059,;nan,462,497,499,13.006,;nan,473,506,508,13.2061,;nan,479,512,514,13.4062,;nan,485,517,519,13.6063,;nan,495,526,528,13.8064,;nan,505,535,537,14.0065,;nan,519,548,549,14.2066,;nan,530,559,561,14.4067,;nan,537,565,567,14.6067,;nan,543,570,572,14.8068,;nan,553,581,583,15.0069,;nan,560,588,590,15.207,;nan,567,594,596,15.407,;nan,577,603,605,15.6071,;nan,583,607,609,15.8072,;nan,592,615,617,16.0073,;nan,601,624,626,16.2073,;nan,607,630,632,16.4074,;nan,618,641,643,16.6075,;nan,628,651,653,16.8076,;nan,637,660,662,17.0076,;nan,645,667,669,17.2077,;nan,650,671,673,17.4078,;nan,657,678,680,17.6078,;nan,663,685,687,17.8079,;nan,676,697,699,18.008,;nan,683,704,706,18.208,;nan,693,712,714,18.4081,;nan,700,719,721,18.6082,;nan,711,730,732,18.8083,;nan,721,739,741,19.0084,;nan,732,752,754,19.2086,;
+nan,6,44,46,0.200059,;nan,15,58,60,0.400166,;nan,21,68,70,0.600258,;nan,26,72,74,0.800358,;nan,33,85,87,1.00046,;nan,37,97,99,1.20055,;nan,45,108,110,1.40065,;nan,53,119,121,1.60072,;nan,58,130,132,1.80079,;nan,66,143,145,2.00086,;nan,74,150,152,2.20096,;nan,84,166,168,2.40102,;nan,90,178,180,2.60112,;nan,97,185,187,2.80119,;nan,101,192,194,3.0013,;nan,107,199,201,3.20136,;nan,115,205,207,3.40146,;nan,122,211,213,3.60156,;nan,126,215,217,3.80166,;nan,131,218,220,4.00173,;nan,137,223,225,4.20175,;nan,143,228,230,4.40182,;nan,153,234,236,4.60189,;nan,160,240,242,4.80196,;nan,167,245,247,5.00206,;nan,176,252,254,5.20216,;nan,182,257,259,5.40222,;nan,189,262,264,5.60232,;nan,198,271,273,5.80242,;nan,207,279,281,6.00252,;nan,214,287,289,6.20259,;nan,223,293,295,6.40268,;nan,232,299,301,6.6028,;nan,237,302,304,6.80287,;nan,245,310,312,7.00294,;nan,251,314,316,7.20303,;nan,257,321,323,7.4031,;nan,261,325,327,7.60317,;nan,271,336,338,7.80324,;nan,279,341,343,8.00334,;nan,285,345,347,8.20343,;nan,292,350,352,8.40353,;nan,297,354,356,8.6036,;nan,304,363,365,8.8037,;nan,313,368,370,9.00379,;nan,321,374,376,9.20389,;nan,329,381,383,9.40399,;nan,336,387,389,9.60409,;nan,342,391,393,9.80416,;nan,349,396,398,10.0042,;nan,354,402,404,10.2043,;nan,362,409,411,10.4044,;nan,370,414,416,10.6045,;nan,377,420,422,10.8046,;nan,381,424,426,11.0047,;nan,388,431,433,11.2048,;nan,397,438,440,11.4049,;nan,408,449,451,11.605,;nan,415,455,457,11.8051,;nan,425,464,466,12.0052,;nan,429,467,469,12.2053,;nan,435,476,478,12.4054,;nan,446,486,488,12.6055,;nan,452,492,494,12.8056,;nan,462,502,504,13.0057,;nan,469,508,510,13.2058,;nan,477,515,517,13.4059,;nan,484,521,523,13.606,;nan,490,526,528,13.8061,;nan,497,533,535,14.0062,;nan,503,539,541,14.2063,;nan,509,544,546,14.4064,;nan,519,554,556,14.6065,;nan,526,561,563,14.8066,;nan,535,570,571,15.0067,;nan,548,582,584,15.2068,;nan,553,587,589,15.4069,;nan,561,595,597,15.607,;nan,567,599,601,15.8071,;nan,578,610,612,16.0072,;nan,583,613,615,16.2073,;nan,594,627,629,16.4074,;nan,603,636,638,16.6075,;nan,607,639,641,16.8076,;nan,613,644,646,17.0077,;nan,620,651,653,17.2078,;nan,626,657,659,17.4079,;nan,640,669,671,17.608,;nan,646,673,675,17.8081,;nan,657,682,684,18.0082,;nan,665,688,690,18.2083,;nan,677,700,702,18.4084,;nan,683,706,708,18.6085,;nan,688,711,713,18.8086,;nan,697,721,723,19.0087,;nan,708,731,733,19.2088,;nan,721,742,743,19.4089,;nan,735,756,758,19.609,;nan,742,763,765,19.8091,;nan,749,771,773,20.0092,;nan,759,779,781,20.2093,;nan,771,791,793,20.4094,;nan,779,799,801,20.6095,;nan,790,810,812,20.8096,;nan,799,818,820,21.0097,;nan,808,827,829,21.2098,;nan,817,836,838,21.4098,;nan,824,843,845,21.6099,;nan,829,847,849,21.81,;nan,836,854,856,22.0101,;nan,846,863,865,22.2102,;nan,852,868,870,22.4103,;nan,861,878,880,22.6104,;nan,867,883,885,22.8105,;nan,881,897,899,23.0106,;nan,890,905,907,23.2107,;nan,897,912,914,23.4108,;nan,904,917,919,23.6109,;nan,911,923,925,23.8109,;nan,923,934,936,24.011,;nan,936,947,949,24.2111,;nan,943,954,956,24.4112,;nan,955,965,967,24.6113,;nan,966,977,979,24.8114,;nan,979,990,992,25.0115,;nan,991,1002,1004,25.2116,;nan,1000,1011,1013,25.4117,;nan,1017,1027,1029,25.6118,;nan,1028,1038,1040,25.8119,;nan,1038,1048,1050,26.012,;nan,1052,1062,1064,26.2121,;nan,1061,1072,1074,26.4122,;nan,1072,1082,1084,26.6123,;nan,1079,1089,1091,26.8124,;nan,1089,1099,1100,27.0124,;nan,1097,1107,1109,27.2125,;nan,1111,1121,1123,27.4126,;nan,1121,1131,1133,27.6127,;nan,1133,1143,1145,27.8128,;nan,1145,1155,1157,28.0129,;nan,1156,1166,1168,28.213,;nan,1165,1175,1177,28.4131,;nan,1171,1181,1183,28.6132,;nan,1181,1190,1192,28.8132,;nan,1195,1204,1206,29.0134,;nan,1207,1216,1218,29.2135,;nan,1219,1228,1230,29.4136,;nan,1232,1240,1242,29.6136,;nan,1242,1250,1252,29.8137,;nan,1251,1259,1261,30.0139,;nan,1263,1271,1273,30.2139,;nan,1272,1280,1282,30.414,;nan,1281,1289,1291,30.6141,;nan,1295,1303,1305,30.8142,;nan,1306,1314,1316,31.0143,;nan,1323,1331,1333,31.2144,;
+nan,4,37,39,0.200077,;nan,7,47,49,0.400179,;nan,13,61,63,0.600248,;nan,17,72,74,0.800343,;nan,24,83,85,1.00044,;nan,33,103,105,1.20051,;nan,40,116,118,1.40061,;nan,50,129,131,1.60071,;nan,55,133,135,1.80081,;nan,60,138,140,2.0009,;nan,68,151,153,2.20101,;nan,76,158,160,2.40111,;nan,80,161,163,2.6012,;nan,84,163,165,2.80127,;nan,88,164,166,3.00137,;nan,94,168,170,3.20147,;nan,101,174,176,3.40157,;nan,108,182,184,3.60167,;nan,117,188,190,3.80176,;nan,123,197,199,4.00186,;nan,131,204,206,4.20196,;nan,137,207,209,4.40207,;nan,143,212,214,4.60217,;nan,150,219,221,4.80227,;nan,159,228,230,5.00237,;nan,165,235,237,5.20247,;nan,173,243,245,5.40257,;nan,179,247,249,5.60267,;nan,185,251,253,5.80277,;nan,197,264,266,6.00287,;nan,202,267,269,6.20296,;nan,209,275,277,6.40308,;nan,215,280,282,6.60315,;nan,224,288,290,6.80324,;nan,230,293,295,7.00335,;nan,241,305,307,7.20345,;nan,247,313,314,7.40352,;nan,255,318,320,7.60363,;nan,263,326,328,7.80373,;nan,270,332,334,8.00383,;nan,277,338,340,8.20393,;nan,285,342,344,8.40405,;nan,289,346,348,8.60415,;nan,296,352,354,8.80424,;nan,302,355,357,9.00436,;nan,310,362,364,9.20446,;nan,317,367,369,9.40452,;nan,327,375,377,9.60459,;nan,332,378,380,9.80469,;nan,340,386,388,10.0048,;nan,345,391,393,10.2049,;nan,352,397,399,10.405,;nan,358,403,405,10.6051,;nan,367,412,414,10.8052,;nan,373,417,419,11.0053,;nan,382,424,426,11.2054,;nan,390,431,433,11.4055,;nan,399,438,440,11.6055,;nan,409,447,449,11.8056,;nan,417,455,457,12.0057,;nan,427,464,466,12.2058,;nan,435,471,473,12.4059,;nan,441,476,478,12.606,;nan,446,481,483,12.8061,;nan,455,488,490,13.0061,;nan,461,494,496,13.2062,;nan,467,501,503,13.4063,;nan,472,505,507,13.6063,;nan,480,513,515,13.8064,;nan,489,521,523,14.0065,;nan,495,526,528,14.2065,;nan,504,536,538,14.4066,;nan,516,547,549,14.6067,;nan,522,552,554,14.8068,;nan,529,560,562,15.0069,;nan,537,568,570,15.207,;nan,543,572,574,15.4071,;nan,550,579,581,15.6071,;nan,558,587,589,15.8072,;nan,568,596,598,16.0073,;nan,574,600,602,16.2073,;nan,579,605,607,16.4074,;nan,589,614,616,16.6075,;nan,597,621,623,16.8075,;nan,600,624,626,17.0077,;nan,608,630,632,17.2078,;nan,617,638,640,17.4079,;nan,627,647,649,17.6079,;nan,637,657,659,17.808,;nan,644,664,666,18.0081,;nan,655,676,678,18.2081,;nan,666,687,689,18.4082,;nan,670,691,693,18.6083,;nan,677,697,699,18.8083,;nan,685,705,707,19.0084,;nan,693,712,714,19.2085,;nan,701,720,722,19.4085,;nan,706,724,726,19.6086,;nan,717,733,735,19.8088,;nan,725,741,743,20.0089,;nan,736,753,755,20.209,;nan,744,761,763,20.4091,;nan,758,775,776,20.6091,;nan,770,787,789,20.8092,;nan,778,794,796,21.0093,;nan,788,803,805,21.2093,;nan,799,813,815,21.4094,;nan,808,823,825,21.6095,;nan,817,832,833,21.8095,;nan,829,843,845,22.0096,;nan,839,853,855,22.2097,;nan,849,862,864,22.4098,;nan,857,869,871,22.6099,;nan,868,880,882,22.8101,;nan,879,891,893,23.0101,;nan,893,905,907,23.2102,;nan,903,916,918,23.4103,;nan,914,927,929,23.6103,;nan,926,939,941,23.8104,;nan,939,952,954,24.0105,;nan,951,963,965,24.2105,;nan,961,973,975,24.4106,;nan,969,981,983,24.6107,;nan,977,988,990,24.8108,;nan,982,992,994,25.0109,;nan,991,1001,1003,25.211,;nan,1006,1016,1018,25.4111,;nan,1020,1030,1032,25.6112,;nan,1029,1039,1041,25.8112,;nan,1044,1054,1056,26.0113,;nan,1053,1063,1065,26.2114,;nan,1061,1071,1073,26.4114,;nan,1068,1077,1079,26.6115,;nan,1080,1088,1090,26.8116,;nan,1090,1098,1100,27.0117,;nan,1097,1105,1107,27.2118,;nan,1105,1113,1115,27.4119,;nan,1114,1122,1124,27.612,;nan,1128,1136,1138,27.8121,;nan,1139,1147,1149,28.0121,;nan,1146,1154,1156,28.2122,;nan,1154,1162,1164,28.4123,;nan,1164,1172,1174,28.6123,;nan,1175,1183,1185,28.8124,;nan,1186,1194,1196,29.0125,;nan,1200,1208,1210,29.2126,;nan,1212,1220,1222,29.4127,;nan,1221,1229,1231,29.6128,;nan,1231,1239,1241,29.8129,;nan,1243,1251,1253,30.013,;nan,1250,1258,1260,30.2131,;nan,1261,1269,1271,30.4131,;nan,1274,1282,1284,30.6132,;nan,1283,1291,1293,30.8133,;nan,1297,1305,1307,31.0133,;nan,1311,1319,1321,31.2134,;nan,1319,1327,1329,31.4135,;nan,1327,1335,1337,31.6135,;nan,1341,1349,1351,31.8136,;nan,1353,1361,1363,32.0137,;nan,1362,1370,1372,32.2138,;nan,1372,1379,1381,32.4139,;nan,1381,1388,1390,32.614,;nan,1391,1398,1400,32.8141,;nan,1404,1411,1413,33.0141,;nan,1413,1420,1422,33.2142,;nan,1426,1433,1435,33.4143,;nan,1441,1448,1450,33.6143,;nan,1456,1462,1464,33.8144,;nan,1464,1470,1472,34.0145,;nan,1479,1485,1487,34.2145,;nan,1490,1496,1498,34.4146,;nan,1499,1505,1507,34.6147,;nan,1513,1519,1521,34.8148,;nan,1529,1535,1536,35.0149,;
+nan,6,41,43,0.20009,;nan,12,57,59,0.400159,;nan,17,70,72,0.600239,;nan,25,85,87,0.80031,;nan,31,98,100,1.00038,;nan,37,105,107,1.20045,;nan,40,109,111,1.40051,;nan,45,118,120,1.60058,;nan,49,130,132,1.80065,;nan,57,142,144,2.00076,;nan,65,151,153,2.20085,;nan,69,155,157,2.40095,;nan,73,160,162,2.60105,;nan,83,174,176,2.8011,;nan,91,180,182,3.00117,;nan,99,191,193,3.20123,;nan,106,199,201,3.4013,;nan,112,207,209,3.60137,;nan,121,215,217,3.80144,;nan,125,219,221,4.00151,;nan,131,224,226,4.20158,;nan,138,233,235,4.40167,;nan,147,243,245,4.60177,;nan,157,250,252,4.80187,;nan,164,256,258,5.00197,;nan,170,260,262,5.20207,;nan,175,264,266,5.4021,;nan,184,272,274,5.60217,;nan,189,276,278,5.80224,;nan,196,280,282,6.00232,;nan,201,283,285,6.20239,;nan,209,290,292,6.40246,;nan,216,296,298,6.60253,;nan,221,300,302,6.8026,;nan,227,305,307,7.0027,;nan,236,311,313,7.2028,;nan,243,317,319,7.4029,;nan,249,322,324,7.603,;nan,256,326,328,7.8031,;nan,260,329,331,8.00316,;nan,270,339,341,8.20323,;nan,275,344,346,8.4033,;nan,282,351,353,8.60337,;nan,290,358,360,8.80344,;nan,301,367,369,9.00351,;nan,308,375,377,9.20358,;nan,311,376,378,9.40367,;nan,318,381,383,9.60377,;nan,324,386,388,9.80387,;nan,332,395,397,10.004,;nan,337,398,400,10.2041,;nan,343,403,405,10.4041,;nan,347,406,408,10.6042,;nan,354,412,414,10.8043,;nan,361,418,420,11.0043,;nan,372,428,430,11.2044,;nan,380,435,437,11.4045,;nan,387,440,442,11.6045,;nan,398,452,454,11.8046,;nan,408,462,464,12.0047,;nan,417,471,473,12.2048,;nan,424,475,477,12.4049,;nan,431,479,481,12.605,;nan,440,486,488,12.8051,;nan,450,493,495,13.0052,;nan,456,498,500,13.2052,;nan,463,502,504,13.4053,;nan,473,511,513,13.6054,;nan,479,517,519,13.8055,;nan,485,520,522,14.0055,;nan,494,528,530,14.2056,;nan,508,544,546,14.4057,;nan,517,551,553,14.6058,;nan,526,560,562,14.8059,;nan,534,567,569,15.006,;nan,542,574,576,15.2061,;nan,549,581,583,15.4062,;nan,555,586,588,15.6062,;nan,567,596,598,15.8063,;nan,573,601,603,16.0064,;nan,581,608,610,16.2064,;nan,590,617,619,16.4065,;nan,599,623,625,16.6066,;nan,606,628,630,16.8067,;nan,613,635,637,17.0067,;nan,622,643,645,17.2068,;nan,630,651,653,17.4069,;nan,640,661,663,17.607,;nan,650,670,672,17.8071,;nan,663,683,685,18.0072,;nan,668,687,689,18.2072,;nan,682,701,703,18.4073,;nan,692,710,712,18.6074,;nan,698,716,718,18.8074,;nan,708,726,728,19.0075,;nan,720,738,740,19.2076,;nan,727,745,747,19.4076,;nan,734,752,754,19.6077,;nan,745,763,765,19.8078,;nan,752,770,772,20.0079,;nan,762,780,782,20.208,;nan,769,787,789,20.4081,;nan,777,795,797,20.6082,;nan,788,806,808,20.8082,;nan,795,812,814,21.0083,;nan,804,820,822,21.2084,;nan,813,829,831,21.4084,;nan,826,841,843,21.6085,;nan,832,847,849,21.8086,;nan,845,859,861,22.0087,;nan,857,871,873,22.2088,;nan,867,879,881,22.4088,;nan,878,890,892,22.6089,;nan,893,905,907,22.809,;nan,900,912,914,23.0091,;nan,913,925,927,23.2092,;nan,927,938,940,23.4092,;nan,936,947,949,23.6093,;nan,946,957,958,23.8094,;nan,954,965,967,24.0094,;nan,967,978,980,24.2095,;nan,977,988,990,24.4096,;nan,985,995,997,24.6097,;
+.

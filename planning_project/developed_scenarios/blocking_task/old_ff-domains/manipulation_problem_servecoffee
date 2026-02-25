@@ -1,0 +1,29 @@
+(define (problem pick_and_move_coffee)
+  (:domain manipulation_coffee)
+
+  (:objects
+    tiago - robot
+    coffee_pot - object
+    coffeepot_position
+    step1 - region
+  )
+
+  (:init
+    ;; Robot starts at the coffee pot
+    (at tiago coffeepot_position)
+
+    ;; Coffee pot on the bar
+    (at_obj coffee_pot coffeepot_position)
+
+    ;; Gripper empty
+    (handempty tiago)
+  )
+
+  ;; Force moving to STEP1 while holding the pot
+  (:goal
+    (and
+      (holding tiago coffee_pot)
+      (at tiago step1)
+    )
+  )
+)

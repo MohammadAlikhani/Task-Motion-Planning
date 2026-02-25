@@ -1,0 +1,49 @@
+(define (problem block-problem)
+  (:domain block-domain)
+
+  (:objects
+    TIAGO - robot
+    CLEAN_BUCKET MUG_33 GAS PLANT - object
+    COUNTERW GOAL OBSTACLE SAFE_ZONE - region
+  )
+
+  (:init
+    ;; robot
+    (at TIAGO COUNTERW)
+    (handempty TIAGO)
+
+    ;; objects
+    (object-at CLEAN_BUCKET OBSTACLE)
+    (object-at MUG_33 GOAL)
+    (object-at GAS GOAL)
+
+    ;; BLOCKING CONFIGURATION
+
+    ;; CLEAN_BUCKET blocks MUG_33
+    (iscritical CLEAN_BUCKET MUG_33)
+    (iscritical PLANT MUG_33)
+
+    (blocking-object CLEAN_BUCKET)
+    ;; (blocking-object GAS)   ; GAS does NOT block
+    ;; (blocking-object MUG_33) ; mugs do not block
+
+    ;; initial clearance
+    (clear CLEAN_BUCKET)
+
+    ;; placement rules
+    (allowed-place CLEAN_BUCKET SAFE_ZONE)
+    (allowed-place MUG_33 GOAL)
+    (allowed-place GAS GOAL)
+
+    ;; navigation constraints (example)
+    (blocked COUNTERW GOAL)
+    (blocked GOAL OBSTACLE)
+    (blocked OBSTACLE GOAL)
+
+
+  )
+
+  (:goal
+    (holding TIAGO MUG_33)
+  )
+)

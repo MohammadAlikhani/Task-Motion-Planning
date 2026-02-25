@@ -1,0 +1,19 @@
+(define (problem pick_mug2)
+  (:domain manipulation)
+
+  (:objects
+     counterA counterB - location
+     mug2 - obstacle
+     Tiago - robot
+  )
+
+  (:init
+     (at Tiago counterA)
+     (in mug2 counterA)
+     (handEmpty)
+  )
+
+  (:goal
+     (in mug2 counterB)
+  )
+)

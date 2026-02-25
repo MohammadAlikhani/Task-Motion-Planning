@@ -1,0 +1,18 @@
+<?xml version="1.0"?>
+<robot name="bar">
+  <link name="base">
+    <visual>
+      <origin xyz="-3.5 1 0" rpy="0 0 1.55"/>
+
+      <geometry>
+        <mesh filename="./wooden_bar.glb" scale="0.0175 0.0175 0.0175"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-3.5 1 0" rpy="0 0 1.55"/>
+      <geometry>
+        <mesh filename="./wooden_bar.glb" scale="0.0175 0.0175 0.0175"/>
+      </geometry>
+    </collision>
+  </link>
+</robot>

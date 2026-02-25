@@ -1,0 +1,437 @@
+OMPL version 
+Experiment RRTConnect_test
+0 experiment properties
+Running on PC12-81
+Starting at 2025-11-11 10:18:24
+<<<|
+Properties of the state space 'CompoundSpace5'
+  - signature: 12 0 40 0 40 5 6 1 3 3 3 1 34 
+  - dimension: 40
+  - extent: 36.146
+  - sanity checks for state space passed
+  - probability of valid states: 0.65
+  - average length of a valid motion: 2.52017
+  - average number of samples drawn per second: sampleUniform()=65146.7 sampleUniformNear()=14169.4 sampleGaussian()=7.33299e+07
+Settings for the state space 'CompoundSpace5'
+  - state validity check resolution: 0.276656%
+  - valid segment count factor: 1
+  - state space:
+Compound state space 'CompoundSpace5' of dimension 40 [
+Compound state space 'ssRobot0' of dimension 40 [
+Compound state space 'ssRobot0_SE3' of dimension 6 (locked) [
+Real vector state space 'RealVectorSpace1' of dimension 3 with bounds: 
+  - min: -5 -5 0.001 
+  - max: 5 5 0.01 
+ of weight 1
+SO(3) state space 'SO3Space2' (represented using quaternions)
+ of weight 1
+]
+Registered projections:
+  - <default>
+Projection of dimension 3
+Cell sizes (computed defaults): [0.5 0.5 0.00045]
+  - drawprojection
+Projection of dimension 3
+Cell sizes (computed defaults): [0.5 0.5 0.00045]
+ of weight 1
+Real vector state space 'ssRobot0_SE3ssRobot0_Rn' of dimension 34 with bounds: 
+  - min: 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 -6.28319 -6.28319 0 0 -1.309 -1.5708 -1.0472 -3.53429 -0.392699 -2.0944 -1.41372 -2.0944 0 0 0 0 0 
+  - max: 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 0.001 6.28319 6.28319 0.35 2.74889 1.309 1.09083 0.785398 1.5708 2.35619 2.0944 1.41372 2.0944 0.001 0.001 0.001 0.045 0.045 
+ of weight 1
+]
+Registered projections:
+  - <default>
+Projection of dimension 3
+Cell sizes (computed defaults): [0.5 0.5 0.00045]
+  - drawprojection
+Projection of dimension 3
+Cell sizes (computed defaults): [0.5 0.5 0.00045]
+ of weight 1
+]
+Registered projections:
+  - <default>
+Projection of dimension 3
+Cell sizes (computed defaults): [0.5 0.5 0.00045]
+  - drawprojection0
+Projection of dimension 3
+Cell sizes (computed defaults): [0.5 0.5 0.00045]
+
+Declared parameters:
+longest_valid_segment_fraction = 0.00276656
+projection.cellsize.0 = 0.5
+projection.cellsize.1 = 0.5
+projection.cellsize.2 = 0.00045
+projection.cellsize_factor = 0
+projection.drawprojection0.cellsize.0 = 0.5
+projection.drawprojection0.cellsize.1 = 0.5
+projection.drawprojection0.cellsize.2 = 0.00045
+projection.drawprojection0.cellsize_factor = 0
+valid_segment_count_factor = 1
+Valid state sampler named kautham sampler with parameters:
+nr_attempts = 100
+Planner RRTConnect_10 specs:
+Multithreaded:                 No
+Reports approximate solutions: No
+Can optimize solutions:        No
+Aware of the following parameters: intermediate_states range
+Declared parameters for planner RRTConnect_10:
+intermediate_states = 0
+range = 0.5
+Start states:
+Compound state [
+Compound state [
+Compound state [
+RealVectorState [-3.3 0.3 0.0055]
+SO3State [0 0 1 6.12323e-17]
+]
+RealVectorState [0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.07 2.03968 0 -0.261276 -0.1309 -1.52289 1.02298 -0.205251 0 0 0 0 0 0.045 0.045]
+]
+]
+1 goal states, threshold = 2.22045e-16, memory address = 0x64e8538ad380
+Compound state [
+Compound state [
+Compound state [
+RealVectorState [4 1.8 0.0055]
+SO3State [0 0 0.809017 -0.587785]
+]
+RealVectorState [0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.07 2.03968 0 -0.261276 -0.1309 -1.52289 1.02298 -0.205251 0 0 0 0 0 0.045 0.045]
+]
+]
+
+OptimizationObjective = nullptr
+There are 0 solutions
+
+Properties of benchmarked planners:
+Planner RRTConnect_01 specs:
+Multithreaded:                 No
+Reports approximate solutions: No
+Can optimize solutions:        No
+Aware of the following parameters: intermediate_states range
+Planner RRTConnect_025 specs:
+Multithreaded:                 No
+Reports approximate solutions: No
+Can optimize solutions:        No
+Aware of the following parameters: intermediate_states range
+Planner RRTConnect_05 specs:
+Multithreaded:                 No
+Reports approximate solutions: No
+Can optimize solutions:        No
+Aware of the following parameters: intermediate_states range
+Planner RRTConnect_08 specs:
+Multithreaded:                 No
+Reports approximate solutions: No
+Can optimize solutions:        No
+Aware of the following parameters: intermediate_states range
+Planner RRTConnect_10 specs:
+Multithreaded:                 No
+Reports approximate solutions: No
+Can optimize solutions:        No
+Aware of the following parameters: intermediate_states range
+|>>>
+<<<|
+Architecture:                            x86_64
+CPU op-mode(s):                          32-bit, 64-bit
+Address sizes:                           39 bits physical, 48 bits virtual
+Byte Order:                              Little Endian
+CPU(s):                                  12
+On-line CPU(s) list:                     0-11
+Vendor ID:                               GenuineIntel
+Model name:                              Intel(R) Core(TM) i5-10500 CPU @ 3.10GHz
+CPU family:                              6
+Model:                                   165
+Thread(s) per core:                      2
+Core(s) per socket:                      6
+Socket(s):                               1
+Stepping:                                3
+CPU(s) scaling MHz:                      83%
+CPU max MHz:                             4500.0000
+CPU min MHz:                             800.0000
+BogoMIPS:                                6199.99
+Flags:                                   fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc art arch_perfmon pebs bts rep_good nopl xtopology nonstop_tsc cpuid aperfmperf pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 sdbg fma cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm abm 3dnowprefetch cpuid_fault epb ssbd ibrs ibpb stibp ibrs_enhanced tpr_shadow flexpriority ept vpid ept_ad fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid mpx rdseed adx smap clflushopt intel_pt xsaveopt xsavec xgetbv1 xsaves dtherm ida arat pln pts hwp hwp_notify hwp_act_window hwp_epp vnmi md_clear flush_l1d arch_capabilities
+Virtualization:                          VT-x
+L1d cache:                               192 KiB (6 instances)
+L1i cache:                               192 KiB (6 instances)
+L2 cache:                                1.5 MiB (6 instances)
+L3 cache:                                12 MiB (1 instance)
+NUMA node(s):                            1
+NUMA node0 CPU(s):                       0-11
+Vulnerability Gather data sampling:      Vulnerable
+Vulnerability Ghostwrite:                Not affected
+Vulnerability Indirect target selection: Mitigation; Aligned branch/return thunks
+Vulnerability Itlb multihit:             KVM: Mitigation: VMX disabled
+Vulnerability L1tf:                      Not affected
+Vulnerability Mds:                       Not affected
+Vulnerability Meltdown:                  Not affected
+Vulnerability Mmio stale data:           Mitigation; Clear CPU buffers; SMT vulnerable
+Vulnerability Reg file data sampling:    Not affected
+Vulnerability Retbleed:                  Mitigation; Enhanced IBRS
+Vulnerability Spec rstack overflow:      Not affected
+Vulnerability Spec store bypass:         Mitigation; Speculative Store Bypass disabled via prctl
+Vulnerability Spectre v1:                Mitigation; usercopy/swapgs barriers and __user pointer sanitization
+Vulnerability Spectre v2:                Mitigation; Enhanced / Automatic IBRS; IBPB conditional; PBRSB-eIBRS SW sequence; BHI SW loop, KVM SW loop
+Vulnerability Srbds:                     Mitigation; Microcode
+Vulnerability Tsx async abort:           Not affected
+|>>>
+10986224741091409 is the random seed
+15 seconds per run
+4096 MB per run
+10 runs per planner
+989.59 seconds spent to collect the data
+1 enum type
+status|Unknown status|Invalid start|Invalid goal|Unrecognized goal type|Timeout|Approximate solution|Exact solution|Crash|Unknown status
+5 planners
+geometric_RRTConnect_01
+12 common properties
+intermediate_states = 0
+longest_valid_segment_fraction = 0.00276656
+projection.cellsize.0 = 0.5
+projection.cellsize.1 = 0.5
+projection.cellsize.2 = 0.00045
+projection.cellsize_factor = 0
+projection.drawprojection0.cellsize.0 = 0.5
+projection.drawprojection0.cellsize.1 = 0.5
+projection.drawprojection0.cellsize.2 = 0.00045
+projection.drawprojection0.cellsize_factor = 0
+range = 0.5
+valid_segment_count_factor = 1
+24 properties for each run
+approx goal distance REAL
+approximate solution BOOLEAN
+collision checks INTEGER
+correct solution BOOLEAN
+correct solution strict BOOLEAN
+graph motions INTEGER
+graph states INTEGER
+memory REAL
+simplification time REAL
+simplified correct solution BOOLEAN
+simplified correct solution strict BOOLEAN
+simplified solution clearance REAL
+simplified solution length REAL
+simplified solution segments INTEGER
+simplified solution smoothness REAL
+solution clearance REAL
+solution difference REAL
+solution length REAL
+solution segments INTEGER
+solution smoothness REAL
+solved BOOLEAN
+status ENUM
+time REAL
+valid segment fraction REAL
+10 runs
+0; 0; 23271; 1; 1; 328; 329; 311.277; 2.02701; 1; 1; 0.00549997; 13.5895; 7; 1.02181; 0.00549997; 0; 21.0089; 43; 184.268; 1; 6; 4.20249; 0.290667; 
+0; 0; 18066; 1; 1; 166; 167; 335.102; 2.47714; 1; 1; 0.00549997; 15.9712; 15; 25.3529; 0.00541742; 0; 21.8803; 44; 122.093; 1; 6; 2.10016; 0.306122; 
+0; 0; 16826; 1; 1; 222; 223; 364.852; 1.75122; 1; 1; 0.00549997; 12.6212; 10; 3.477; 0.00549997; 0; 18.4729; 37; 124.711; 1; 6; 2.76921; 0.312588; 
+0; 0; 15672; 1; 1; 188; 189; 387.227; 1.6505; 1; 1; 0.00549997; 13.204; 11; 7.5675; 0.00549997; 0; 18.4507; 37; 120.082; 1; 6; 2.40521; 0.3021; 
+0; 0; 11844; 1; 1; 79; 80; 402.727; 2.18763; 1; 1; 0.00549997; 13.1607; 9; 4.94264; 0.00549997; 0; 18.4902; 37; 122.266; 1; 6; 0.80255; 0.349776; 
+0; 0; 19127; 1; 1; 264; 265; 432.477; 1.72429; 1; 1; 0.00549997; 12.7931; 7; 4.58713; 0.00549997; 0; 20.9174; 42; 112.231; 1; 6; 3.329; 0.30617; 
+0; 0; 17092; 1; 1; 184; 185; 455.352; 2.05098; 1; 1; 0.00549997; 12.9068; 8; 1.59575; 0.00540987; 0; 18.3064; 37; 113.996; 1; 6; 2.25932; 0.317158; 
+0; 0; 18263; 1; 1; 260; 261; 485.727; 1.46254; 1; 1; 0.00549997; 12.7022; 10; 3.83652; 0.00549997; 0; 18.9636; 38; 122.457; 1; 6; 3.31489; 0.294653; 
+0; 0; 17915; 1; 1; 164; 165; 505.977; 2.46208; 1; 1; 0.0050683; 13.1119; 11; 7.87527; 0.00549997; 0; 17.858; 36; 114.387; 1; 6; 1.92536; 0.318982; 
+0; 0; 23249; 1; 1; 209; 210; 534.477; 3.67314; 1; 1; 0.00549997; 13.1748; 8; 1.99429; 0.0054251; 0; 17.8278; 37; 170.309; 1; 6; 2.50564; 0.329114; 
+.
+geometric_RRTConnect_025
+12 common properties
+intermediate_states = 0
+longest_valid_segment_fraction = 0.00276656
+projection.cellsize.0 = 0.5
+projection.cellsize.1 = 0.5
+projection.cellsize.2 = 0.00045
+projection.cellsize_factor = 0
+projection.drawprojection0.cellsize.0 = 0.5
+projection.drawprojection0.cellsize.1 = 0.5
+projection.drawprojection0.cellsize.2 = 0.00045
+projection.drawprojection0.cellsize_factor = 0
+range = 0.5
+valid_segment_count_factor = 1
+24 properties for each run
+approx goal distance REAL
+approximate solution BOOLEAN
+collision checks INTEGER
+correct solution BOOLEAN
+correct solution strict BOOLEAN
+graph motions INTEGER
+graph states INTEGER
+memory REAL
+simplification time REAL
+simplified correct solution BOOLEAN
+simplified correct solution strict BOOLEAN
+simplified solution clearance REAL
+simplified solution length REAL
+simplified solution segments INTEGER
+simplified solution smoothness REAL
+solution clearance REAL
+solution difference REAL
+solution length REAL
+solution segments INTEGER
+solution smoothness REAL
+solved BOOLEAN
+status ENUM
+time REAL
+valid segment fraction REAL
+10 runs
+0; 0; 13973; 1; 1; 163; 164; 565.102; 1.69539; 1; 1; 0.00537858; 12.9773; 11; 9.13726; 0.00549997; 0; 20.6019; 42; 155.438; 1; 6; 1.76588; 0.303371; 
+0; 0; 11631; 1; 1; 73; 74; 580.227; 1.94798; 1; 1; 0.00549997; 12.6535; 8; 0.592647; 0.00549997; 0; 17.8491; 36; 156.244; 1; 6; 0.708526; 0.331797; 
+0; 0; 23654; 1; 1; 342; 343; 615.227; 1.96595; 1; 1; 0.00549997; 12.6453; 9; 4.1292; 0.00549997; 0; 22.7785; 47; 163.461; 1; 6; 4.21502; 0.291204; 
+0; 0; 15820; 1; 1; 167; 168; 638.852; 1.87851; 1; 1; 0.0054021; 12.3451; 7; 2.42395; 0.00549997; 0; 17.1335; 35; 119.011; 1; 6; 1.97014; 0.313208; 
+0; 0; 7750; 1; 1; 45; 46; 653.227; 1.54457; 1; 1; 0.00549997; 12.9909; 9; 4.47434; 0.00537745; 0; 16.6196; 34; 100.505; 1; 6; 0.337994; 0.536585; 
+0; 0; 9230; 1; 1; 68; 69; 667.227; 1.39427; 1; 1; 0.00549997; 11.9463; 8; 1.35023; 0.00549997; 0; 14.8285; 30; 113.634; 1; 6; 0.829992; 0.230241; 
+0; 0; 34466; 1; 1; 459; 460; 707.352; 3.28446; 1; 1; 0.00549997; 14.8757; 10; 2.53244; 0.00542132; 0; 20.6793; 42; 164.562; 1; 6; 5.85299; 0.283066; 
+0; 0; 9156; 1; 1; 52; 53; 729.977; 1.88648; 1; 1; 0.00549997; 12.7674; 8; 4.34277; 0.00545421; 0; 15.9157; 32; 81.1348; 1; 6; 0.452382; 0.404762; 
+0; 0; 13428; 1; 1; 131; 132; 748.977; 1.59691; 1; 1; 0.00520385; 14.8592; 13; 9.95812; 0.00541402; 0; 21.1701; 43; 179.425; 1; 6; 1.58233; 0.30303; 
+0; 0; 12591; 1; 1; 70; 71; 763.852; 2.54513; 1; 1; 0.00549997; 13.3421; 9; 2.33883; 0.00536424; 0; 17.9622; 36; 121.054; 1; 6; 0.669199; 0.343284; 
+.
+geometric_RRTConnect_05
+12 common properties
+intermediate_states = 0
+longest_valid_segment_fraction = 0.00276656
+projection.cellsize.0 = 0.5
+projection.cellsize.1 = 0.5
+projection.cellsize.2 = 0.00045
+projection.cellsize_factor = 0
+projection.drawprojection0.cellsize.0 = 0.5
+projection.drawprojection0.cellsize.1 = 0.5
+projection.drawprojection0.cellsize.2 = 0.00045
+projection.drawprojection0.cellsize_factor = 0
+range = 0.5
+valid_segment_count_factor = 1
+24 properties for each run
+approx goal distance REAL
+approximate solution BOOLEAN
+collision checks INTEGER
+correct solution BOOLEAN
+correct solution strict BOOLEAN
+graph motions INTEGER
+graph states INTEGER
+memory REAL
+simplification time REAL
+simplified correct solution BOOLEAN
+simplified correct solution strict BOOLEAN
+simplified solution clearance REAL
+simplified solution length REAL
+simplified solution segments INTEGER
+simplified solution smoothness REAL
+solution clearance REAL
+solution difference REAL
+solution length REAL
+solution segments INTEGER
+solution smoothness REAL
+solved BOOLEAN
+status ENUM
+time REAL
+valid segment fraction REAL
+10 runs
+0; 0; 10219; 1; 1; 58; 59; 781.102; 1.93472; 1; 1; 0.00549998; 12.8744; 9; 3.07867; 0.00549997; 0; 17.7272; 36; 96.2727; 1; 6; 0.52347; 0.398601; 
+0; 0; 12757; 1; 1; 117; 118; 800.227; 1.76333; 1; 1; 0.00549997; 12.3171; 8; 2.06239; 0.00538789; 0; 16.6426; 34; 126.35; 1; 6; 1.30703; 0.272941; 
+0; 0; 32307; 1; 1; 281; 282; 832.727; 4.60486; 1; 1; 0.00549997; 15.8519; 6; 0.944548; 0.00549997; 0; 22.9363; 47; 119.746; 1; 6; 3.89217; 0.237893; 
+0; 0; 14346; 1; 1; 185; 186; 870.977; 1.5744; 1; 1; 0.00549997; 12.6592; 10; 8.56146; 0.00549997; 0; 19.1448; 39; 126.267; 1; 6; 2.111; 0.305141; 
+0; 0; 17863; 1; 1; 223; 224; 894.477; 1.88946; 1; 1; 0.0052107; 13.3428; 7; 0.85774; 0.00542542; 0; 19.2302; 39; 180.046; 1; 6; 2.55585; 0.286452; 
+0; 0; 13791; 1; 1; 154; 155; 916.352; 1.73489; 1; 1; 0.00546591; 12.5761; 8; 2.33687; 0.00549997; 0; 18.0739; 37; 126.986; 1; 6; 1.75445; 0.330454; 
+0; 0; 17908; 1; 1; 254; 255; 943.602; 1.81275; 1; 1; 0.00549997; 12.6568; 11; 8.54761; 0.00549997; 0; 18.0471; 37; 132.634; 1; 6; 3.25053; 0.310429; 
+0; 0; 16358; 1; 1; 129; 130; 962.977; 2.48284; 1; 1; 0.00549997; 12.8534; 14; 10.2222; 0.00549997; 0; 18.8763; 38; 105.324; 1; 6; 1.52271; 0.244742; 
+0; 0; 12166; 1; 1; 126; 127; 986.602; 1.72089; 1; 1; 0.00549997; 12.8642; 9; 1.95785; 0.00549997; 0; 17.7676; 36; 145.794; 1; 6; 1.55379; 0.297619; 
+0; 0; 11475; 1; 1; 103; 104; 1002.23; 1.87333; 1; 1; 0.00549997; 12.8057; 9; 10.486; 0.00539249; 0; 18.1512; 37; 104.208; 1; 6; 1.07827; 0.329032; 
+.
+geometric_RRTConnect_08
+12 common properties
+intermediate_states = 0
+longest_valid_segment_fraction = 0.00276656
+projection.cellsize.0 = 0.5
+projection.cellsize.1 = 0.5
+projection.cellsize.2 = 0.00045
+projection.cellsize_factor = 0
+projection.drawprojection0.cellsize.0 = 0.5
+projection.drawprojection0.cellsize.1 = 0.5
+projection.drawprojection0.cellsize.2 = 0.00045
+projection.drawprojection0.cellsize_factor = 0
+range = 0.5
+valid_segment_count_factor = 1
+24 properties for each run
+approx goal distance REAL
+approximate solution BOOLEAN
+collision checks INTEGER
+correct solution BOOLEAN
+correct solution strict BOOLEAN
+graph motions INTEGER
+graph states INTEGER
+memory REAL
+simplification time REAL
+simplified correct solution BOOLEAN
+simplified correct solution strict BOOLEAN
+simplified solution clearance REAL
+simplified solution length REAL
+simplified solution segments INTEGER
+simplified solution smoothness REAL
+solution clearance REAL
+solution difference REAL
+solution length REAL
+solution segments INTEGER
+solution smoothness REAL
+solved BOOLEAN
+status ENUM
+time REAL
+valid segment fraction REAL
+10 runs
+0; 0; 18437; 1; 1; 149; 150; 1023.1; 3.01209; 1; 1; 0.00549997; 13.8514; 10; 24.2691; 0.00546574; 0; 17.8798; 36; 96.5717; 1; 6; 1.83576; 0.258741; 
+0; 0; 10114; 1; 1; 92; 93; 1045.35; 1.65142; 1; 1; 0.00549997; 12.9678; 8; 4.97422; 0.00549997; 0; 19.9878; 40; 92.7497; 1; 6; 1.02016; 0.35; 
+0; 0; 16572; 1; 1; 88; 89; 1062.35; 2.62246; 1; 1; 0.00549997; 13.996; 12; 3.07011; 0.00537538; 0; 20.6725; 42; 157.555; 1; 6; 1.13821; 0.199085; 
+0; 0; 15630; 1; 1; 200; 201; 1091.98; 1.76271; 1; 1; 0.00549997; 12.4623; 9; 5.08027; 0.00549997; 0; 15.8718; 32; 118.692; 1; 6; 2.32978; 0.300604; 
+0; 0; 17792; 1; 1; 235; 236; 1117.85; 1.74877; 1; 1; 0.00549997; 14.9204; 14; 10.015; 0.00549997; 0; 20.0156; 41; 198.34; 1; 6; 2.97718; 0.3083; 
+0; 0; 15142; 1; 1; 171; 172; 1141.23; 1.82656; 1; 1; 0.00549997; 12.3841; 9; 8.77753; 0.00536934; 0; 17.4499; 36; 152.739; 1; 6; 2.16998; 0.262346; 
+0; 0; 11062; 1; 1; 88; 89; 1157.85; 1.78396; 1; 1; 0.00549997; 13.1771; 7; 2.06536; 0.00549997; 0; 18.1392; 37; 104.077; 1; 6; 1.01894; 0.248571; 
+0; 0; 22023; 1; 1; 161; 162; 1178.48; 3.57454; 1; 1; 0.00510016; 15.9028; 10; 3.32402; 0.00549997; 0; 21.975; 44; 133.439; 1; 6; 1.96386; 0.334728; 
+0; 0; 22173; 1; 1; 265; 266; 1217.98; 2.48391; 1; 1; 0.00549997; 13.4226; 12; 7.57908; 0.00549491; 0; 19.9242; 40; 139.038; 1; 6; 3.40911; 0.27702; 
+0; 0; 13943; 1; 1; 150; 151; 1241.85; 1.78448; 1; 1; 0.00549998; 12.532; 9; 3.09306; 0.00545232; 0; 16.9576; 34; 94.912; 1; 6; 1.7465; 0.339408; 
+.
+geometric_RRTConnect_10
+12 common properties
+intermediate_states = 0
+longest_valid_segment_fraction = 0.00276656
+projection.cellsize.0 = 0.5
+projection.cellsize.1 = 0.5
+projection.cellsize.2 = 0.00045
+projection.cellsize_factor = 0
+projection.drawprojection0.cellsize.0 = 0.5
+projection.drawprojection0.cellsize.1 = 0.5
+projection.drawprojection0.cellsize.2 = 0.00045
+projection.drawprojection0.cellsize_factor = 0
+range = 0.5
+valid_segment_count_factor = 1
+24 properties for each run
+approx goal distance REAL
+approximate solution BOOLEAN
+collision checks INTEGER
+correct solution BOOLEAN
+correct solution strict BOOLEAN
+graph motions INTEGER
+graph states INTEGER
+memory REAL
+simplification time REAL
+simplified correct solution BOOLEAN
+simplified correct solution strict BOOLEAN
+simplified solution clearance REAL
+simplified solution length REAL
+simplified solution segments INTEGER
+simplified solution smoothness REAL
+solution clearance REAL
+solution difference REAL
+solution length REAL
+solution segments INTEGER
+solution smoothness REAL
+solved BOOLEAN
+status ENUM
+time REAL
+valid segment fraction REAL
+10 runs
+0; 0; 15833; 1; 1; 148; 149; 1262.23; 2.15841; 1; 1; 0.00549997; 13.2248; 9; 3.36041; 0.00549997; 0; 18.0311; 37; 148.652; 1; 6; 1.86434; 0.342657; 
+0; 0; 22241; 1; 1; 172; 173; 1285.73; 3.81772; 1; 1; 0.00549997; 15.7181; 12; 12.6472; 0.00542416; 0; 21.7718; 44; 157.963; 1; 6; 1.83022; 0.319626; 
+0; 0; 24218; 1; 1; 369; 370; 1332.1; 2.00353; 1; 1; 0.00549997; 12.9506; 9; 5.43774; 0.00549997; 0; 21.7117; 44; 133.785; 1; 6; 4.66454; 0.294872; 
+0; 0; 18481; 1; 1; 189; 190; 1363.48; 3.00365; 1; 1; 0.00549997; 13.2963; 11; 3.30596; 0.00548528; 0; 20.1676; 41; 148.25; 1; 6; 2.48226; 0.326957; 
+0; 0; 13963; 1; 1; 189; 190; 1398.1; 1.21441; 1; 1; 0.00549997; 14.6976; 14; 6.60078; 0.00545848; 0; 19.87; 40; 125.737; 1; 6; 2.22194; 0.330986; 
+0; 0; 16862; 1; 1; 178; 179; 1418.85; 1.98691; 1; 1; 0.00549997; 13.275; 8; 6.71584; 0.00549997; 0; 22.0814; 45; 134.982; 1; 6; 2.19212; 0.284566; 
+0; 0; 26796; 1; 1; 445; 446; 1460.48; 1.68301; 1; 1; 0.00549997; 12.6349; 7; 0.873486; 0.00549997; 0; 20.2087; 41; 169.96; 1; 6; 5.63524; 0.309623; 
+0; 0; 16961; 1; 1; 150; 151; 1482.35; 2.18601; 1; 1; 0.00549997; 13.5254; 9; 3.74523; 0.00549997; 0; 22.2899; 45; 160.234; 1; 6; 2.00511; 0.28381; 
+0; 0; 10187; 1; 1; 90; 91; 1502.1; 1.70017; 1; 1; 0.00515244; 12.5922; 13; 34.6293; 0.00549997; 0; 16.3793; 33; 133.161; 1; 6; 1.17779; 0.316726; 
+0; 0; 23390; 1; 1; 210; 211; 1526.48; 3.09633; 1; 1; 0.00549997; 13.6454; 9; 3.41291; 0.00542985; 0; 20.4684; 41; 177.123; 1; 6; 2.76814; 0.273203; 
+.

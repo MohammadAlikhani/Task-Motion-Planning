@@ -1,0 +1,36 @@
+(define (problem serve_coffee)
+  (:domain manipulation_coffee)
+
+  (:objects
+    tiago - robot
+    coffee_pot mug2 mug22 - object
+    coffeepot_position step1 step2 - region
+  )
+
+
+  (:init
+    (at tiago coffeepot_position)
+    (at_obj coffee_pot coffeepot_position)
+    (handempty tiago)
+
+    (aligned_for_pour mug2 step1)
+    (aligned_for_pour mug22 step2)
+
+    (has_coffee coffee_pot)
+    
+
+  )
+
+
+  (:goal
+    (and
+      (filled mug2)
+      (filled mug22)
+      (handempty tiago)
+      (at_obj coffee_pot step1)
+    )
+  )
+
+
+
+)

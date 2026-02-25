@@ -1,0 +1,95 @@
+<?xml version="1.0"?>
+<Benchmark Name="Tiago_experiment">
+
+  <!-- ===== RRTConnect ===== -->
+  <Problem File="problems/tiago_RRTConnect.xml" PlannerAlias="RRTConnect_01">
+    <Parameter Name="Range" Value="0.1"/>
+  </Problem>
+  <Problem File="problems/tiago_RRTConnect.xml" PlannerAlias="RRTConnect_05">
+    <Parameter Name="Range" Value="0.5"/>
+  </Problem>
+  <Problem File="problems/tiago_RRTConnect.xml" PlannerAlias="RRTConnect_10">
+    <Parameter Name="Range" Value="1.0"/>
+  </Problem>
+  <Problem File="problems/tiago_RRTConnect.xml" PlannerAlias="RRTConnect_20">
+    <Parameter Name="Range" Value="2.0"/>
+  </Problem>
+
+  <!-- ===== LazyRRT ===== -->
+  <Problem File="problems/tiago_LazyRRT.xml" PlannerAlias="LazyRRT_01">
+    <Parameter Name="Range" Value="0.1"/>
+  </Problem>
+  <Problem File="problems/tiago_LazyRRT.xml" PlannerAlias="LazyRRT_05">
+    <Parameter Name="Range" Value="0.5"/>
+  </Problem>
+  <Problem File="problems/tiago_LazyRRT.xml" PlannerAlias="LazyRRT_10">
+    <Parameter Name="Range" Value="1.0"/>
+  </Problem>
+  <Problem File="problems/tiago_LazyRRT.xml" PlannerAlias="LazyRRT_20">
+    <Parameter Name="Range" Value="2.0"/>
+  </Problem>
+
+  <!-- ===== RRTstar ===== -->
+  <Problem File="problems/tiago_RRTstar.xml" PlannerAlias="RRTstar_01">
+    <Parameter Name="Range" Value="0.1"/>
+  </Problem>
+  <Problem File="problems/tiago_RRTstar.xml" PlannerAlias="RRTstar_05">
+    <Parameter Name="Range" Value="0.5"/>
+  </Problem>
+  <Problem File="problems/tiago_RRTstar.xml" PlannerAlias="RRTstar_10">
+    <Parameter Name="Range" Value="1.0"/>
+  </Problem>
+  <Problem File="problems/tiago_RRTstar.xml" PlannerAlias="RRTstar_20">
+    <Parameter Name="Range" Value="2.0"/>
+  </Problem>
+
+  <!-- ===== PRM ===== -->
+  <Problem File="problems/tiago_PRM.xml" PlannerAlias="PRM_01">
+    <Parameter Name="DistanceThreshold" Value="0.1"/>
+  </Problem>
+  <Problem File="problems/tiago_PRM.xml" PlannerAlias="PRM_05">
+    <Parameter Name="DistanceThreshold" Value="0.5"/>
+  </Problem>
+  <Problem File="problems/tiago_PRM.xml" PlannerAlias="PRM_10">
+    <Parameter Name="DistanceThreshold" Value="1.0"/>
+  </Problem>
+  <Problem File="problems/tiago_PRM.xml" PlannerAlias="PRM_20">
+    <Parameter Name="DistanceThreshold" Value="2.0"/>
+  </Problem>
+
+  <!-- ===== PRMGaussian ===== -->
+  <Problem File="problems/tiago_PRMGaussian.xml" PlannerAlias="PRMG_01">
+    <Parameter Name="DistanceThreshold" Value="0.1"/>
+  </Problem>
+  <Problem File="problems/tiago_PRMGaussian.xml" PlannerAlias="PRMG_05">
+    <Parameter Name="DistanceThreshold" Value="0.5"/>
+  </Problem>
+  <Problem File="problems/tiago_PRMGaussian.xml" PlannerAlias="PRMG_10">
+    <Parameter Name="DistanceThreshold" Value="1.0"/>
+  </Problem>
+  <Problem File="problems/tiago_PRMGaussian.xml" PlannerAlias="PRMG_20">
+    <Parameter Name="DistanceThreshold" Value="2.0"/>
+  </Problem>
+
+  <!-- ===== PRMHalton ===== -->
+  <Problem File="problems/tiago_PRMHalton.xml" PlannerAlias="PRMH_01">
+    <Parameter Name="DistanceThreshold" Value="0.1"/>
+  </Problem>
+  <Problem File="problems/tiago_PRMHalton.xml" PlannerAlias="PRMH_05">
+    <Parameter Name="DistanceThreshold" Value="0.5"/>
+  </Problem>
+  <Problem File="problems/tiago_PRMHalton.xml" PlannerAlias="PRMH_10">
+    <Parameter Name="DistanceThreshold" Value="1.0"/>
+  </Problem>
+  <Problem File="problems/tiago_PRMHalton.xml" PlannerAlias="PRMH_20">
+    <Parameter Name="DistanceThreshold" Value="2.0"/>
+  </Problem>
+
+  <!-- ===== Benchmark settings ===== -->
+  <Parameter Name="maxTime" Value="20.0"/>
+  <Parameter Name="maxMem" Value="8000.0"/>
+  <Parameter Name="runCount" Value="10"/>
+  <Parameter Name="displayProgress" Value="true"/>
+  <Parameter Name="filename" Value="benchmark_tiago_results.log"/>
+
+</Benchmark>

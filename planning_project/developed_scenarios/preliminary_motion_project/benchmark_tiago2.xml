@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+<Benchmark Name="RRTConnect_test">
+  <Problem File="tiago_RRTConnect.xml" PlannerAlias="RRTConnect_01">
+    <Parameter Name="Range" Value="0.1"/>
+  </Problem>
+    <Problem File="tiago_RRTConnect.xml" PlannerAlias="RRTConnect_025">
+    <Parameter Name="Range" Value="0.25"/>
+  </Problem>
+  <Problem File="tiago_RRTConnect.xml" PlannerAlias="RRTConnect_05">
+    <Parameter Name="Range" Value="0.5"/>
+  </Problem>
+  <Problem File="tiago_RRTConnect.xml" PlannerAlias="RRTConnect_08">
+    <Parameter Name="Range" Value="0.8"/>
+  </Problem>
+  <Problem File="tiago_RRTConnect.xml" PlannerAlias="RRTConnect_10">
+    <Parameter Name="Range" Value="1.0"/>
+  </Problem>
+  
+
+  <Parameter Name="maxTime" Value="15.0"/>
+  <Parameter Name="runCount" Value="20"/>
+  <Parameter Name="displayProgress" Value="true"/>
+  <Parameter Name="filename" Value="results_count20__range_RRTConnect.log"/>
+</Benchmark>

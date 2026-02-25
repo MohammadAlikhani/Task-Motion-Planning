@@ -1,0 +1,68 @@
+;; Problem for combined recycling and cleaning on three counters.
+;;
+;; The robot starts behind the counter with its hand empty.  Two pieces
+;; of waste are present on the bar: a paper milk carton on
+;; COUNTERB_R and a plastic bottle on COUNTERE_R.  A napkin lies
+;; behind the counter for wiping.  The robot must first deposit each
+;; object into the appropriate recycling bin (`counterD_B` for paper and
+;; `counterD_Y` for plastic), then clean the surfaces of the three
+;; counters using the napkin.  At the end, the napkin and robot must be
+;; back behind the counter and the robot’s hand empty.
+
+(define (problem manipulation_problem_recycle_clean_sequential)
+  (:domain manipulation_recycle_clean_sequential)
+
+  (:objects
+    TIAGO - robot
+    BEHINDCOUNTER COUNTERB_R COUNTERE_R COUNTERC counterD_B counterD_Y - location
+    milk Plastic_bottle napkin - object
+    paper plastic glass metal - material
+    COUNTERB_R_surface COUNTERC_surface COUNTERE_R_surface - surface
+  )
+
+  (:init
+    ;; Robot pose and hand
+    (at TIAGO BEHINDCOUNTER)
+    (handEmpty TIAGO)
+
+    ;; Object locations
+    (in milk COUNTERB_R)
+    (in Plastic_bottle COUNTERE_R)
+    (in napkin BEHINDCOUNTER)
+
+    ;; Material assignments
+    (material milk paper)
+    (material Plastic_bottle plastic)
+    (material napkin paper)
+
+    ;; Recycling bin assignments
+    (canRecycleAt counterD_B paper)
+    (canRecycleAt counterD_Y plastic)
+
+    ;; Surface location mapping
+    (surfaceAt COUNTERB_R_surface COUNTERB_R)
+    (surfaceAt COUNTERC_surface COUNTERC)
+    (surfaceAt COUNTERE_R_surface COUNTERE_R)
+
+    ;; All surfaces need cleaning initially
+    (needsCleaning COUNTERB_R_surface)
+    (needsCleaning COUNTERC_surface)
+    (needsCleaning COUNTERE_R_surface)
+  )
+
+  (:goal
+    (and
+      ;; Recyclables correctly placed
+      (in milk counterD_B)
+      (in Plastic_bottle counterD_Y)
+      ;; All surfaces cleaned
+      (clean COUNTERB_R_surface)
+      (clean COUNTERC_surface)
+      (clean COUNTERE_R_surface)
+      ;; Napkin and robot returned
+      (in napkin BEHINDCOUNTER)
+      (at TIAGO BEHINDCOUNTER)
+      (handEmpty TIAGO)
+    )
+  )
+)

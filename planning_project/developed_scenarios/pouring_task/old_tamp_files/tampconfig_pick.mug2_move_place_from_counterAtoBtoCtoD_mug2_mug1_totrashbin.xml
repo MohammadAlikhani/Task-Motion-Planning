@@ -1,0 +1,125 @@
+<?xml version="1.0"?>
+<Config>
+    <Problemfiles>
+        <kautham name="tiago_RRTConnect.xml" />
+        <pddldomain name="ff-domains/manipulationdomain_mug2.pddl" />
+        <pddlproblem name="ff-domains/manipulation_problem_mug2_mug1" />
+        <graspit name="" />
+    </Problemfiles>
+
+    <States>
+        <Initial>
+
+            <Object name="MUG2" kthname="mug2">
+                -2.50 -0.20 0.68 0 0 0 1
+            </Object>
+
+            <Robot name="TIAGO" controlfile="controls/tiago_only_mobile.cntr">
+                0.172 0.484 1
+            </Robot>
+            <Object name="MUG1" kthname="mug1">
+                4.25 2.7 0.75 0 0 0 1
+            </Object>
+
+            <Object name="TRASH_BIN" kthname="trash_bin">
+                0 0 0 0 0 0 1
+            </Object>
+
+        </Initial>
+    </States>
+
+    <Actions>
+
+        <Pick robot="TIAGO" object="MUG2" region="COUNTERA">
+            <Rob> tiago </Rob>
+            <Obj> mug2 </Obj>
+            <Link> gripper_link </Link>
+
+            <Cont>controls/tiago_torso_arm_gripper_counterA.cntr</Cont>
+
+            <HomeControls>
+                1 0.08 1 0.452 0.57 0.825 0.11 0.5 1
+            </HomeControls>
+
+            <GraspControls grasp="topgrasp">
+                0.232 0.464 0.93 0.62 0.57 0.825 0.11 0.5 1
+            </GraspControls>
+
+        </Pick>
+
+        <Move robot="TIAGO" region_from="COUNTERA" region_to="COUNTERB">
+        <Rob> tiago </Rob>
+        <Cont>controls/tiago_only_mobile.cntr</Cont>
+        <InitControls> 0.172 0.484 1</InitControls>
+        <GoalControls> 0.932 0.4 0.75</GoalControls>
+         </Move>
+
+         <Place robot="TIAGO" object="MUG2" region="COUNTERB">
+            <Rob> tiago </Rob>
+            <Obj> mug2 </Obj>
+            <Cont>controls/tiago_torso_arm_gripper_counterB.cntr</Cont>
+            <HomeControls> 1 0.08 1 0.452 0.57 0.825 0.11 0.5 1</HomeControls>
+            <GraspControls grasp="topgrasp">0.43 0.464 0.93 0.62 0.57 0.825 0.11 0.5 1</GraspControls>
+        </Place>
+       
+        <!-- ===================================================== -->
+        <!-- 4) MOVE TIAGO from COUNTERB to COUNTERC              -->
+        <!-- ===================================================== -->
+        <Move robot="TIAGO" region_from="COUNTERB" region_to="COUNTERC">
+            <Rob> tiago </Rob>
+            <Cont>controls/tiago_only_mobile.cntr</Cont>
+
+            <!-- arriving from COUNTERB -->
+            <InitControls> 0.932 0.4 0.25 </InitControls>
+
+            <!-- pick approach pose for MUG1 -->
+            <GoalControls> 0.921 0.692 0.25 </GoalControls>
+        </Move>
+
+      <Pick robot="TIAGO" object="MUG1" region="COUNTERC">
+        <Rob> tiago </Rob>
+        <Obj> mug1 </Obj>
+        <Link> gripper_link </Link>
+
+        <Cont>controls/tiago_torso_arm_gripper_counterC.cntr</Cont>
+
+        <HomeControls>
+            1 0.08 1 0.452 0.57 0.825 0.11 0.5 1
+        </HomeControls>
+
+        <GraspControls grasp="topgrasp">
+            0.43 0.464 0.93 0.62 0.57 0.825 0.11 0.5 1
+        </GraspControls>
+        </Pick>
+
+        <Move robot="TIAGO" region_from="COUNTERC" region_to="COUNTERD">
+            <Rob> tiago </Rob>
+            <Cont>controls/tiago_only_mobile.cntr</Cont>
+
+            <!-- base pose at COUNTERC -->
+            <InitControls> 0.921 0.692 0.25 </InitControls>
+
+            <!-- target base pose at COUNTERD -->
+            <GoalControls> 0.257 0.192 0.75 </GoalControls>
+        </Move>
+
+
+        <Place robot="TIAGO" object="MUG1" region="COUNTERD">
+        <Rob> tiago </Rob>
+        <Obj> mug1 </Obj>
+        <Cont>controls/tiago_torso_arm_gripper_counterD.cntr</Cont>
+
+        <!-- Home (arm retract) posture -->
+        <HomeControls>
+        1 0.08 1 0.452 0.57 0.825 0.11 0.5 1
+        </HomeControls>
+
+        <!-- GRASP CONTROLS (the arm pose above the trash bin) -->
+        <GraspControls grasp="topgrasp">
+        0.19 0.324 0.648 0.404 0.492 0.54 0.504 0.5 1
+        </GraspControls>
+        </Place>
+
+     
+    </Actions>
+</Config>

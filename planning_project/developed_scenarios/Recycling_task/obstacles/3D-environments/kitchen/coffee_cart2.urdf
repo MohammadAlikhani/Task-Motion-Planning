@@ -1,0 +1,17 @@
+<?xml version="1.0"?>
+<robot name="coffee_cart">
+  <link name="base">
+    <visual>
+      <origin xyz="-4.8 -0.2 0" rpy="0 0 1.6"/>
+      <geometry>
+        <mesh filename="./coffee_cart.glb" scale="1 1 1"/>
+      </geometry>
+    </visual>
+    <collision>
+      <origin xyz="-4.8 -0.2 0" rpy="0 0 1.6"/>
+      <geometry>
+        <mesh filename="./coffee_cart.glb" scale="1 1 1"/>
+      </geometry>
+    </collision>
+  </link>
+</robot>
